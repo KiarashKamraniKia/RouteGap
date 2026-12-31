@@ -103,3 +103,17 @@ Review `runs/bias23/selection.json` before running `python -m experimental.bias_
 ## Paired sensitivity report
 
 Run `python -m experimental.paired24` after completing the primary test and the reverse, neutral and cut runs. It checks row integrity, image identities, retained positions and run configuration before writing paired contrasts, class-specific error transitions and input hashes to `runs/paired24/`. Accuracy uses the open 11 cell. Interaction uses all four cells. Intervals use 10,000 paired bootstrap draws and are unadjusted. Reserve familywise inference for the full 11-condition analysis.
+
+## Held-out breed transfer (T07)
+
+This diagnostic uses the exact v23 lock, corrected train CSV and development CSV from the companion checkpoint. Prepare the cv11 assets and metadata first. From the project root run:
+
+```bash
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+python -m experimental.ood25
+python -m experimental.ood_report25
+```
+
+The first command resumes from signed rows and saves a checkpoint every 50 images. The second requires all 200 images. In `runs/ood25/summary.csv`, the primary contrast is the natural minus center-masked cat-minus-dog margin, multiplied by +1 for cats and −1 for dogs. Positive values indicate more evidence for the true class on the intact image. The central 256 × 256 pixels of the 512 × 512 canvas are replaced with a constant shade. This does not isolate a segmented animal.
+
+Each locked policy is compared with its original-order, zero-threshold counterpart. Far averages two prompt margins. Near and Uniform use reversed order. Full uses all 64 positions as a reference. Gains and percentile intervals use 10,000 paired, class-stratified bootstrap samples. Intervals describe image variability within this sample of four breeds. They cannot establish generalization across breeds, datasets or models. This is a readout diagnostic, separate from the four-cell interaction analysis.
