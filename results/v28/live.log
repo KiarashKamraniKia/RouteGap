@@ -1,0 +1,35 @@
+manifest 087b75b43adcde94a89368ea9d47f45d1d90f89eae088d8aadab48a81a12de68 unique 2300 dHash candidates 0
+GEOMETRY {'normalization_max_abs_error': 0.0, 'pixel_values_shape': [3, 3, 512, 512], 'patch_ids_checked': 1024, 'patch_impulses_checked': 6, 'connector_blocks_checked': 64, 'group_counts': [256, 256, 512], 'prompt_slots': 64, 'full_text_length': 89, 'far_text_length': 41, 'default_processor_resize_and_split_disabled': True}
+1/32 train-0000 fit texture=False
+2/32 train-0000 fit texture=True
+3/32 train-0000 contain texture=False
+4/32 train-0000 contain texture=True
+5/32 train-0040 fit texture=False
+6/32 train-0040 fit texture=True
+7/32 train-0040 contain texture=False
+8/32 train-0040 contain texture=True
+9/32 train-0080 fit texture=False
+10/32 train-0080 fit texture=True
+11/32 train-0080 contain texture=False
+12/32 train-0080 contain texture=True
+13/32 train-0120 fit texture=False
+14/32 train-0120 fit texture=True
+15/32 train-0120 contain texture=False
+16/32 train-0120 contain texture=True
+17/32 train-0160 fit texture=False
+18/32 train-0160 fit texture=True
+19/32 train-0160 contain texture=False
+20/32 train-0160 contain texture=True
+21/32 train-0200 fit texture=False
+22/32 train-0200 fit texture=True
+23/32 train-0200 contain texture=False
+24/32 train-0200 contain texture=True
+25/32 train-0240 fit texture=False
+26/32 train-0240 fit texture=True
+27/32 train-0240 contain texture=False
+28/32 train-0240 contain texture=True
+29/32 train-0280 fit texture=False
+30/32 train-0280 fit texture=True
+31/32 train-0280 contain texture=False
+32/32 train-0280 contain texture=True
+Completed 32 rows

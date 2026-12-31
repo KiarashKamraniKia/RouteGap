@@ -136,3 +136,16 @@ This reuses the v25 inference engine in a separate output directory. Both prompt
 [Texture results and replication audit](results/v27.md)
 
 Run `python run_pilot.py --split test --texture --threads 2 --resume --out runs/ablation_texture`. Evaluate the completed run with `python evaluate.py runs/ablation_texture`. The archived v27 checkpoint contains all 12 periodic backups, the six-pair Python patch replication, and the paired report. From that checkpoint use `python -m experimental.texture27` to verify and reproduce the report.
+
+## Visual pipeline audit (v28)
+
+[Audit results, limitations and reproduction](results/v28.md) · [Machine-readable artifacts](results/v28/) · [Persian summary](results/v28/REPORT_FA.md).
+
+The v28 diagnostic verifies the frozen 512×512 visual-token pipeline, reanalyzes the matched archived v17/v27 scores, and evaluates an eight-pair Train-only crop/texture control with actual encoder attention. It does not modify the primary mechanism or select a new policy. The cv11 and v27 checkpoints are required as documented in the audit. From the prepared checkpoint root:
+
+```bash
+python -m experimental.visual_audit28
+python -m experimental.crop_audit28
+python -m experimental.visual_probe28 --threads 2
+python -m experimental.report28
+```

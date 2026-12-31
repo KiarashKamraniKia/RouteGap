@@ -1,0 +1,26 @@
+{
+  "scope": "descriptive source canvas crop, not segmentation or causal effect; no policy selection",
+  "class_summary": {
+    "cat": {
+      "n": 600,
+      "retained_area_mean": 0.7426583012664941,
+      "retained_area_median": 0.75,
+      "area_lt_0_75": 297,
+      "nonstandard_exif_orientation": 1,
+      "texture_correct_n": 99,
+      "texture_correct_mean_area": 0.7555060000639174,
+      "texture_incorrect_mean_area": 0.7401195344382607
+    },
+    "dog": {
+      "n": 600,
+      "retained_area_mean": 0.7224293168199541,
+      "retained_area_median": 0.706,
+      "area_lt_0_75": 331,
+      "nonstandard_exif_orientation": 0,
+      "texture_correct_n": 600,
+      "texture_correct_mean_area": 0.7224293168199541,
+      "texture_incorrect_mean_area": null
+    }
+  },
+  "manifest_sha256": "bd6ec175154ecae199ebd206bb5e1831a92f022935e95fa2171e9ed3e7c2b573"
+}

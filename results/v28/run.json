@@ -1,0 +1,56 @@
+{
+  "scope": "systematic 8 training pairs, 4 conditions each; exploratory, no held-out evaluation or optimization",
+  "sample_indices": [
+    0,
+    40,
+    80,
+    120,
+    160,
+    200,
+    240,
+    280
+  ],
+  "variants": [
+    [
+      "fit",
+      false
+    ],
+    [
+      "fit",
+      true
+    ],
+    [
+      "contain",
+      false
+    ],
+    [
+      "contain",
+      true
+    ]
+  ],
+  "dataset_sha256": "93ede046efabf9a08cc11d3496c14a9aee170af8056b799a331a70a7fa90e580",
+  "manifest_sha256": "bd6ec175154ecae199ebd206bb5e1831a92f022935e95fa2171e9ed3e7c2b573",
+  "train_reference_raw_sha256": "f7a8490a35001a644bd22455f7197a4d353e448d4f2a4d422ac61763ffa3e340",
+  "train_reference_meta_sha256": "883736b6a71f8ff28c9eddbcb12810e11c84aa6f577ee1f634ee0fbc48d1132a",
+  "model_revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.50.3",
+    "huggingface-hub": "0.30.2",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.5.3",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "requests": "2.34.2",
+    "pytest": "8.3.5",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0"
+  },
+  "python": "3.12.16",
+  "threads": 2,
+  "code_sha256": {
+    "/workspace/scratch/ac89fe64b697/RouteGap/experimental/visual_probe28.py": "0b2cb91783f98483d68a1891226621b609704ec812ada6004f10f03c743f1b62",
+    "routegap/data.py": "7e6b6ce9ca1eb18ec3a63c37ad776056008491958421d01cf86e555a7ef027c4",
+    "routegap/model.py": "e3cd431d94f3468f66324ecb35173c2ae0bef77508a4f083ae56850da1ee7a37"
+  }
+}
