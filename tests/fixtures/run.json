@@ -1,0 +1,83 @@
+{
+  "schema": 2,
+  "code_sha256": {
+    "routegap/__init__.py": "a2bd0ec4c8c44f88531e25fe6dfe6340bb1f721024219738268a7075b3226921",
+    "routegap/data.py": "7e6b6ce9ca1eb18ec3a63c37ad776056008491958421d01cf86e555a7ef027c4",
+    "routegap/model.py": "e3cd431d94f3468f66324ecb35173c2ae0bef77508a4f083ae56850da1ee7a37",
+    "routegap/provenance.py": "ee5ae52da9be36d84a3a781ae653dda98fcfc6be9b18cd4c63b0653d0a0e912a",
+    "routegap/stats.py": "e22f7f6e09d603b04b579cb544d3ef534d0157a2787e2ccb71b46b454d69c542",
+    "routegap/storage.py": "8ea5363caa1dc541c34195ebdc9b27c6cbb9cde6db33052b775c6523c8fbbc64",
+    "run_pilot.py": "693852365776b0206d5db599161565e8014bc154dfb2994aed72c6159b6b887c",
+    "validate.py": "53b56147396b41576123dd24b84096a982a5a4bb68f393c4ae31598f4a3b0aa1",
+    "prepare.py": "0c44598501b963bded2dd4a22b965316dcfd727b240e4d64a950b316144835ba"
+  },
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.50.3",
+    "huggingface-hub": "0.30.2",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.5.3",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "requests": "2.34.2",
+    "pytest": "8.3.5",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0"
+  },
+  "dataset_sha256": "93ede046efabf9a08cc11d3496c14a9aee170af8056b799a331a70a7fa90e580",
+  "args": {
+    "split": "smoke",
+    "device": "cpu",
+    "k": 16,
+    "policy": "far",
+    "mode": "replay",
+    "window": "all",
+    "compact": false,
+    "reverse": false,
+    "texture": false,
+    "neutral": false,
+    "threads": 2,
+    "out": null
+  },
+  "config": {
+    "project": "RouteGap",
+    "seed": 173,
+    "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+    "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+    "prompt": "Is this animal a cat or a dog? Answer with one word.",
+    "reverse": "Is this animal a dog or a cat? Answer with one word.",
+    "n": {
+      "smoke": 2,
+      "pilot": 48,
+      "train": 320,
+      "dev": 80,
+      "test": 600,
+      "ood": 200
+    },
+    "ood_breeds": [
+      33,
+      34,
+      36,
+      37
+    ],
+    "primary": {
+      "k": 16,
+      "policy": "far",
+      "mode": "replay"
+    },
+    "bootstrap": 10000,
+    "full_ba": 0.85,
+    "full_joint": 0.7,
+    "signal": 0.5,
+    "rank": 0.7,
+    "min_abs_interaction": 0.5,
+    "alpha": 0.05,
+    "tolerance": 0.002
+  },
+  "python": "3.12.14",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.50.3",
+  "device": "x86_64",
+  "manifest_sha256": "087b75b43adcde94a89368ea9d47f45d1d90f89eae088d8aadab48a81a12de68",
+  "run_id": "35c69905-055d-4c88-bb47-fe6c03468f59"
+}

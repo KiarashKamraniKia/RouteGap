@@ -1,0 +1,8552 @@
+[
+ {
+  "id": "smoke-0000",
+  "split": "smoke",
+  "seed": 29944175,
+  "cat": "Maine_Coon_140",
+  "dog": "staffordshire_bull_terrier_105"
+ },
+ {
+  "id": "smoke-0001",
+  "split": "smoke",
+  "seed": 2015479717,
+  "cat": "Abyssinian_149",
+  "dog": "shiba_inu_11"
+ },
+ {
+  "id": "pilot-0000",
+  "split": "pilot",
+  "seed": 652001752,
+  "cat": "Bombay_186",
+  "dog": "american_bulldog_128"
+ },
+ {
+  "id": "pilot-0001",
+  "split": "pilot",
+  "seed": 1591767432,
+  "cat": "Maine_Coon_219",
+  "dog": "staffordshire_bull_terrier_181"
+ },
+ {
+  "id": "pilot-0002",
+  "split": "pilot",
+  "seed": 742420752,
+  "cat": "Maine_Coon_162",
+  "dog": "english_setter_115"
+ },
+ {
+  "id": "pilot-0003",
+  "split": "pilot",
+  "seed": 224115378,
+  "cat": "Maine_Coon_19",
+  "dog": "chihuahua_125"
+ },
+ {
+  "id": "pilot-0004",
+  "split": "pilot",
+  "seed": 2099209421,
+  "cat": "British_Shorthair_201",
+  "dog": "samoyed_103"
+ },
+ {
+  "id": "pilot-0005",
+  "split": "pilot",
+  "seed": 2116398471,
+  "cat": "Ragdoll_160",
+  "dog": "english_cocker_spaniel_149"
+ },
+ {
+  "id": "pilot-0006",
+  "split": "pilot",
+  "seed": 821071277,
+  "cat": "Abyssinian_170",
+  "dog": "pug_132"
+ },
+ {
+  "id": "pilot-0007",
+  "split": "pilot",
+  "seed": 1381334494,
+  "cat": "Birman_157",
+  "dog": "newfoundland_17"
+ },
+ {
+  "id": "pilot-0008",
+  "split": "pilot",
+  "seed": 403975484,
+  "cat": "Persian_132",
+  "dog": "american_pit_bull_terrier_176"
+ },
+ {
+  "id": "pilot-0009",
+  "split": "pilot",
+  "seed": 1417107527,
+  "cat": "Ragdoll_174",
+  "dog": "great_pyrenees_133"
+ },
+ {
+  "id": "pilot-0010",
+  "split": "pilot",
+  "seed": 858208415,
+  "cat": "Persian_201",
+  "dog": "miniature_pinscher_106"
+ },
+ {
+  "id": "pilot-0011",
+  "split": "pilot",
+  "seed": 2084566266,
+  "cat": "Egyptian_Mau_101",
+  "dog": "scottish_terrier_153"
+ },
+ {
+  "id": "pilot-0012",
+  "split": "pilot",
+  "seed": 653626067,
+  "cat": "Ragdoll_124",
+  "dog": "samoyed_17"
+ },
+ {
+  "id": "pilot-0013",
+  "split": "pilot",
+  "seed": 1641960903,
+  "cat": "British_Shorthair_205",
+  "dog": "pug_178"
+ },
+ {
+  "id": "pilot-0014",
+  "split": "pilot",
+  "seed": 477848044,
+  "cat": "British_Shorthair_193",
+  "dog": "keeshond_129"
+ },
+ {
+  "id": "pilot-0015",
+  "split": "pilot",
+  "seed": 1713399003,
+  "cat": "Abyssinian_100",
+  "dog": "newfoundland_168"
+ },
+ {
+  "id": "pilot-0016",
+  "split": "pilot",
+  "seed": 1550992664,
+  "cat": "Persian_112",
+  "dog": "american_bulldog_174"
+ },
+ {
+  "id": "pilot-0017",
+  "split": "pilot",
+  "seed": 192083704,
+  "cat": "British_Shorthair_178",
+  "dog": "newfoundland_145"
+ },
+ {
+  "id": "pilot-0018",
+  "split": "pilot",
+  "seed": 1106918869,
+  "cat": "Abyssinian_106",
+  "dog": "havanese_161"
+ },
+ {
+  "id": "pilot-0019",
+  "split": "pilot",
+  "seed": 1769723092,
+  "cat": "Bombay_103",
+  "dog": "newfoundland_148"
+ },
+ {
+  "id": "pilot-0020",
+  "split": "pilot",
+  "seed": 1082205653,
+  "cat": "Egyptian_Mau_160",
+  "dog": "boxer_125"
+ },
+ {
+  "id": "pilot-0021",
+  "split": "pilot",
+  "seed": 1469853785,
+  "cat": "Russian_Blue_116",
+  "dog": "boxer_174"
+ },
+ {
+  "id": "pilot-0022",
+  "split": "pilot",
+  "seed": 708298073,
+  "cat": "Bombay_106",
+  "dog": "japanese_chin_176"
+ },
+ {
+  "id": "pilot-0023",
+  "split": "pilot",
+  "seed": 200419704,
+  "cat": "Russian_Blue_118",
+  "dog": "staffordshire_bull_terrier_180"
+ },
+ {
+  "id": "pilot-0024",
+  "split": "pilot",
+  "seed": 573850983,
+  "cat": "Persian_170",
+  "dog": "boxer_109"
+ },
+ {
+  "id": "pilot-0025",
+  "split": "pilot",
+  "seed": 313836252,
+  "cat": "Birman_189",
+  "dog": "american_bulldog_135"
+ },
+ {
+  "id": "pilot-0026",
+  "split": "pilot",
+  "seed": 855242723,
+  "cat": "British_Shorthair_162",
+  "dog": "basset_hound_114"
+ },
+ {
+  "id": "pilot-0027",
+  "split": "pilot",
+  "seed": 1965417111,
+  "cat": "British_Shorthair_126",
+  "dog": "chihuahua_184"
+ },
+ {
+  "id": "pilot-0028",
+  "split": "pilot",
+  "seed": 1686608851,
+  "cat": "Egyptian_Mau_153",
+  "dog": "shiba_inu_127"
+ },
+ {
+  "id": "pilot-0029",
+  "split": "pilot",
+  "seed": 464952963,
+  "cat": "Bombay_148",
+  "dog": "pomeranian_105"
+ },
+ {
+  "id": "pilot-0030",
+  "split": "pilot",
+  "seed": 543335495,
+  "cat": "Bengal_125",
+  "dog": "newfoundland_131"
+ },
+ {
+  "id": "pilot-0031",
+  "split": "pilot",
+  "seed": 1205584631,
+  "cat": "Birman_149",
+  "dog": "chihuahua_140"
+ },
+ {
+  "id": "pilot-0032",
+  "split": "pilot",
+  "seed": 1935471536,
+  "cat": "Bengal_178",
+  "dog": "staffordshire_bull_terrier_123"
+ },
+ {
+  "id": "pilot-0033",
+  "split": "pilot",
+  "seed": 144803571,
+  "cat": "Egyptian_Mau_152",
+  "dog": "beagle_147"
+ },
+ {
+  "id": "pilot-0034",
+  "split": "pilot",
+  "seed": 1417750796,
+  "cat": "Ragdoll_185",
+  "dog": "american_bulldog_141"
+ },
+ {
+  "id": "pilot-0035",
+  "split": "pilot",
+  "seed": 1185656049,
+  "cat": "Abyssinian_102",
+  "dog": "japanese_chin_11"
+ },
+ {
+  "id": "pilot-0036",
+  "split": "pilot",
+  "seed": 869287508,
+  "cat": "Russian_Blue_177",
+  "dog": "great_pyrenees_120"
+ },
+ {
+  "id": "pilot-0037",
+  "split": "pilot",
+  "seed": 585534129,
+  "cat": "Birman_145",
+  "dog": "miniature_pinscher_139"
+ },
+ {
+  "id": "pilot-0038",
+  "split": "pilot",
+  "seed": 225541601,
+  "cat": "Maine_Coon_131",
+  "dog": "saint_bernard_100"
+ },
+ {
+  "id": "pilot-0039",
+  "split": "pilot",
+  "seed": 763297992,
+  "cat": "Persian_156",
+  "dog": "miniature_pinscher_137"
+ },
+ {
+  "id": "pilot-0040",
+  "split": "pilot",
+  "seed": 539928763,
+  "cat": "Birman_100",
+  "dog": "japanese_chin_121"
+ },
+ {
+  "id": "pilot-0041",
+  "split": "pilot",
+  "seed": 71026775,
+  "cat": "Maine_Coon_160",
+  "dog": "miniature_pinscher_157"
+ },
+ {
+  "id": "pilot-0042",
+  "split": "pilot",
+  "seed": 1752240778,
+  "cat": "Russian_Blue_160",
+  "dog": "miniature_pinscher_147"
+ },
+ {
+  "id": "pilot-0043",
+  "split": "pilot",
+  "seed": 1108037628,
+  "cat": "Russian_Blue_171",
+  "dog": "saint_bernard_104"
+ },
+ {
+  "id": "pilot-0044",
+  "split": "pilot",
+  "seed": 540901894,
+  "cat": "Maine_Coon_119",
+  "dog": "great_pyrenees_111"
+ },
+ {
+  "id": "pilot-0045",
+  "split": "pilot",
+  "seed": 862454757,
+  "cat": "Birman_120",
+  "dog": "saint_bernard_10"
+ },
+ {
+  "id": "pilot-0046",
+  "split": "pilot",
+  "seed": 1198515991,
+  "cat": "Egyptian_Mau_132",
+  "dog": "saint_bernard_130"
+ },
+ {
+  "id": "pilot-0047",
+  "split": "pilot",
+  "seed": 1144540315,
+  "cat": "Persian_147",
+  "dog": "leonberger_145"
+ },
+ {
+  "id": "train-0000",
+  "split": "train",
+  "seed": 1447386188,
+  "cat": "Persian_143",
+  "dog": "newfoundland_158"
+ },
+ {
+  "id": "train-0001",
+  "split": "train",
+  "seed": 1081768441,
+  "cat": "Birman_151",
+  "dog": "german_shorthaired_145"
+ },
+ {
+  "id": "train-0002",
+  "split": "train",
+  "seed": 1358437942,
+  "cat": "Abyssinian_105",
+  "dog": "german_shorthaired_146"
+ },
+ {
+  "id": "train-0003",
+  "split": "train",
+  "seed": 60511185,
+  "cat": "Abyssinian_16",
+  "dog": "havanese_167"
+ },
+ {
+  "id": "train-0004",
+  "split": "train",
+  "seed": 1980601827,
+  "cat": "Birman_177",
+  "dog": "german_shorthaired_172"
+ },
+ {
+  "id": "train-0005",
+  "split": "train",
+  "seed": 1346741059,
+  "cat": "Bombay_125",
+  "dog": "great_pyrenees_169"
+ },
+ {
+  "id": "train-0006",
+  "split": "train",
+  "seed": 847922131,
+  "cat": "Russian_Blue_122",
+  "dog": "scottish_terrier_101"
+ },
+ {
+  "id": "train-0007",
+  "split": "train",
+  "seed": 1587558771,
+  "cat": "Russian_Blue_136",
+  "dog": "newfoundland_118"
+ },
+ {
+  "id": "train-0008",
+  "split": "train",
+  "seed": 1574993962,
+  "cat": "Bengal_129",
+  "dog": "chihuahua_135"
+ },
+ {
+  "id": "train-0009",
+  "split": "train",
+  "seed": 500212868,
+  "cat": "Birman_129",
+  "dog": "saint_bernard_128"
+ },
+ {
+  "id": "train-0010",
+  "split": "train",
+  "seed": 1343420400,
+  "cat": "Bombay_146",
+  "dog": "shiba_inu_15"
+ },
+ {
+  "id": "train-0011",
+  "split": "train",
+  "seed": 1805916464,
+  "cat": "Russian_Blue_112",
+  "dog": "great_pyrenees_140"
+ },
+ {
+  "id": "train-0012",
+  "split": "train",
+  "seed": 459869278,
+  "cat": "British_Shorthair_163",
+  "dog": "english_cocker_spaniel_124"
+ },
+ {
+  "id": "train-0013",
+  "split": "train",
+  "seed": 1032934123,
+  "cat": "Ragdoll_198",
+  "dog": "english_cocker_spaniel_175"
+ },
+ {
+  "id": "train-0014",
+  "split": "train",
+  "seed": 1187944046,
+  "cat": "British_Shorthair_116",
+  "dog": "keeshond_12"
+ },
+ {
+  "id": "train-0015",
+  "split": "train",
+  "seed": 2131362376,
+  "cat": "Bombay_174",
+  "dog": "beagle_116"
+ },
+ {
+  "id": "train-0016",
+  "split": "train",
+  "seed": 1768344920,
+  "cat": "Ragdoll_153",
+  "dog": "leonberger_159"
+ },
+ {
+  "id": "train-0017",
+  "split": "train",
+  "seed": 836874918,
+  "cat": "Egyptian_Mau_123",
+  "dog": "german_shorthaired_131"
+ },
+ {
+  "id": "train-0018",
+  "split": "train",
+  "seed": 849146771,
+  "cat": "Ragdoll_125",
+  "dog": "german_shorthaired_184"
+ },
+ {
+  "id": "train-0019",
+  "split": "train",
+  "seed": 1139175734,
+  "cat": "British_Shorthair_105",
+  "dog": "american_bulldog_140"
+ },
+ {
+  "id": "train-0020",
+  "split": "train",
+  "seed": 983824551,
+  "cat": "Abyssinian_190",
+  "dog": "staffordshire_bull_terrier_111"
+ },
+ {
+  "id": "train-0021",
+  "split": "train",
+  "seed": 1328485839,
+  "cat": "Persian_126",
+  "dog": "german_shorthaired_13"
+ },
+ {
+  "id": "train-0022",
+  "split": "train",
+  "seed": 6740848,
+  "cat": "Persian_136",
+  "dog": "keeshond_113"
+ },
+ {
+  "id": "train-0023",
+  "split": "train",
+  "seed": 948810030,
+  "cat": "British_Shorthair_179",
+  "dog": "staffordshire_bull_terrier_137"
+ },
+ {
+  "id": "train-0024",
+  "split": "train",
+  "seed": 1091803405,
+  "cat": "Egyptian_Mau_181",
+  "dog": "havanese_139"
+ },
+ {
+  "id": "train-0025",
+  "split": "train",
+  "seed": 1054198887,
+  "cat": "Egyptian_Mau_127",
+  "dog": "havanese_173"
+ },
+ {
+  "id": "train-0026",
+  "split": "train",
+  "seed": 913131318,
+  "cat": "Persian_17",
+  "dog": "english_cocker_spaniel_166"
+ },
+ {
+  "id": "train-0027",
+  "split": "train",
+  "seed": 208090116,
+  "cat": "Maine_Coon_101",
+  "dog": "scottish_terrier_155"
+ },
+ {
+  "id": "train-0028",
+  "split": "train",
+  "seed": 831359202,
+  "cat": "Bengal_127",
+  "dog": "samoyed_164"
+ },
+ {
+  "id": "train-0029",
+  "split": "train",
+  "seed": 224247117,
+  "cat": "Egyptian_Mau_180",
+  "dog": "beagle_188"
+ },
+ {
+  "id": "train-0030",
+  "split": "train",
+  "seed": 443378242,
+  "cat": "British_Shorthair_120",
+  "dog": "american_pit_bull_terrier_119"
+ },
+ {
+  "id": "train-0031",
+  "split": "train",
+  "seed": 196604303,
+  "cat": "British_Shorthair_177",
+  "dog": "samoyed_113"
+ },
+ {
+  "id": "train-0032",
+  "split": "train",
+  "seed": 1300538514,
+  "cat": "Russian_Blue_123",
+  "dog": "staffordshire_bull_terrier_13"
+ },
+ {
+  "id": "train-0033",
+  "split": "train",
+  "seed": 1785784050,
+  "cat": "Abyssinian_155",
+  "dog": "havanese_149"
+ },
+ {
+  "id": "train-0034",
+  "split": "train",
+  "seed": 1756604661,
+  "cat": "British_Shorthair_125",
+  "dog": "shiba_inu_14"
+ },
+ {
+  "id": "train-0035",
+  "split": "train",
+  "seed": 1515666313,
+  "cat": "Russian_Blue_139",
+  "dog": "great_pyrenees_167"
+ },
+ {
+  "id": "train-0036",
+  "split": "train",
+  "seed": 2139804871,
+  "cat": "Russian_Blue_187",
+  "dog": "english_cocker_spaniel_176"
+ },
+ {
+  "id": "train-0037",
+  "split": "train",
+  "seed": 389829163,
+  "cat": "Birman_104",
+  "dog": "samoyed_158"
+ },
+ {
+  "id": "train-0038",
+  "split": "train",
+  "seed": 769857294,
+  "cat": "Bengal_188",
+  "dog": "english_cocker_spaniel_120"
+ },
+ {
+  "id": "train-0039",
+  "split": "train",
+  "seed": 644916603,
+  "cat": "Persian_106",
+  "dog": "english_setter_14"
+ },
+ {
+  "id": "train-0040",
+  "split": "train",
+  "seed": 1134318685,
+  "cat": "Egyptian_Mau_157",
+  "dog": "pomeranian_129"
+ },
+ {
+  "id": "train-0041",
+  "split": "train",
+  "seed": 277855074,
+  "cat": "British_Shorthair_185",
+  "dog": "chihuahua_108"
+ },
+ {
+  "id": "train-0042",
+  "split": "train",
+  "seed": 1380598492,
+  "cat": "Egyptian_Mau_156",
+  "dog": "havanese_157"
+ },
+ {
+  "id": "train-0043",
+  "split": "train",
+  "seed": 856876315,
+  "cat": "Birman_119",
+  "dog": "scottish_terrier_189"
+ },
+ {
+  "id": "train-0044",
+  "split": "train",
+  "seed": 1283909310,
+  "cat": "Bombay_153",
+  "dog": "english_cocker_spaniel_113"
+ },
+ {
+  "id": "train-0045",
+  "split": "train",
+  "seed": 501904853,
+  "cat": "Persian_162",
+  "dog": "leonberger_179"
+ },
+ {
+  "id": "train-0046",
+  "split": "train",
+  "seed": 1935561282,
+  "cat": "Ragdoll_151",
+  "dog": "pomeranian_118"
+ },
+ {
+  "id": "train-0047",
+  "split": "train",
+  "seed": 985070346,
+  "cat": "Maine_Coon_170",
+  "dog": "english_setter_150"
+ },
+ {
+  "id": "train-0048",
+  "split": "train",
+  "seed": 2133130629,
+  "cat": "Maine_Coon_106",
+  "dog": "english_setter_145"
+ },
+ {
+  "id": "train-0049",
+  "split": "train",
+  "seed": 1815550442,
+  "cat": "Russian_Blue_142",
+  "dog": "english_cocker_spaniel_173"
+ },
+ {
+  "id": "train-0050",
+  "split": "train",
+  "seed": 1465687658,
+  "cat": "Egyptian_Mau_189",
+  "dog": "japanese_chin_100"
+ },
+ {
+  "id": "train-0051",
+  "split": "train",
+  "seed": 1504734446,
+  "cat": "Bombay_120",
+  "dog": "miniature_pinscher_158"
+ },
+ {
+  "id": "train-0052",
+  "split": "train",
+  "seed": 506615941,
+  "cat": "Bengal_158",
+  "dog": "basset_hound_171"
+ },
+ {
+  "id": "train-0053",
+  "split": "train",
+  "seed": 1704318360,
+  "cat": "Egyptian_Mau_112",
+  "dog": "american_pit_bull_terrier_180"
+ },
+ {
+  "id": "train-0054",
+  "split": "train",
+  "seed": 1384339916,
+  "cat": "Bengal_18",
+  "dog": "chihuahua_185"
+ },
+ {
+  "id": "train-0055",
+  "split": "train",
+  "seed": 1122212674,
+  "cat": "Bombay_163",
+  "dog": "american_pit_bull_terrier_15"
+ },
+ {
+  "id": "train-0056",
+  "split": "train",
+  "seed": 1630454462,
+  "cat": "British_Shorthair_170",
+  "dog": "miniature_pinscher_101"
+ },
+ {
+  "id": "train-0057",
+  "split": "train",
+  "seed": 2106640066,
+  "cat": "Russian_Blue_101",
+  "dog": "english_setter_16"
+ },
+ {
+  "id": "train-0058",
+  "split": "train",
+  "seed": 90145545,
+  "cat": "Maine_Coon_150",
+  "dog": "saint_bernard_131"
+ },
+ {
+  "id": "train-0059",
+  "split": "train",
+  "seed": 1537205544,
+  "cat": "Bengal_154",
+  "dog": "boxer_175"
+ },
+ {
+  "id": "train-0060",
+  "split": "train",
+  "seed": 1264912389,
+  "cat": "Maine_Coon_116",
+  "dog": "miniature_pinscher_161"
+ },
+ {
+  "id": "train-0061",
+  "split": "train",
+  "seed": 1213549648,
+  "cat": "Bengal_124",
+  "dog": "american_pit_bull_terrier_152"
+ },
+ {
+  "id": "train-0062",
+  "split": "train",
+  "seed": 1310659430,
+  "cat": "Persian_164",
+  "dog": "chihuahua_151"
+ },
+ {
+  "id": "train-0063",
+  "split": "train",
+  "seed": 1576891173,
+  "cat": "Egyptian_Mau_144",
+  "dog": "english_setter_107"
+ },
+ {
+  "id": "train-0064",
+  "split": "train",
+  "seed": 2085029880,
+  "cat": "Bengal_116",
+  "dog": "havanese_137"
+ },
+ {
+  "id": "train-0065",
+  "split": "train",
+  "seed": 1915787290,
+  "cat": "Maine_Coon_138",
+  "dog": "chihuahua_180"
+ },
+ {
+  "id": "train-0066",
+  "split": "train",
+  "seed": 787317955,
+  "cat": "Bombay_107",
+  "dog": "boxer_126"
+ },
+ {
+  "id": "train-0067",
+  "split": "train",
+  "seed": 251410285,
+  "cat": "Maine_Coon_109",
+  "dog": "american_pit_bull_terrier_188"
+ },
+ {
+  "id": "train-0068",
+  "split": "train",
+  "seed": 1485064009,
+  "cat": "Birman_16",
+  "dog": "keeshond_119"
+ },
+ {
+  "id": "train-0069",
+  "split": "train",
+  "seed": 1475091038,
+  "cat": "Bengal_175",
+  "dog": "english_cocker_spaniel_10"
+ },
+ {
+  "id": "train-0070",
+  "split": "train",
+  "seed": 1210061082,
+  "cat": "Bombay_126",
+  "dog": "samoyed_147"
+ },
+ {
+  "id": "train-0071",
+  "split": "train",
+  "seed": 342580623,
+  "cat": "Abyssinian_164",
+  "dog": "american_pit_bull_terrier_144"
+ },
+ {
+  "id": "train-0072",
+  "split": "train",
+  "seed": 800356292,
+  "cat": "Bengal_169",
+  "dog": "scottish_terrier_166"
+ },
+ {
+  "id": "train-0073",
+  "split": "train",
+  "seed": 797929583,
+  "cat": "Abyssinian_165",
+  "dog": "english_setter_11"
+ },
+ {
+  "id": "train-0074",
+  "split": "train",
+  "seed": 1049443344,
+  "cat": "Bombay_171",
+  "dog": "german_shorthaired_117"
+ },
+ {
+  "id": "train-0075",
+  "split": "train",
+  "seed": 2144084686,
+  "cat": "Egyptian_Mau_130",
+  "dog": "english_setter_148"
+ },
+ {
+  "id": "train-0076",
+  "split": "train",
+  "seed": 986309564,
+  "cat": "Bombay_127",
+  "dog": "newfoundland_175"
+ },
+ {
+  "id": "train-0077",
+  "split": "train",
+  "seed": 816435981,
+  "cat": "Russian_Blue_151",
+  "dog": "american_pit_bull_terrier_173"
+ },
+ {
+  "id": "train-0078",
+  "split": "train",
+  "seed": 1460001789,
+  "cat": "Egyptian_Mau_175",
+  "dog": "saint_bernard_173"
+ },
+ {
+  "id": "train-0079",
+  "split": "train",
+  "seed": 510045127,
+  "cat": "Maine_Coon_110",
+  "dog": "miniature_pinscher_116"
+ },
+ {
+  "id": "train-0080",
+  "split": "train",
+  "seed": 1632538829,
+  "cat": "Abyssinian_104",
+  "dog": "saint_bernard_118"
+ },
+ {
+  "id": "train-0081",
+  "split": "train",
+  "seed": 636570837,
+  "cat": "Bengal_159",
+  "dog": "havanese_123"
+ },
+ {
+  "id": "train-0082",
+  "split": "train",
+  "seed": 55563266,
+  "cat": "British_Shorthair_161",
+  "dog": "shiba_inu_146"
+ },
+ {
+  "id": "train-0083",
+  "split": "train",
+  "seed": 1358390101,
+  "cat": "Bengal_172",
+  "dog": "miniature_pinscher_146"
+ },
+ {
+  "id": "train-0084",
+  "split": "train",
+  "seed": 713308374,
+  "cat": "Birman_121",
+  "dog": "english_setter_161"
+ },
+ {
+  "id": "train-0085",
+  "split": "train",
+  "seed": 541425559,
+  "cat": "Maine_Coon_139",
+  "dog": "staffordshire_bull_terrier_106"
+ },
+ {
+  "id": "train-0086",
+  "split": "train",
+  "seed": 1419330844,
+  "cat": "Russian_Blue_170",
+  "dog": "boxer_142"
+ },
+ {
+  "id": "train-0087",
+  "split": "train",
+  "seed": 509073776,
+  "cat": "Egyptian_Mau_148",
+  "dog": "leonberger_127"
+ },
+ {
+  "id": "train-0088",
+  "split": "train",
+  "seed": 380482098,
+  "cat": "Persian_195",
+  "dog": "basset_hound_156"
+ },
+ {
+  "id": "train-0089",
+  "split": "train",
+  "seed": 623454855,
+  "cat": "Birman_170",
+  "dog": "staffordshire_bull_terrier_141"
+ },
+ {
+  "id": "train-0090",
+  "split": "train",
+  "seed": 1084117097,
+  "cat": "British_Shorthair_188",
+  "dog": "basset_hound_108"
+ },
+ {
+  "id": "train-0091",
+  "split": "train",
+  "seed": 81337519,
+  "cat": "Bombay_180",
+  "dog": "havanese_124"
+ },
+ {
+  "id": "train-0092",
+  "split": "train",
+  "seed": 974168933,
+  "cat": "Bombay_175",
+  "dog": "keeshond_110"
+ },
+ {
+  "id": "train-0093",
+  "split": "train",
+  "seed": 141552473,
+  "cat": "Russian_Blue_133",
+  "dog": "american_pit_bull_terrier_141"
+ },
+ {
+  "id": "train-0094",
+  "split": "train",
+  "seed": 1547293347,
+  "cat": "Bengal_118",
+  "dog": "chihuahua_141"
+ },
+ {
+  "id": "train-0095",
+  "split": "train",
+  "seed": 1303554465,
+  "cat": "Persian_137",
+  "dog": "scottish_terrier_108"
+ },
+ {
+  "id": "train-0096",
+  "split": "train",
+  "seed": 657071615,
+  "cat": "Bengal_16",
+  "dog": "keeshond_149"
+ },
+ {
+  "id": "train-0097",
+  "split": "train",
+  "seed": 519624581,
+  "cat": "Egyptian_Mau_142",
+  "dog": "german_shorthaired_10"
+ },
+ {
+  "id": "train-0098",
+  "split": "train",
+  "seed": 1652274867,
+  "cat": "Persian_169",
+  "dog": "scottish_terrier_137"
+ },
+ {
+  "id": "train-0099",
+  "split": "train",
+  "seed": 1403782067,
+  "cat": "Abyssinian_129",
+  "dog": "american_bulldog_136"
+ },
+ {
+  "id": "train-0100",
+  "split": "train",
+  "seed": 1630790831,
+  "cat": "Persian_19",
+  "dog": "pomeranian_163"
+ },
+ {
+  "id": "train-0101",
+  "split": "train",
+  "seed": 388697478,
+  "cat": "Birman_135",
+  "dog": "staffordshire_bull_terrier_185"
+ },
+ {
+  "id": "train-0102",
+  "split": "train",
+  "seed": 338063214,
+  "cat": "British_Shorthair_123",
+  "dog": "american_bulldog_144"
+ },
+ {
+  "id": "train-0103",
+  "split": "train",
+  "seed": 265020922,
+  "cat": "Persian_165",
+  "dog": "shiba_inu_120"
+ },
+ {
+  "id": "train-0104",
+  "split": "train",
+  "seed": 1115657672,
+  "cat": "Russian_Blue_109",
+  "dog": "shiba_inu_128"
+ },
+ {
+  "id": "train-0105",
+  "split": "train",
+  "seed": 1849679496,
+  "cat": "British_Shorthair_187",
+  "dog": "scottish_terrier_143"
+ },
+ {
+  "id": "train-0106",
+  "split": "train",
+  "seed": 488139921,
+  "cat": "Ragdoll_13",
+  "dog": "pomeranian_101"
+ },
+ {
+  "id": "train-0107",
+  "split": "train",
+  "seed": 1120414967,
+  "cat": "British_Shorthair_112",
+  "dog": "havanese_13"
+ },
+ {
+  "id": "train-0108",
+  "split": "train",
+  "seed": 671892176,
+  "cat": "Bombay_108",
+  "dog": "pug_145"
+ },
+ {
+  "id": "train-0109",
+  "split": "train",
+  "seed": 1207359850,
+  "cat": "Ragdoll_192",
+  "dog": "beagle_122"
+ },
+ {
+  "id": "train-0110",
+  "split": "train",
+  "seed": 728473571,
+  "cat": "Egyptian_Mau_155",
+  "dog": "chihuahua_172"
+ },
+ {
+  "id": "train-0111",
+  "split": "train",
+  "seed": 473338583,
+  "cat": "Ragdoll_154",
+  "dog": "samoyed_134"
+ },
+ {
+  "id": "train-0112",
+  "split": "train",
+  "seed": 430333600,
+  "cat": "Maine_Coon_208",
+  "dog": "boxer_163"
+ },
+ {
+  "id": "train-0113",
+  "split": "train",
+  "seed": 1594137871,
+  "cat": "Maine_Coon_108",
+  "dog": "basset_hound_170"
+ },
+ {
+  "id": "train-0114",
+  "split": "train",
+  "seed": 1376838061,
+  "cat": "Bengal_13",
+  "dog": "american_bulldog_181"
+ },
+ {
+  "id": "train-0115",
+  "split": "train",
+  "seed": 1634831979,
+  "cat": "Egyptian_Mau_15",
+  "dog": "staffordshire_bull_terrier_108"
+ },
+ {
+  "id": "train-0116",
+  "split": "train",
+  "seed": 106088896,
+  "cat": "Ragdoll_177",
+  "dog": "samoyed_172"
+ },
+ {
+  "id": "train-0117",
+  "split": "train",
+  "seed": 1642926729,
+  "cat": "Birman_111",
+  "dog": "chihuahua_148"
+ },
+ {
+  "id": "train-0118",
+  "split": "train",
+  "seed": 1030736286,
+  "cat": "Abyssinian_157",
+  "dog": "saint_bernard_12"
+ },
+ {
+  "id": "train-0119",
+  "split": "train",
+  "seed": 2093313409,
+  "cat": "Ragdoll_148",
+  "dog": "american_pit_bull_terrier_155"
+ },
+ {
+  "id": "train-0120",
+  "split": "train",
+  "seed": 1082835526,
+  "cat": "Birman_176",
+  "dog": "pomeranian_181"
+ },
+ {
+  "id": "train-0121",
+  "split": "train",
+  "seed": 1036090985,
+  "cat": "Egyptian_Mau_14",
+  "dog": "american_bulldog_129"
+ },
+ {
+  "id": "train-0122",
+  "split": "train",
+  "seed": 1920501783,
+  "cat": "Maine_Coon_103",
+  "dog": "leonberger_131"
+ },
+ {
+  "id": "train-0123",
+  "split": "train",
+  "seed": 1546204365,
+  "cat": "Persian_190",
+  "dog": "pug_127"
+ },
+ {
+  "id": "train-0124",
+  "split": "train",
+  "seed": 1819620289,
+  "cat": "Maine_Coon_167",
+  "dog": "boxer_112"
+ },
+ {
+  "id": "train-0125",
+  "split": "train",
+  "seed": 720575980,
+  "cat": "Abyssinian_123",
+  "dog": "havanese_138"
+ },
+ {
+  "id": "train-0126",
+  "split": "train",
+  "seed": 169867664,
+  "cat": "Ragdoll_149",
+  "dog": "english_cocker_spaniel_185"
+ },
+ {
+  "id": "train-0127",
+  "split": "train",
+  "seed": 457623877,
+  "cat": "Bengal_171",
+  "dog": "havanese_152"
+ },
+ {
+  "id": "train-0128",
+  "split": "train",
+  "seed": 1191679882,
+  "cat": "Bengal_166",
+  "dog": "beagle_157"
+ },
+ {
+  "id": "train-0129",
+  "split": "train",
+  "seed": 62560081,
+  "cat": "Birman_161",
+  "dog": "basset_hound_164"
+ },
+ {
+  "id": "train-0130",
+  "split": "train",
+  "seed": 2010626981,
+  "cat": "British_Shorthair_137",
+  "dog": "keeshond_164"
+ },
+ {
+  "id": "train-0131",
+  "split": "train",
+  "seed": 573369691,
+  "cat": "Maine_Coon_203",
+  "dog": "pug_179"
+ },
+ {
+  "id": "train-0132",
+  "split": "train",
+  "seed": 2031888957,
+  "cat": "Egyptian_Mau_117",
+  "dog": "leonberger_169"
+ },
+ {
+  "id": "train-0133",
+  "split": "train",
+  "seed": 1134460800,
+  "cat": "Ragdoll_114",
+  "dog": "saint_bernard_141"
+ },
+ {
+  "id": "train-0134",
+  "split": "train",
+  "seed": 1189226764,
+  "cat": "Persian_10",
+  "dog": "american_bulldog_110"
+ },
+ {
+  "id": "train-0135",
+  "split": "train",
+  "seed": 1268252095,
+  "cat": "Persian_163",
+  "dog": "pug_166"
+ },
+ {
+  "id": "train-0136",
+  "split": "train",
+  "seed": 1544578824,
+  "cat": "Egyptian_Mau_107",
+  "dog": "newfoundland_135"
+ },
+ {
+  "id": "train-0137",
+  "split": "train",
+  "seed": 1398099576,
+  "cat": "Ragdoll_162",
+  "dog": "american_pit_bull_terrier_156"
+ },
+ {
+  "id": "train-0138",
+  "split": "train",
+  "seed": 1717544906,
+  "cat": "Ragdoll_111",
+  "dog": "leonberger_110"
+ },
+ {
+  "id": "train-0139",
+  "split": "train",
+  "seed": 1717051607,
+  "cat": "Bombay_113",
+  "dog": "boxer_136"
+ },
+ {
+  "id": "train-0140",
+  "split": "train",
+  "seed": 1293856133,
+  "cat": "Persian_192",
+  "dog": "great_pyrenees_15"
+ },
+ {
+  "id": "train-0141",
+  "split": "train",
+  "seed": 929917175,
+  "cat": "Abyssinian_156",
+  "dog": "shiba_inu_163"
+ },
+ {
+  "id": "train-0142",
+  "split": "train",
+  "seed": 362792530,
+  "cat": "Russian_Blue_191",
+  "dog": "great_pyrenees_13"
+ },
+ {
+  "id": "train-0143",
+  "split": "train",
+  "seed": 1183093781,
+  "cat": "British_Shorthair_118",
+  "dog": "american_bulldog_126"
+ },
+ {
+  "id": "train-0144",
+  "split": "train",
+  "seed": 471860381,
+  "cat": "Abyssinian_172",
+  "dog": "english_setter_174"
+ },
+ {
+  "id": "train-0145",
+  "split": "train",
+  "seed": 1253109807,
+  "cat": "Birman_114",
+  "dog": "pug_121"
+ },
+ {
+  "id": "train-0146",
+  "split": "train",
+  "seed": 1918099602,
+  "cat": "Egyptian_Mau_173",
+  "dog": "chihuahua_105"
+ },
+ {
+  "id": "train-0147",
+  "split": "train",
+  "seed": 1967285497,
+  "cat": "Abyssinian_196",
+  "dog": "newfoundland_129"
+ },
+ {
+  "id": "train-0148",
+  "split": "train",
+  "seed": 2026988263,
+  "cat": "Birman_102",
+  "dog": "american_bulldog_164"
+ },
+ {
+  "id": "train-0149",
+  "split": "train",
+  "seed": 158392918,
+  "cat": "Russian_Blue_179",
+  "dog": "american_pit_bull_terrier_187"
+ },
+ {
+  "id": "train-0150",
+  "split": "train",
+  "seed": 273352083,
+  "cat": "Ragdoll_137",
+  "dog": "great_pyrenees_122"
+ },
+ {
+  "id": "train-0151",
+  "split": "train",
+  "seed": 1981569438,
+  "cat": "Russian_Blue_119",
+  "dog": "pomeranian_148"
+ },
+ {
+  "id": "train-0152",
+  "split": "train",
+  "seed": 1558616031,
+  "cat": "Russian_Blue_14",
+  "dog": "american_pit_bull_terrier_172"
+ },
+ {
+  "id": "train-0153",
+  "split": "train",
+  "seed": 627914498,
+  "cat": "Birman_109",
+  "dog": "samoyed_168"
+ },
+ {
+  "id": "train-0154",
+  "split": "train",
+  "seed": 1865836617,
+  "cat": "Ragdoll_201",
+  "dog": "scottish_terrier_119"
+ },
+ {
+  "id": "train-0155",
+  "split": "train",
+  "seed": 1424343124,
+  "cat": "Egyptian_Mau_110",
+  "dog": "english_cocker_spaniel_16"
+ },
+ {
+  "id": "train-0156",
+  "split": "train",
+  "seed": 536662972,
+  "cat": "Birman_146",
+  "dog": "german_shorthaired_133"
+ },
+ {
+  "id": "train-0157",
+  "split": "train",
+  "seed": 2052363721,
+  "cat": "Bengal_151",
+  "dog": "beagle_129"
+ },
+ {
+  "id": "train-0158",
+  "split": "train",
+  "seed": 1584267335,
+  "cat": "Maine_Coon_159",
+  "dog": "leonberger_184"
+ },
+ {
+  "id": "train-0159",
+  "split": "train",
+  "seed": 229375789,
+  "cat": "Egyptian_Mau_118",
+  "dog": "scottish_terrier_178"
+ },
+ {
+  "id": "train-0160",
+  "split": "train",
+  "seed": 1297565794,
+  "cat": "Egyptian_Mau_109",
+  "dog": "newfoundland_185"
+ },
+ {
+  "id": "train-0161",
+  "split": "train",
+  "seed": 794324141,
+  "cat": "British_Shorthair_135",
+  "dog": "japanese_chin_164"
+ },
+ {
+  "id": "train-0162",
+  "split": "train",
+  "seed": 873356869,
+  "cat": "Maine_Coon_155",
+  "dog": "pug_18"
+ },
+ {
+  "id": "train-0163",
+  "split": "train",
+  "seed": 1651337614,
+  "cat": "British_Shorthair_101",
+  "dog": "english_cocker_spaniel_13"
+ },
+ {
+  "id": "train-0164",
+  "split": "train",
+  "seed": 1449467887,
+  "cat": "Birman_125",
+  "dog": "pug_17"
+ },
+ {
+  "id": "train-0165",
+  "split": "train",
+  "seed": 481282460,
+  "cat": "Russian_Blue_107",
+  "dog": "beagle_176"
+ },
+ {
+  "id": "train-0166",
+  "split": "train",
+  "seed": 1770765204,
+  "cat": "Persian_217",
+  "dog": "chihuahua_168"
+ },
+ {
+  "id": "train-0167",
+  "split": "train",
+  "seed": 453062943,
+  "cat": "Russian_Blue_168",
+  "dog": "basset_hound_149"
+ },
+ {
+  "id": "train-0168",
+  "split": "train",
+  "seed": 665379212,
+  "cat": "Bengal_180",
+  "dog": "german_shorthaired_114"
+ },
+ {
+  "id": "train-0169",
+  "split": "train",
+  "seed": 2117618545,
+  "cat": "Bengal_179",
+  "dog": "pomeranian_116"
+ },
+ {
+  "id": "train-0170",
+  "split": "train",
+  "seed": 2048579408,
+  "cat": "Persian_116",
+  "dog": "leonberger_10"
+ },
+ {
+  "id": "train-0171",
+  "split": "train",
+  "seed": 322427136,
+  "cat": "Abyssinian_148",
+  "dog": "shiba_inu_175"
+ },
+ {
+  "id": "train-0172",
+  "split": "train",
+  "seed": 331378381,
+  "cat": "Birman_123",
+  "dog": "havanese_112"
+ },
+ {
+  "id": "train-0173",
+  "split": "train",
+  "seed": 631010413,
+  "cat": "Maine_Coon_191",
+  "dog": "american_bulldog_119"
+ },
+ {
+  "id": "train-0174",
+  "split": "train",
+  "seed": 577610988,
+  "cat": "Bombay_134",
+  "dog": "newfoundland_141"
+ },
+ {
+  "id": "train-0175",
+  "split": "train",
+  "seed": 1914131277,
+  "cat": "Russian_Blue_1",
+  "dog": "beagle_169"
+ },
+ {
+  "id": "train-0176",
+  "split": "train",
+  "seed": 1885757292,
+  "cat": "Abyssinian_142",
+  "dog": "beagle_133"
+ },
+ {
+  "id": "train-0177",
+  "split": "train",
+  "seed": 620907964,
+  "cat": "Abyssinian_110",
+  "dog": "newfoundland_161"
+ },
+ {
+  "id": "train-0178",
+  "split": "train",
+  "seed": 1644834037,
+  "cat": "Egyptian_Mau_197",
+  "dog": "beagle_167"
+ },
+ {
+  "id": "train-0179",
+  "split": "train",
+  "seed": 451920441,
+  "cat": "Egyptian_Mau_172",
+  "dog": "staffordshire_bull_terrier_127"
+ },
+ {
+  "id": "train-0180",
+  "split": "train",
+  "seed": 1003209582,
+  "cat": "Russian_Blue_174",
+  "dog": "english_cocker_spaniel_100"
+ },
+ {
+  "id": "train-0181",
+  "split": "train",
+  "seed": 234891617,
+  "cat": "Maine_Coon_134",
+  "dog": "english_setter_104"
+ },
+ {
+  "id": "train-0182",
+  "split": "train",
+  "seed": 983677145,
+  "cat": "Bengal_103",
+  "dog": "shiba_inu_136"
+ },
+ {
+  "id": "train-0183",
+  "split": "train",
+  "seed": 569372353,
+  "cat": "Ragdoll_183",
+  "dog": "shiba_inu_103"
+ },
+ {
+  "id": "train-0184",
+  "split": "train",
+  "seed": 1649175966,
+  "cat": "Russian_Blue_100",
+  "dog": "leonberger_183"
+ },
+ {
+  "id": "train-0185",
+  "split": "train",
+  "seed": 1159793902,
+  "cat": "Egyptian_Mau_188",
+  "dog": "beagle_187"
+ },
+ {
+  "id": "train-0186",
+  "split": "train",
+  "seed": 1779545947,
+  "cat": "Russian_Blue_117",
+  "dog": "keeshond_144"
+ },
+ {
+  "id": "train-0187",
+  "split": "train",
+  "seed": 849470202,
+  "cat": "Bengal_138",
+  "dog": "japanese_chin_126"
+ },
+ {
+  "id": "train-0188",
+  "split": "train",
+  "seed": 1760971169,
+  "cat": "Russian_Blue_159",
+  "dog": "newfoundland_10"
+ },
+ {
+  "id": "train-0189",
+  "split": "train",
+  "seed": 597494242,
+  "cat": "Persian_187",
+  "dog": "shiba_inu_102"
+ },
+ {
+  "id": "train-0190",
+  "split": "train",
+  "seed": 154430190,
+  "cat": "Ragdoll_116",
+  "dog": "havanese_163"
+ },
+ {
+  "id": "train-0191",
+  "split": "train",
+  "seed": 1188960274,
+  "cat": "Birman_155",
+  "dog": "havanese_185"
+ },
+ {
+  "id": "train-0192",
+  "split": "train",
+  "seed": 631924861,
+  "cat": "Ragdoll_127",
+  "dog": "great_pyrenees_187"
+ },
+ {
+  "id": "train-0193",
+  "split": "train",
+  "seed": 1613927710,
+  "cat": "Maine_Coon_205",
+  "dog": "german_shorthaired_169"
+ },
+ {
+  "id": "train-0194",
+  "split": "train",
+  "seed": 2040152872,
+  "cat": "Abyssinian_140",
+  "dog": "boxer_130"
+ },
+ {
+  "id": "train-0195",
+  "split": "train",
+  "seed": 1709243389,
+  "cat": "Persian_175",
+  "dog": "miniature_pinscher_123"
+ },
+ {
+  "id": "train-0196",
+  "split": "train",
+  "seed": 219477352,
+  "cat": "Birman_110",
+  "dog": "american_bulldog_143"
+ },
+ {
+  "id": "train-0197",
+  "split": "train",
+  "seed": 1412551694,
+  "cat": "Birman_153",
+  "dog": "chihuahua_170"
+ },
+ {
+  "id": "train-0198",
+  "split": "train",
+  "seed": 694452884,
+  "cat": "British_Shorthair_141",
+  "dog": "pomeranian_189"
+ },
+ {
+  "id": "train-0199",
+  "split": "train",
+  "seed": 2061375916,
+  "cat": "Bombay_114",
+  "dog": "american_bulldog_187"
+ },
+ {
+  "id": "train-0200",
+  "split": "train",
+  "seed": 1682396638,
+  "cat": "Bombay_131",
+  "dog": "great_pyrenees_151"
+ },
+ {
+  "id": "train-0201",
+  "split": "train",
+  "seed": 1229782645,
+  "cat": "Ragdoll_180",
+  "dog": "keeshond_116"
+ },
+ {
+  "id": "train-0202",
+  "split": "train",
+  "seed": 1044302178,
+  "cat": "Persian_120",
+  "dog": "basset_hound_137"
+ },
+ {
+  "id": "train-0203",
+  "split": "train",
+  "seed": 1438145868,
+  "cat": "Egyptian_Mau_121",
+  "dog": "keeshond_14"
+ },
+ {
+  "id": "train-0204",
+  "split": "train",
+  "seed": 1239839171,
+  "cat": "Russian_Blue_178",
+  "dog": "havanese_116"
+ },
+ {
+  "id": "train-0205",
+  "split": "train",
+  "seed": 1504713004,
+  "cat": "Egyptian_Mau_120",
+  "dog": "staffordshire_bull_terrier_125"
+ },
+ {
+  "id": "train-0206",
+  "split": "train",
+  "seed": 1554013242,
+  "cat": "Bengal_113",
+  "dog": "scottish_terrier_184"
+ },
+ {
+  "id": "train-0207",
+  "split": "train",
+  "seed": 1769970323,
+  "cat": "Russian_Blue_200",
+  "dog": "shiba_inu_134"
+ },
+ {
+  "id": "train-0208",
+  "split": "train",
+  "seed": 930735649,
+  "cat": "Bengal_141",
+  "dog": "pug_12"
+ },
+ {
+  "id": "train-0209",
+  "split": "train",
+  "seed": 738289484,
+  "cat": "Egyptian_Mau_104",
+  "dog": "american_bulldog_201"
+ },
+ {
+  "id": "train-0210",
+  "split": "train",
+  "seed": 933200735,
+  "cat": "Birman_136",
+  "dog": "samoyed_100"
+ },
+ {
+  "id": "train-0211",
+  "split": "train",
+  "seed": 1972659134,
+  "cat": "Maine_Coon_158",
+  "dog": "staffordshire_bull_terrier_121"
+ },
+ {
+  "id": "train-0212",
+  "split": "train",
+  "seed": 217111267,
+  "cat": "Russian_Blue_154",
+  "dog": "samoyed_117"
+ },
+ {
+  "id": "train-0213",
+  "split": "train",
+  "seed": 1287647497,
+  "cat": "Egyptian_Mau_141",
+  "dog": "newfoundland_124"
+ },
+ {
+  "id": "train-0214",
+  "split": "train",
+  "seed": 820274157,
+  "cat": "British_Shorthair_153",
+  "dog": "beagle_108"
+ },
+ {
+  "id": "train-0215",
+  "split": "train",
+  "seed": 775647800,
+  "cat": "Persian_135",
+  "dog": "english_setter_146"
+ },
+ {
+  "id": "train-0216",
+  "split": "train",
+  "seed": 92342215,
+  "cat": "Persian_128",
+  "dog": "basset_hound_12"
+ },
+ {
+  "id": "train-0217",
+  "split": "train",
+  "seed": 1734999632,
+  "cat": "Ragdoll_100",
+  "dog": "miniature_pinscher_160"
+ },
+ {
+  "id": "train-0218",
+  "split": "train",
+  "seed": 1207788421,
+  "cat": "Abyssinian_117",
+  "dog": "scottish_terrier_127"
+ },
+ {
+  "id": "train-0219",
+  "split": "train",
+  "seed": 2033179797,
+  "cat": "Persian_172",
+  "dog": "boxer_10"
+ },
+ {
+  "id": "train-0220",
+  "split": "train",
+  "seed": 787950256,
+  "cat": "Bengal_165",
+  "dog": "keeshond_13"
+ },
+ {
+  "id": "train-0221",
+  "split": "train",
+  "seed": 262232584,
+  "cat": "Ragdoll_10",
+  "dog": "chihuahua_186"
+ },
+ {
+  "id": "train-0222",
+  "split": "train",
+  "seed": 566659377,
+  "cat": "Persian_213",
+  "dog": "english_setter_155"
+ },
+ {
+  "id": "train-0223",
+  "split": "train",
+  "seed": 468444762,
+  "cat": "Persian_173",
+  "dog": "great_pyrenees_128"
+ },
+ {
+  "id": "train-0224",
+  "split": "train",
+  "seed": 390053748,
+  "cat": "Russian_Blue_16",
+  "dog": "american_pit_bull_terrier_112"
+ },
+ {
+  "id": "train-0225",
+  "split": "train",
+  "seed": 2147447944,
+  "cat": "Birman_188",
+  "dog": "shiba_inu_155"
+ },
+ {
+  "id": "train-0226",
+  "split": "train",
+  "seed": 938307928,
+  "cat": "British_Shorthair_167",
+  "dog": "chihuahua_116"
+ },
+ {
+  "id": "train-0227",
+  "split": "train",
+  "seed": 1456861562,
+  "cat": "British_Shorthair_210",
+  "dog": "boxer_122"
+ },
+ {
+  "id": "train-0228",
+  "split": "train",
+  "seed": 1982729267,
+  "cat": "Birman_115",
+  "dog": "american_pit_bull_terrier_160"
+ },
+ {
+  "id": "train-0229",
+  "split": "train",
+  "seed": 600784814,
+  "cat": "Abyssinian_111",
+  "dog": "newfoundland_132"
+ },
+ {
+  "id": "train-0230",
+  "split": "train",
+  "seed": 1225625472,
+  "cat": "Persian_161",
+  "dog": "shiba_inu_126"
+ },
+ {
+  "id": "train-0231",
+  "split": "train",
+  "seed": 1509984389,
+  "cat": "British_Shorthair_151",
+  "dog": "keeshond_146"
+ },
+ {
+  "id": "train-0232",
+  "split": "train",
+  "seed": 580192812,
+  "cat": "Russian_Blue_188",
+  "dog": "miniature_pinscher_13"
+ },
+ {
+  "id": "train-0233",
+  "split": "train",
+  "seed": 1124299441,
+  "cat": "Persian_115",
+  "dog": "beagle_100"
+ },
+ {
+  "id": "train-0234",
+  "split": "train",
+  "seed": 1388034255,
+  "cat": "Bombay_119",
+  "dog": "german_shorthaired_155"
+ },
+ {
+  "id": "train-0235",
+  "split": "train",
+  "seed": 952029131,
+  "cat": "Maine_Coon_151",
+  "dog": "boxer_153"
+ },
+ {
+  "id": "train-0236",
+  "split": "train",
+  "seed": 1140206517,
+  "cat": "Persian_186",
+  "dog": "shiba_inu_196"
+ },
+ {
+  "id": "train-0237",
+  "split": "train",
+  "seed": 1303616635,
+  "cat": "Ragdoll_113",
+  "dog": "english_cocker_spaniel_144"
+ },
+ {
+  "id": "train-0238",
+  "split": "train",
+  "seed": 484485541,
+  "cat": "Egyptian_Mau_100",
+  "dog": "leonberger_143"
+ },
+ {
+  "id": "train-0239",
+  "split": "train",
+  "seed": 1962104377,
+  "cat": "Russian_Blue_10",
+  "dog": "english_setter_181"
+ },
+ {
+  "id": "train-0240",
+  "split": "train",
+  "seed": 188684553,
+  "cat": "British_Shorthair_165",
+  "dog": "pomeranian_115"
+ },
+ {
+  "id": "train-0241",
+  "split": "train",
+  "seed": 1089550711,
+  "cat": "Persian_117",
+  "dog": "shiba_inu_158"
+ },
+ {
+  "id": "train-0242",
+  "split": "train",
+  "seed": 813403541,
+  "cat": "Bombay_115",
+  "dog": "boxer_132"
+ },
+ {
+  "id": "train-0243",
+  "split": "train",
+  "seed": 1379377494,
+  "cat": "Maine_Coon_128",
+  "dog": "chihuahua_109"
+ },
+ {
+  "id": "train-0244",
+  "split": "train",
+  "seed": 2006458094,
+  "cat": "British_Shorthair_181",
+  "dog": "newfoundland_180"
+ },
+ {
+  "id": "train-0245",
+  "split": "train",
+  "seed": 1588248915,
+  "cat": "Egyptian_Mau_12",
+  "dog": "saint_bernard_124"
+ },
+ {
+  "id": "train-0246",
+  "split": "train",
+  "seed": 1406026005,
+  "cat": "Maine_Coon_173",
+  "dog": "american_bulldog_173"
+ },
+ {
+  "id": "train-0247",
+  "split": "train",
+  "seed": 1644706702,
+  "cat": "Abyssinian_12",
+  "dog": "pug_186"
+ },
+ {
+  "id": "train-0248",
+  "split": "train",
+  "seed": 1178787082,
+  "cat": "Persian_14",
+  "dog": "english_cocker_spaniel_161"
+ },
+ {
+  "id": "train-0249",
+  "split": "train",
+  "seed": 363758095,
+  "cat": "Ragdoll_117",
+  "dog": "keeshond_157"
+ },
+ {
+  "id": "train-0250",
+  "split": "train",
+  "seed": 653783760,
+  "cat": "Ragdoll_171",
+  "dog": "miniature_pinscher_172"
+ },
+ {
+  "id": "train-0251",
+  "split": "train",
+  "seed": 1103931777,
+  "cat": "Abyssinian_158",
+  "dog": "german_shorthaired_162"
+ },
+ {
+  "id": "train-0252",
+  "split": "train",
+  "seed": 1075242981,
+  "cat": "British_Shorthair_100",
+  "dog": "beagle_113"
+ },
+ {
+  "id": "train-0253",
+  "split": "train",
+  "seed": 233439766,
+  "cat": "Ragdoll_158",
+  "dog": "miniature_pinscher_119"
+ },
+ {
+  "id": "train-0254",
+  "split": "train",
+  "seed": 1624103752,
+  "cat": "Bengal_117",
+  "dog": "english_setter_124"
+ },
+ {
+  "id": "train-0255",
+  "split": "train",
+  "seed": 1956354098,
+  "cat": "Russian_Blue_161",
+  "dog": "american_bulldog_133"
+ },
+ {
+  "id": "train-0256",
+  "split": "train",
+  "seed": 1698687193,
+  "cat": "Russian_Blue_12",
+  "dog": "shiba_inu_129"
+ },
+ {
+  "id": "train-0257",
+  "split": "train",
+  "seed": 637444046,
+  "cat": "Bengal_187",
+  "dog": "japanese_chin_147"
+ },
+ {
+  "id": "train-0258",
+  "split": "train",
+  "seed": 944250467,
+  "cat": "Bengal_143",
+  "dog": "american_pit_bull_terrier_116"
+ },
+ {
+  "id": "train-0259",
+  "split": "train",
+  "seed": 1879529469,
+  "cat": "Bombay_133",
+  "dog": "english_cocker_spaniel_103"
+ },
+ {
+  "id": "train-0260",
+  "split": "train",
+  "seed": 464903504,
+  "cat": "Abyssinian_11",
+  "dog": "boxer_170"
+ },
+ {
+  "id": "train-0261",
+  "split": "train",
+  "seed": 249451521,
+  "cat": "Bombay_102",
+  "dog": "miniature_pinscher_12"
+ },
+ {
+  "id": "train-0262",
+  "split": "train",
+  "seed": 1346633811,
+  "cat": "Maine_Coon_213",
+  "dog": "miniature_pinscher_136"
+ },
+ {
+  "id": "train-0263",
+  "split": "train",
+  "seed": 403112226,
+  "cat": "Russian_Blue_102",
+  "dog": "newfoundland_14"
+ },
+ {
+  "id": "train-0264",
+  "split": "train",
+  "seed": 1316314158,
+  "cat": "Bengal_155",
+  "dog": "keeshond_175"
+ },
+ {
+  "id": "train-0265",
+  "split": "train",
+  "seed": 2021210817,
+  "cat": "Bombay_191",
+  "dog": "german_shorthaired_15"
+ },
+ {
+  "id": "train-0266",
+  "split": "train",
+  "seed": 1311975309,
+  "cat": "Abyssinian_124",
+  "dog": "pug_135"
+ },
+ {
+  "id": "train-0267",
+  "split": "train",
+  "seed": 98860820,
+  "cat": "Persian_174",
+  "dog": "beagle_101"
+ },
+ {
+  "id": "train-0268",
+  "split": "train",
+  "seed": 146241090,
+  "cat": "British_Shorthair_184",
+  "dog": "miniature_pinscher_10"
+ },
+ {
+  "id": "train-0269",
+  "split": "train",
+  "seed": 237232962,
+  "cat": "Birman_138",
+  "dog": "basset_hound_175"
+ },
+ {
+  "id": "train-0270",
+  "split": "train",
+  "seed": 1529074750,
+  "cat": "Bombay_164",
+  "dog": "english_cocker_spaniel_128"
+ },
+ {
+  "id": "train-0271",
+  "split": "train",
+  "seed": 737964562,
+  "cat": "Egyptian_Mau_102",
+  "dog": "leonberger_173"
+ },
+ {
+  "id": "train-0272",
+  "split": "train",
+  "seed": 1611079808,
+  "cat": "Ragdoll_194",
+  "dog": "samoyed_128"
+ },
+ {
+  "id": "train-0273",
+  "split": "train",
+  "seed": 1450184771,
+  "cat": "Persian_193",
+  "dog": "miniature_pinscher_143"
+ },
+ {
+  "id": "train-0274",
+  "split": "train",
+  "seed": 2087873713,
+  "cat": "Bengal_114",
+  "dog": "shiba_inu_171"
+ },
+ {
+  "id": "train-0275",
+  "split": "train",
+  "seed": 723940304,
+  "cat": "Bombay_121",
+  "dog": "samoyed_156"
+ },
+ {
+  "id": "train-0276",
+  "split": "train",
+  "seed": 609840444,
+  "cat": "Ragdoll_179",
+  "dog": "basset_hound_101"
+ },
+ {
+  "id": "train-0277",
+  "split": "train",
+  "seed": 1193411057,
+  "cat": "Russian_Blue_157",
+  "dog": "staffordshire_bull_terrier_143"
+ },
+ {
+  "id": "train-0278",
+  "split": "train",
+  "seed": 1411314649,
+  "cat": "Abyssinian_18",
+  "dog": "german_shorthaired_108"
+ },
+ {
+  "id": "train-0279",
+  "split": "train",
+  "seed": 476431747,
+  "cat": "British_Shorthair_107",
+  "dog": "english_setter_166"
+ },
+ {
+  "id": "train-0280",
+  "split": "train",
+  "seed": 1573483994,
+  "cat": "Abyssinian_107",
+  "dog": "saint_bernard_147"
+ },
+ {
+  "id": "train-0281",
+  "split": "train",
+  "seed": 1155676919,
+  "cat": "Bombay_168",
+  "dog": "boxer_127"
+ },
+ {
+  "id": "train-0282",
+  "split": "train",
+  "seed": 1002010527,
+  "cat": "Ragdoll_1",
+  "dog": "american_bulldog_115"
+ },
+ {
+  "id": "train-0283",
+  "split": "train",
+  "seed": 432399763,
+  "cat": "Bombay_129",
+  "dog": "japanese_chin_134"
+ },
+ {
+  "id": "train-0284",
+  "split": "train",
+  "seed": 1105209484,
+  "cat": "Ragdoll_186",
+  "dog": "havanese_134"
+ },
+ {
+  "id": "train-0285",
+  "split": "train",
+  "seed": 583447146,
+  "cat": "Russian_Blue_197",
+  "dog": "newfoundland_110"
+ },
+ {
+  "id": "train-0286",
+  "split": "train",
+  "seed": 285865946,
+  "cat": "British_Shorthair_108",
+  "dog": "german_shorthaired_113"
+ },
+ {
+  "id": "train-0287",
+  "split": "train",
+  "seed": 808782748,
+  "cat": "British_Shorthair_15",
+  "dog": "american_pit_bull_terrier_109"
+ },
+ {
+  "id": "train-0288",
+  "split": "train",
+  "seed": 1678792157,
+  "cat": "Abyssinian_101",
+  "dog": "american_bulldog_167"
+ },
+ {
+  "id": "train-0289",
+  "split": "train",
+  "seed": 737526388,
+  "cat": "Bombay_144",
+  "dog": "great_pyrenees_127"
+ },
+ {
+  "id": "train-0290",
+  "split": "train",
+  "seed": 1758971530,
+  "cat": "Bombay_193",
+  "dog": "beagle_119"
+ },
+ {
+  "id": "train-0291",
+  "split": "train",
+  "seed": 856517613,
+  "cat": "Abyssinian_134",
+  "dog": "saint_bernard_125"
+ },
+ {
+  "id": "train-0292",
+  "split": "train",
+  "seed": 1613964144,
+  "cat": "Russian_Blue_175",
+  "dog": "newfoundland_16"
+ },
+ {
+  "id": "train-0293",
+  "split": "train",
+  "seed": 92632753,
+  "cat": "Birman_107",
+  "dog": "beagle_115"
+ },
+ {
+  "id": "train-0294",
+  "split": "train",
+  "seed": 862221876,
+  "cat": "Bengal_149",
+  "dog": "keeshond_182"
+ },
+ {
+  "id": "train-0295",
+  "split": "train",
+  "seed": 2089129306,
+  "cat": "Birman_167",
+  "dog": "american_pit_bull_terrier_135"
+ },
+ {
+  "id": "train-0296",
+  "split": "train",
+  "seed": 1203476941,
+  "cat": "Ragdoll_181",
+  "dog": "american_bulldog_114"
+ },
+ {
+  "id": "train-0297",
+  "split": "train",
+  "seed": 244784735,
+  "cat": "Egyptian_Mau_194",
+  "dog": "newfoundland_163"
+ },
+ {
+  "id": "train-0298",
+  "split": "train",
+  "seed": 225035575,
+  "cat": "Maine_Coon_214",
+  "dog": "newfoundland_147"
+ },
+ {
+  "id": "train-0299",
+  "split": "train",
+  "seed": 76497978,
+  "cat": "Maine_Coon_147",
+  "dog": "staffordshire_bull_terrier_1"
+ },
+ {
+  "id": "train-0300",
+  "split": "train",
+  "seed": 1790765690,
+  "cat": "British_Shorthair_186",
+  "dog": "japanese_chin_156"
+ },
+ {
+  "id": "train-0301",
+  "split": "train",
+  "seed": 1169013996,
+  "cat": "Russian_Blue_103",
+  "dog": "german_shorthaired_152"
+ },
+ {
+  "id": "train-0302",
+  "split": "train",
+  "seed": 1320731826,
+  "cat": "Abyssinian_112",
+  "dog": "newfoundland_133"
+ },
+ {
+  "id": "train-0303",
+  "split": "train",
+  "seed": 1587594225,
+  "cat": "British_Shorthair_200",
+  "dog": "basset_hound_11"
+ },
+ {
+  "id": "train-0304",
+  "split": "train",
+  "seed": 471201031,
+  "cat": "Abyssinian_130",
+  "dog": "pomeranian_180"
+ },
+ {
+  "id": "train-0305",
+  "split": "train",
+  "seed": 2002456198,
+  "cat": "Ragdoll_12",
+  "dog": "basset_hound_118"
+ },
+ {
+  "id": "train-0306",
+  "split": "train",
+  "seed": 1749195525,
+  "cat": "Maine_Coon_152",
+  "dog": "newfoundland_128"
+ },
+ {
+  "id": "train-0307",
+  "split": "train",
+  "seed": 299214075,
+  "cat": "Persian_176",
+  "dog": "chihuahua_171"
+ },
+ {
+  "id": "train-0308",
+  "split": "train",
+  "seed": 799642923,
+  "cat": "Abyssinian_125",
+  "dog": "saint_bernard_167"
+ },
+ {
+  "id": "train-0309",
+  "split": "train",
+  "seed": 1558438603,
+  "cat": "Birman_154",
+  "dog": "shiba_inu_141"
+ },
+ {
+  "id": "train-0310",
+  "split": "train",
+  "seed": 2104538204,
+  "cat": "Persian_160",
+  "dog": "saint_bernard_176"
+ },
+ {
+  "id": "train-0311",
+  "split": "train",
+  "seed": 693907016,
+  "cat": "Maine_Coon_187",
+  "dog": "great_pyrenees_189"
+ },
+ {
+  "id": "train-0312",
+  "split": "train",
+  "seed": 1877247722,
+  "cat": "Birman_147",
+  "dog": "staffordshire_bull_terrier_136"
+ },
+ {
+  "id": "train-0313",
+  "split": "train",
+  "seed": 147286511,
+  "cat": "Maine_Coon_211",
+  "dog": "newfoundland_179"
+ },
+ {
+  "id": "train-0314",
+  "split": "train",
+  "seed": 698606691,
+  "cat": "Russian_Blue_173",
+  "dog": "beagle_158"
+ },
+ {
+  "id": "train-0315",
+  "split": "train",
+  "seed": 435392633,
+  "cat": "Ragdoll_104",
+  "dog": "staffordshire_bull_terrier_126"
+ },
+ {
+  "id": "train-0316",
+  "split": "train",
+  "seed": 1442294899,
+  "cat": "Maine_Coon_141",
+  "dog": "american_bulldog_125"
+ },
+ {
+  "id": "train-0317",
+  "split": "train",
+  "seed": 1839970123,
+  "cat": "Birman_168",
+  "dog": "newfoundland_174"
+ },
+ {
+  "id": "train-0318",
+  "split": "train",
+  "seed": 1695938069,
+  "cat": "Ragdoll_147",
+  "dog": "shiba_inu_199"
+ },
+ {
+  "id": "train-0319",
+  "split": "train",
+  "seed": 397420386,
+  "cat": "Bombay_116",
+  "dog": "havanese_155"
+ },
+ {
+  "id": "dev-0000",
+  "split": "dev",
+  "seed": 1052913363,
+  "cat": "Bengal_126",
+  "dog": "newfoundland_13"
+ },
+ {
+  "id": "dev-0001",
+  "split": "dev",
+  "seed": 97574620,
+  "cat": "Bengal_152",
+  "dog": "miniature_pinscher_11"
+ },
+ {
+  "id": "dev-0002",
+  "split": "dev",
+  "seed": 1287849612,
+  "cat": "Bombay_128",
+  "dog": "pug_117"
+ },
+ {
+  "id": "dev-0003",
+  "split": "dev",
+  "seed": 929801297,
+  "cat": "Bengal_130",
+  "dog": "keeshond_133"
+ },
+ {
+  "id": "dev-0004",
+  "split": "dev",
+  "seed": 485745547,
+  "cat": "Egyptian_Mau_124",
+  "dog": "pug_142"
+ },
+ {
+  "id": "dev-0005",
+  "split": "dev",
+  "seed": 1480082750,
+  "cat": "British_Shorthair_164",
+  "dog": "pug_143"
+ },
+ {
+  "id": "dev-0006",
+  "split": "dev",
+  "seed": 317445608,
+  "cat": "Birman_181",
+  "dog": "newfoundland_122"
+ },
+ {
+  "id": "dev-0007",
+  "split": "dev",
+  "seed": 2092560101,
+  "cat": "Bengal_10",
+  "dog": "english_setter_171"
+ },
+ {
+  "id": "dev-0008",
+  "split": "dev",
+  "seed": 1414115323,
+  "cat": "Abyssinian_13",
+  "dog": "pomeranian_122"
+ },
+ {
+  "id": "dev-0009",
+  "split": "dev",
+  "seed": 2033715837,
+  "cat": "Egyptian_Mau_13",
+  "dog": "american_bulldog_109"
+ },
+ {
+  "id": "dev-0010",
+  "split": "dev",
+  "seed": 1787748229,
+  "cat": "British_Shorthair_133",
+  "dog": "pomeranian_158"
+ },
+ {
+  "id": "dev-0011",
+  "split": "dev",
+  "seed": 2142956555,
+  "cat": "Egyptian_Mau_150",
+  "dog": "saint_bernard_189"
+ },
+ {
+  "id": "dev-0012",
+  "split": "dev",
+  "seed": 928902570,
+  "cat": "Maine_Coon_10",
+  "dog": "english_cocker_spaniel_140"
+ },
+ {
+  "id": "dev-0013",
+  "split": "dev",
+  "seed": 1147387086,
+  "cat": "Abyssinian_146",
+  "dog": "german_shorthaired_134"
+ },
+ {
+  "id": "dev-0014",
+  "split": "dev",
+  "seed": 1872457505,
+  "cat": "Russian_Blue_169",
+  "dog": "american_bulldog_199"
+ },
+ {
+  "id": "dev-0015",
+  "split": "dev",
+  "seed": 582979171,
+  "cat": "Ragdoll_196",
+  "dog": "pug_187"
+ },
+ {
+  "id": "dev-0016",
+  "split": "dev",
+  "seed": 309816789,
+  "cat": "Russian_Blue_166",
+  "dog": "basset_hound_132"
+ },
+ {
+  "id": "dev-0017",
+  "split": "dev",
+  "seed": 2080407722,
+  "cat": "Bengal_15",
+  "dog": "newfoundland_112"
+ },
+ {
+  "id": "dev-0018",
+  "split": "dev",
+  "seed": 974168777,
+  "cat": "Persian_159",
+  "dog": "shiba_inu_121"
+ },
+ {
+  "id": "dev-0019",
+  "split": "dev",
+  "seed": 1864472695,
+  "cat": "Persian_179",
+  "dog": "miniature_pinscher_135"
+ },
+ {
+  "id": "dev-0020",
+  "split": "dev",
+  "seed": 2028349709,
+  "cat": "Persian_191",
+  "dog": "samoyed_190"
+ },
+ {
+  "id": "dev-0021",
+  "split": "dev",
+  "seed": 31820855,
+  "cat": "Bengal_120",
+  "dog": "staffordshire_bull_terrier_144"
+ },
+ {
+  "id": "dev-0022",
+  "split": "dev",
+  "seed": 1939032430,
+  "cat": "Ragdoll_170",
+  "dog": "american_bulldog_161"
+ },
+ {
+  "id": "dev-0023",
+  "split": "dev",
+  "seed": 1178116696,
+  "cat": "Bombay_16",
+  "dog": "pomeranian_157"
+ },
+ {
+  "id": "dev-0024",
+  "split": "dev",
+  "seed": 571884619,
+  "cat": "Persian_134",
+  "dog": "havanese_121"
+ },
+ {
+  "id": "dev-0025",
+  "split": "dev",
+  "seed": 1302190357,
+  "cat": "Birman_143",
+  "dog": "english_cocker_spaniel_102"
+ },
+ {
+  "id": "dev-0026",
+  "split": "dev",
+  "seed": 1145339707,
+  "cat": "Ragdoll_187",
+  "dog": "newfoundland_187"
+ },
+ {
+  "id": "dev-0027",
+  "split": "dev",
+  "seed": 450106482,
+  "cat": "Ragdoll_119",
+  "dog": "chihuahua_189"
+ },
+ {
+  "id": "dev-0028",
+  "split": "dev",
+  "seed": 1459477487,
+  "cat": "British_Shorthair_144",
+  "dog": "pug_183"
+ },
+ {
+  "id": "dev-0029",
+  "split": "dev",
+  "seed": 513446227,
+  "cat": "Birman_160",
+  "dog": "leonberger_139"
+ },
+ {
+  "id": "dev-0030",
+  "split": "dev",
+  "seed": 1202088093,
+  "cat": "Ragdoll_107",
+  "dog": "miniature_pinscher_107"
+ },
+ {
+  "id": "dev-0031",
+  "split": "dev",
+  "seed": 398425201,
+  "cat": "Birman_156",
+  "dog": "newfoundland_137"
+ },
+ {
+  "id": "dev-0032",
+  "split": "dev",
+  "seed": 798949405,
+  "cat": "Maine_Coon_193",
+  "dog": "pomeranian_136"
+ },
+ {
+  "id": "dev-0033",
+  "split": "dev",
+  "seed": 1097150455,
+  "cat": "Ragdoll_138",
+  "dog": "chihuahua_157"
+ },
+ {
+  "id": "dev-0034",
+  "split": "dev",
+  "seed": 704015797,
+  "cat": "Abyssinian_183",
+  "dog": "miniature_pinscher_183"
+ },
+ {
+  "id": "dev-0035",
+  "split": "dev",
+  "seed": 1058778471,
+  "cat": "Ragdoll_146",
+  "dog": "saint_bernard_15"
+ },
+ {
+  "id": "dev-0036",
+  "split": "dev",
+  "seed": 1457745832,
+  "cat": "Bengal_115",
+  "dog": "leonberger_17"
+ },
+ {
+  "id": "dev-0037",
+  "split": "dev",
+  "seed": 600709716,
+  "cat": "Ragdoll_172",
+  "dog": "english_setter_139"
+ },
+ {
+  "id": "dev-0038",
+  "split": "dev",
+  "seed": 129901294,
+  "cat": "Russian_Blue_143",
+  "dog": "japanese_chin_162"
+ },
+ {
+  "id": "dev-0039",
+  "split": "dev",
+  "seed": 1456276040,
+  "cat": "Abyssinian_128",
+  "dog": "boxer_100"
+ },
+ {
+  "id": "dev-0040",
+  "split": "dev",
+  "seed": 305927674,
+  "cat": "Bombay_137",
+  "dog": "chihuahua_131"
+ },
+ {
+  "id": "dev-0041",
+  "split": "dev",
+  "seed": 703055239,
+  "cat": "Ragdoll_175",
+  "dog": "newfoundland_115"
+ },
+ {
+  "id": "dev-0042",
+  "split": "dev",
+  "seed": 485189611,
+  "cat": "Birman_144",
+  "dog": "beagle_107"
+ },
+ {
+  "id": "dev-0043",
+  "split": "dev",
+  "seed": 1973254719,
+  "cat": "Bombay_140",
+  "dog": "havanese_119"
+ },
+ {
+  "id": "dev-0044",
+  "split": "dev",
+  "seed": 786245372,
+  "cat": "Russian_Blue_131",
+  "dog": "saint_bernard_179"
+ },
+ {
+  "id": "dev-0045",
+  "split": "dev",
+  "seed": 1804647360,
+  "cat": "Bengal_11",
+  "dog": "pomeranian_138"
+ },
+ {
+  "id": "dev-0046",
+  "split": "dev",
+  "seed": 626752806,
+  "cat": "Persian_100",
+  "dog": "scottish_terrier_112"
+ },
+ {
+  "id": "dev-0047",
+  "split": "dev",
+  "seed": 883702893,
+  "cat": "Bengal_106",
+  "dog": "saint_bernard_116"
+ },
+ {
+  "id": "dev-0048",
+  "split": "dev",
+  "seed": 991007098,
+  "cat": "Bombay_176",
+  "dog": "boxer_187"
+ },
+ {
+  "id": "dev-0049",
+  "split": "dev",
+  "seed": 1466466214,
+  "cat": "Ragdoll_190",
+  "dog": "leonberger_118"
+ },
+ {
+  "id": "dev-0050",
+  "split": "dev",
+  "seed": 582253804,
+  "cat": "Russian_Blue_17",
+  "dog": "beagle_127"
+ },
+ {
+  "id": "dev-0051",
+  "split": "dev",
+  "seed": 1405784613,
+  "cat": "Egyptian_Mau_143",
+  "dog": "german_shorthaired_174"
+ },
+ {
+  "id": "dev-0052",
+  "split": "dev",
+  "seed": 489257501,
+  "cat": "Birman_142",
+  "dog": "great_pyrenees_130"
+ },
+ {
+  "id": "dev-0053",
+  "split": "dev",
+  "seed": 652977914,
+  "cat": "Bengal_185",
+  "dog": "pomeranian_149"
+ },
+ {
+  "id": "dev-0054",
+  "split": "dev",
+  "seed": 1521493158,
+  "cat": "Persian_149",
+  "dog": "samoyed_18"
+ },
+ {
+  "id": "dev-0055",
+  "split": "dev",
+  "seed": 512709142,
+  "cat": "Ragdoll_133",
+  "dog": "scottish_terrier_150"
+ },
+ {
+  "id": "dev-0056",
+  "split": "dev",
+  "seed": 1612423436,
+  "cat": "Persian_182",
+  "dog": "english_cocker_spaniel_153"
+ },
+ {
+  "id": "dev-0057",
+  "split": "dev",
+  "seed": 394053762,
+  "cat": "Maine_Coon_186",
+  "dog": "pug_16"
+ },
+ {
+  "id": "dev-0058",
+  "split": "dev",
+  "seed": 491796167,
+  "cat": "British_Shorthair_155",
+  "dog": "scottish_terrier_187"
+ },
+ {
+  "id": "dev-0059",
+  "split": "dev",
+  "seed": 401754612,
+  "cat": "Bombay_156",
+  "dog": "german_shorthaired_122"
+ },
+ {
+  "id": "dev-0060",
+  "split": "dev",
+  "seed": 872285564,
+  "cat": "Russian_Blue_199",
+  "dog": "chihuahua_190"
+ },
+ {
+  "id": "dev-0061",
+  "split": "dev",
+  "seed": 1163929957,
+  "cat": "Russian_Blue_172",
+  "dog": "leonberger_114"
+ },
+ {
+  "id": "dev-0062",
+  "split": "dev",
+  "seed": 244669303,
+  "cat": "Abyssinian_191",
+  "dog": "staffordshire_bull_terrier_107"
+ },
+ {
+  "id": "dev-0063",
+  "split": "dev",
+  "seed": 2129099226,
+  "cat": "Birman_132",
+  "dog": "staffordshire_bull_terrier_139"
+ },
+ {
+  "id": "dev-0064",
+  "split": "dev",
+  "seed": 1993965337,
+  "cat": "Russian_Blue_184",
+  "dog": "pug_157"
+ },
+ {
+  "id": "dev-0065",
+  "split": "dev",
+  "seed": 611907273,
+  "cat": "Persian_188",
+  "dog": "keeshond_162"
+ },
+ {
+  "id": "dev-0066",
+  "split": "dev",
+  "seed": 1717767030,
+  "cat": "Egyptian_Mau_174",
+  "dog": "beagle_166"
+ },
+ {
+  "id": "dev-0067",
+  "split": "dev",
+  "seed": 1178953642,
+  "cat": "Ragdoll_130",
+  "dog": "english_cocker_spaniel_169"
+ },
+ {
+  "id": "dev-0068",
+  "split": "dev",
+  "seed": 730220416,
+  "cat": "Persian_197",
+  "dog": "newfoundland_190"
+ },
+ {
+  "id": "dev-0069",
+  "split": "dev",
+  "seed": 1604966451,
+  "cat": "Birman_175",
+  "dog": "saint_bernard_172"
+ },
+ {
+  "id": "dev-0070",
+  "split": "dev",
+  "seed": 1437953866,
+  "cat": "Abyssinian_133",
+  "dog": "german_shorthaired_178"
+ },
+ {
+  "id": "dev-0071",
+  "split": "dev",
+  "seed": 204976419,
+  "cat": "Persian_107",
+  "dog": "saint_bernard_166"
+ },
+ {
+  "id": "dev-0072",
+  "split": "dev",
+  "seed": 1505082666,
+  "cat": "Birman_173",
+  "dog": "american_bulldog_198"
+ },
+ {
+  "id": "dev-0073",
+  "split": "dev",
+  "seed": 1618260403,
+  "cat": "Birman_137",
+  "dog": "miniature_pinscher_121"
+ },
+ {
+  "id": "dev-0074",
+  "split": "dev",
+  "seed": 971321857,
+  "cat": "Egyptian_Mau_184",
+  "dog": "pug_161"
+ },
+ {
+  "id": "dev-0075",
+  "split": "dev",
+  "seed": 418836431,
+  "cat": "Bengal_12",
+  "dog": "miniature_pinscher_154"
+ },
+ {
+  "id": "dev-0076",
+  "split": "dev",
+  "seed": 1102584284,
+  "cat": "Maine_Coon_168",
+  "dog": "american_bulldog_147"
+ },
+ {
+  "id": "dev-0077",
+  "split": "dev",
+  "seed": 1588071398,
+  "cat": "Egyptian_Mau_114",
+  "dog": "leonberger_126"
+ },
+ {
+  "id": "dev-0078",
+  "split": "dev",
+  "seed": 1260902467,
+  "cat": "British_Shorthair_176",
+  "dog": "american_bulldog_153"
+ },
+ {
+  "id": "dev-0079",
+  "split": "dev",
+  "seed": 1876945961,
+  "cat": "Russian_Blue_13",
+  "dog": "english_cocker_spaniel_112"
+ },
+ {
+  "id": "test-0000",
+  "split": "test",
+  "seed": 461380319,
+  "cat": "Bengal_57",
+  "dog": "miniature_pinscher_21"
+ },
+ {
+  "id": "test-0001",
+  "split": "test",
+  "seed": 1809399415,
+  "cat": "Persian_97",
+  "dog": "great_pyrenees_1"
+ },
+ {
+  "id": "test-0002",
+  "split": "test",
+  "seed": 823900491,
+  "cat": "Birman_71",
+  "dog": "german_shorthaired_79"
+ },
+ {
+  "id": "test-0003",
+  "split": "test",
+  "seed": 1276884094,
+  "cat": "Bengal_64",
+  "dog": "havanese_97"
+ },
+ {
+  "id": "test-0004",
+  "split": "test",
+  "seed": 338896301,
+  "cat": "Bombay_27",
+  "dog": "samoyed_59"
+ },
+ {
+  "id": "test-0005",
+  "split": "test",
+  "seed": 767944317,
+  "cat": "Persian_239",
+  "dog": "newfoundland_24"
+ },
+ {
+  "id": "test-0006",
+  "split": "test",
+  "seed": 423290184,
+  "cat": "Abyssinian_88",
+  "dog": "pug_71"
+ },
+ {
+  "id": "test-0007",
+  "split": "test",
+  "seed": 468085152,
+  "cat": "Egyptian_Mau_45",
+  "dog": "japanese_chin_68"
+ },
+ {
+  "id": "test-0008",
+  "split": "test",
+  "seed": 1948711858,
+  "cat": "Ragdoll_95",
+  "dog": "american_bulldog_42"
+ },
+ {
+  "id": "test-0009",
+  "split": "test",
+  "seed": 1594702346,
+  "cat": "Maine_Coon_265",
+  "dog": "keeshond_81"
+ },
+ {
+  "id": "test-0010",
+  "split": "test",
+  "seed": 1628930245,
+  "cat": "Bengal_27",
+  "dog": "great_pyrenees_195"
+ },
+ {
+  "id": "test-0011",
+  "split": "test",
+  "seed": 238091281,
+  "cat": "Maine_Coon_66",
+  "dog": "beagle_195"
+ },
+ {
+  "id": "test-0012",
+  "split": "test",
+  "seed": 1153221896,
+  "cat": "Bombay_87",
+  "dog": "pug_38"
+ },
+ {
+  "id": "test-0013",
+  "split": "test",
+  "seed": 1950645475,
+  "cat": "Abyssinian_51",
+  "dog": "german_shorthaired_54"
+ },
+ {
+  "id": "test-0014",
+  "split": "test",
+  "seed": 1498964125,
+  "cat": "Russian_Blue_86",
+  "dog": "havanese_87"
+ },
+ {
+  "id": "test-0015",
+  "split": "test",
+  "seed": 2068046160,
+  "cat": "Maine_Coon_30",
+  "dog": "beagle_37"
+ },
+ {
+  "id": "test-0016",
+  "split": "test",
+  "seed": 1854300178,
+  "cat": "Bengal_6",
+  "dog": "staffordshire_bull_terrier_33"
+ },
+ {
+  "id": "test-0017",
+  "split": "test",
+  "seed": 1069388856,
+  "cat": "Russian_Blue_222",
+  "dog": "chihuahua_39"
+ },
+ {
+  "id": "test-0018",
+  "split": "test",
+  "seed": 1971060646,
+  "cat": "Egyptian_Mau_43",
+  "dog": "german_shorthaired_31"
+ },
+ {
+  "id": "test-0019",
+  "split": "test",
+  "seed": 1540089158,
+  "cat": "Ragdoll_94",
+  "dog": "keeshond_29"
+ },
+ {
+  "id": "test-0020",
+  "split": "test",
+  "seed": 1732085388,
+  "cat": "Birman_59",
+  "dog": "newfoundland_200"
+ },
+ {
+  "id": "test-0021",
+  "split": "test",
+  "seed": 376578920,
+  "cat": "Bombay_77",
+  "dog": "english_setter_98"
+ },
+ {
+  "id": "test-0022",
+  "split": "test",
+  "seed": 828970768,
+  "cat": "Russian_Blue_207",
+  "dog": "american_pit_bull_terrier_75"
+ },
+ {
+  "id": "test-0023",
+  "split": "test",
+  "seed": 1730444004,
+  "cat": "British_Shorthair_68",
+  "dog": "scottish_terrier_61"
+ },
+ {
+  "id": "test-0024",
+  "split": "test",
+  "seed": 1332614057,
+  "cat": "Ragdoll_26",
+  "dog": "basset_hound_93"
+ },
+ {
+  "id": "test-0025",
+  "split": "test",
+  "seed": 1328559695,
+  "cat": "Russian_Blue_221",
+  "dog": "newfoundland_37"
+ },
+ {
+  "id": "test-0026",
+  "split": "test",
+  "seed": 718637369,
+  "cat": "Abyssinian_48",
+  "dog": "english_cocker_spaniel_60"
+ },
+ {
+  "id": "test-0027",
+  "split": "test",
+  "seed": 199962405,
+  "cat": "Maine_Coon_29",
+  "dog": "pomeranian_35"
+ },
+ {
+  "id": "test-0028",
+  "split": "test",
+  "seed": 2089521855,
+  "cat": "Birman_46",
+  "dog": "staffordshire_bull_terrier_32"
+ },
+ {
+  "id": "test-0029",
+  "split": "test",
+  "seed": 1314952884,
+  "cat": "Persian_265",
+  "dog": "pomeranian_61"
+ },
+ {
+  "id": "test-0030",
+  "split": "test",
+  "seed": 1543365655,
+  "cat": "British_Shorthair_71",
+  "dog": "boxer_45"
+ },
+ {
+  "id": "test-0031",
+  "split": "test",
+  "seed": 122298413,
+  "cat": "Bombay_202",
+  "dog": "american_bulldog_220"
+ },
+ {
+  "id": "test-0032",
+  "split": "test",
+  "seed": 1453625080,
+  "cat": "Persian_64",
+  "dog": "havanese_28"
+ },
+ {
+  "id": "test-0033",
+  "split": "test",
+  "seed": 890903815,
+  "cat": "Egyptian_Mau_83",
+  "dog": "newfoundland_81"
+ },
+ {
+  "id": "test-0034",
+  "split": "test",
+  "seed": 133763690,
+  "cat": "Maine_Coon_8",
+  "dog": "english_setter_93"
+ },
+ {
+  "id": "test-0035",
+  "split": "test",
+  "seed": 680203096,
+  "cat": "British_Shorthair_70",
+  "dog": "samoyed_53"
+ },
+ {
+  "id": "test-0036",
+  "split": "test",
+  "seed": 1340362911,
+  "cat": "Russian_Blue_79",
+  "dog": "miniature_pinscher_77"
+ },
+ {
+  "id": "test-0037",
+  "split": "test",
+  "seed": 862518885,
+  "cat": "Maine_Coon_67",
+  "dog": "english_setter_51"
+ },
+ {
+  "id": "test-0038",
+  "split": "test",
+  "seed": 643752123,
+  "cat": "Maine_Coon_54",
+  "dog": "saint_bernard_8"
+ },
+ {
+  "id": "test-0039",
+  "split": "test",
+  "seed": 400524364,
+  "cat": "Russian_Blue_21",
+  "dog": "boxer_79"
+ },
+ {
+  "id": "test-0040",
+  "split": "test",
+  "seed": 930893516,
+  "cat": "Bombay_70",
+  "dog": "boxer_197"
+ },
+ {
+  "id": "test-0041",
+  "split": "test",
+  "seed": 1213393139,
+  "cat": "Russian_Blue_48",
+  "dog": "boxer_88"
+ },
+ {
+  "id": "test-0042",
+  "split": "test",
+  "seed": 2001365080,
+  "cat": "Egyptian_Mau_28",
+  "dog": "japanese_chin_50"
+ },
+ {
+  "id": "test-0043",
+  "split": "test",
+  "seed": 622159664,
+  "cat": "Birman_93",
+  "dog": "beagle_55"
+ },
+ {
+  "id": "test-0044",
+  "split": "test",
+  "seed": 1806066192,
+  "cat": "British_Shorthair_6",
+  "dog": "chihuahua_64"
+ },
+ {
+  "id": "test-0045",
+  "split": "test",
+  "seed": 201589671,
+  "cat": "Persian_89",
+  "dog": "miniature_pinscher_29"
+ },
+ {
+  "id": "test-0046",
+  "split": "test",
+  "seed": 1696711866,
+  "cat": "Egyptian_Mau_6",
+  "dog": "beagle_50"
+ },
+ {
+  "id": "test-0047",
+  "split": "test",
+  "seed": 938583106,
+  "cat": "British_Shorthair_26",
+  "dog": "pug_60"
+ },
+ {
+  "id": "test-0048",
+  "split": "test",
+  "seed": 1021932397,
+  "cat": "Bombay_8",
+  "dog": "american_pit_bull_terrier_4"
+ },
+ {
+  "id": "test-0049",
+  "split": "test",
+  "seed": 380252845,
+  "cat": "Maine_Coon_71",
+  "dog": "miniature_pinscher_99"
+ },
+ {
+  "id": "test-0050",
+  "split": "test",
+  "seed": 791877618,
+  "cat": "Bengal_33",
+  "dog": "pomeranian_67"
+ },
+ {
+  "id": "test-0051",
+  "split": "test",
+  "seed": 1602300822,
+  "cat": "Russian_Blue_99",
+  "dog": "beagle_95"
+ },
+ {
+  "id": "test-0052",
+  "split": "test",
+  "seed": 1476371856,
+  "cat": "Russian_Blue_32",
+  "dog": "miniature_pinscher_90"
+ },
+ {
+  "id": "test-0053",
+  "split": "test",
+  "seed": 1433392773,
+  "cat": "Russian_Blue_98",
+  "dog": "staffordshire_bull_terrier_63"
+ },
+ {
+  "id": "test-0054",
+  "split": "test",
+  "seed": 69515914,
+  "cat": "Maine_Coon_87",
+  "dog": "leonberger_89"
+ },
+ {
+  "id": "test-0055",
+  "split": "test",
+  "seed": 39834012,
+  "cat": "Persian_90",
+  "dog": "german_shorthaired_91"
+ },
+ {
+  "id": "test-0056",
+  "split": "test",
+  "seed": 1742550013,
+  "cat": "Persian_59",
+  "dog": "german_shorthaired_193"
+ },
+ {
+  "id": "test-0057",
+  "split": "test",
+  "seed": 1160717350,
+  "cat": "Bengal_86",
+  "dog": "samoyed_71"
+ },
+ {
+  "id": "test-0058",
+  "split": "test",
+  "seed": 1358701276,
+  "cat": "Maine_Coon_267",
+  "dog": "boxer_49"
+ },
+ {
+  "id": "test-0059",
+  "split": "test",
+  "seed": 470799819,
+  "cat": "British_Shorthair_21",
+  "dog": "pomeranian_70"
+ },
+ {
+  "id": "test-0060",
+  "split": "test",
+  "seed": 1706736989,
+  "cat": "Maine_Coon_84",
+  "dog": "samoyed_34"
+ },
+ {
+  "id": "test-0061",
+  "split": "test",
+  "seed": 1689664930,
+  "cat": "Ragdoll_71",
+  "dog": "basset_hound_21"
+ },
+ {
+  "id": "test-0062",
+  "split": "test",
+  "seed": 174533812,
+  "cat": "Persian_233",
+  "dog": "shiba_inu_64"
+ },
+ {
+  "id": "test-0063",
+  "split": "test",
+  "seed": 1377471245,
+  "cat": "Egyptian_Mau_221",
+  "dog": "staffordshire_bull_terrier_8"
+ },
+ {
+  "id": "test-0064",
+  "split": "test",
+  "seed": 1908800390,
+  "cat": "Abyssinian_57",
+  "dog": "german_shorthaired_93"
+ },
+ {
+  "id": "test-0065",
+  "split": "test",
+  "seed": 1692925582,
+  "cat": "British_Shorthair_275",
+  "dog": "american_pit_bull_terrier_49"
+ },
+ {
+  "id": "test-0066",
+  "split": "test",
+  "seed": 1596750386,
+  "cat": "Maine_Coon_79",
+  "dog": "american_pit_bull_terrier_5"
+ },
+ {
+  "id": "test-0067",
+  "split": "test",
+  "seed": 660723830,
+  "cat": "Russian_Blue_54",
+  "dog": "english_cocker_spaniel_5"
+ },
+ {
+  "id": "test-0068",
+  "split": "test",
+  "seed": 1905539065,
+  "cat": "Russian_Blue_95",
+  "dog": "english_setter_200"
+ },
+ {
+  "id": "test-0069",
+  "split": "test",
+  "seed": 115652298,
+  "cat": "Bombay_83",
+  "dog": "shiba_inu_66"
+ },
+ {
+  "id": "test-0070",
+  "split": "test",
+  "seed": 180086953,
+  "cat": "Bengal_192",
+  "dog": "saint_bernard_62"
+ },
+ {
+  "id": "test-0071",
+  "split": "test",
+  "seed": 1093778917,
+  "cat": "Abyssinian_30",
+  "dog": "newfoundland_23"
+ },
+ {
+  "id": "test-0072",
+  "split": "test",
+  "seed": 1068603317,
+  "cat": "Birman_79",
+  "dog": "beagle_69"
+ },
+ {
+  "id": "test-0073",
+  "split": "test",
+  "seed": 2102997696,
+  "cat": "Birman_84",
+  "dog": "scottish_terrier_196"
+ },
+ {
+  "id": "test-0074",
+  "split": "test",
+  "seed": 325461352,
+  "cat": "Russian_Blue_64",
+  "dog": "leonberger_70"
+ },
+ {
+  "id": "test-0075",
+  "split": "test",
+  "seed": 1379038491,
+  "cat": "Bombay_205",
+  "dog": "samoyed_22"
+ },
+ {
+  "id": "test-0076",
+  "split": "test",
+  "seed": 1746001942,
+  "cat": "Bombay_84",
+  "dog": "american_bulldog_57"
+ },
+ {
+  "id": "test-0077",
+  "split": "test",
+  "seed": 1212881402,
+  "cat": "Maine_Coon_239",
+  "dog": "leonberger_35"
+ },
+ {
+  "id": "test-0078",
+  "split": "test",
+  "seed": 272372511,
+  "cat": "Persian_91",
+  "dog": "scottish_terrier_34"
+ },
+ {
+  "id": "test-0079",
+  "split": "test",
+  "seed": 1395428865,
+  "cat": "Egyptian_Mau_52",
+  "dog": "japanese_chin_4"
+ },
+ {
+  "id": "test-0080",
+  "split": "test",
+  "seed": 1704719054,
+  "cat": "British_Shorthair_212",
+  "dog": "english_setter_43"
+ },
+ {
+  "id": "test-0081",
+  "split": "test",
+  "seed": 57569437,
+  "cat": "Persian_9",
+  "dog": "pug_201"
+ },
+ {
+  "id": "test-0082",
+  "split": "test",
+  "seed": 1610442576,
+  "cat": "Persian_257",
+  "dog": "saint_bernard_37"
+ },
+ {
+  "id": "test-0083",
+  "split": "test",
+  "seed": 1616783650,
+  "cat": "Birman_5",
+  "dog": "beagle_91"
+ },
+ {
+  "id": "test-0084",
+  "split": "test",
+  "seed": 830167237,
+  "cat": "Egyptian_Mau_3",
+  "dog": "miniature_pinscher_196"
+ },
+ {
+  "id": "test-0085",
+  "split": "test",
+  "seed": 852598024,
+  "cat": "Maine_Coon_269",
+  "dog": "samoyed_191"
+ },
+ {
+  "id": "test-0086",
+  "split": "test",
+  "seed": 255553400,
+  "cat": "Persian_25",
+  "dog": "saint_bernard_26"
+ },
+ {
+  "id": "test-0087",
+  "split": "test",
+  "seed": 43302288,
+  "cat": "Abyssinian_69",
+  "dog": "staffordshire_bull_terrier_98"
+ },
+ {
+  "id": "test-0088",
+  "split": "test",
+  "seed": 479960520,
+  "cat": "Bengal_52",
+  "dog": "boxer_196"
+ },
+ {
+  "id": "test-0089",
+  "split": "test",
+  "seed": 1217566556,
+  "cat": "Ragdoll_234",
+  "dog": "scottish_terrier_49"
+ },
+ {
+  "id": "test-0090",
+  "split": "test",
+  "seed": 11801862,
+  "cat": "Egyptian_Mau_22",
+  "dog": "american_bulldog_51"
+ },
+ {
+  "id": "test-0091",
+  "split": "test",
+  "seed": 646910292,
+  "cat": "British_Shorthair_97",
+  "dog": "german_shorthaired_89"
+ },
+ {
+  "id": "test-0092",
+  "split": "test",
+  "seed": 840772204,
+  "cat": "Bombay_61",
+  "dog": "german_shorthaired_21"
+ },
+ {
+  "id": "test-0093",
+  "split": "test",
+  "seed": 1066074202,
+  "cat": "Russian_Blue_204",
+  "dog": "english_cocker_spaniel_197"
+ },
+ {
+  "id": "test-0094",
+  "split": "test",
+  "seed": 462332697,
+  "cat": "Birman_36",
+  "dog": "keeshond_197"
+ },
+ {
+  "id": "test-0095",
+  "split": "test",
+  "seed": 1212110086,
+  "cat": "Abyssinian_32",
+  "dog": "great_pyrenees_88"
+ },
+ {
+  "id": "test-0096",
+  "split": "test",
+  "seed": 466899848,
+  "cat": "Bengal_58",
+  "dog": "american_pit_bull_terrier_46"
+ },
+ {
+  "id": "test-0097",
+  "split": "test",
+  "seed": 1842009059,
+  "cat": "Persian_4",
+  "dog": "pug_196"
+ },
+ {
+  "id": "test-0098",
+  "split": "test",
+  "seed": 1621294408,
+  "cat": "Russian_Blue_55",
+  "dog": "basset_hound_98"
+ },
+ {
+  "id": "test-0099",
+  "split": "test",
+  "seed": 1210975582,
+  "cat": "Egyptian_Mau_77",
+  "dog": "german_shorthaired_37"
+ },
+ {
+  "id": "test-0100",
+  "split": "test",
+  "seed": 2020601766,
+  "cat": "British_Shorthair_61",
+  "dog": "beagle_97"
+ },
+ {
+  "id": "test-0101",
+  "split": "test",
+  "seed": 769997176,
+  "cat": "Egyptian_Mau_81",
+  "dog": "pug_4"
+ },
+ {
+  "id": "test-0102",
+  "split": "test",
+  "seed": 2146578945,
+  "cat": "Egyptian_Mau_19",
+  "dog": "english_setter_89"
+ },
+ {
+  "id": "test-0103",
+  "split": "test",
+  "seed": 1999545069,
+  "cat": "Maine_Coon_99",
+  "dog": "havanese_33"
+ },
+ {
+  "id": "test-0104",
+  "split": "test",
+  "seed": 1252665351,
+  "cat": "Abyssinian_94",
+  "dog": "chihuahua_80"
+ },
+ {
+  "id": "test-0105",
+  "split": "test",
+  "seed": 535063769,
+  "cat": "Bombay_214",
+  "dog": "beagle_47"
+ },
+ {
+  "id": "test-0106",
+  "split": "test",
+  "seed": 691163343,
+  "cat": "Bengal_77",
+  "dog": "basset_hound_4"
+ },
+ {
+  "id": "test-0107",
+  "split": "test",
+  "seed": 1599698967,
+  "cat": "Egyptian_Mau_218",
+  "dog": "english_setter_88"
+ },
+ {
+  "id": "test-0108",
+  "split": "test",
+  "seed": 32029764,
+  "cat": "Maine_Coon_242",
+  "dog": "leonberger_30"
+ },
+ {
+  "id": "test-0109",
+  "split": "test",
+  "seed": 833102714,
+  "cat": "Abyssinian_86",
+  "dog": "great_pyrenees_57"
+ },
+ {
+  "id": "test-0110",
+  "split": "test",
+  "seed": 994795291,
+  "cat": "Abyssinian_7",
+  "dog": "boxer_36"
+ },
+ {
+  "id": "test-0111",
+  "split": "test",
+  "seed": 1500084344,
+  "cat": "Bombay_7",
+  "dog": "chihuahua_72"
+ },
+ {
+  "id": "test-0112",
+  "split": "test",
+  "seed": 436726748,
+  "cat": "Maine_Coon_94",
+  "dog": "samoyed_49"
+ },
+ {
+  "id": "test-0113",
+  "split": "test",
+  "seed": 1470662151,
+  "cat": "Russian_Blue_84",
+  "dog": "samoyed_47"
+ },
+ {
+  "id": "test-0114",
+  "split": "test",
+  "seed": 980311202,
+  "cat": "Ragdoll_208",
+  "dog": "pug_46"
+ },
+ {
+  "id": "test-0115",
+  "split": "test",
+  "seed": 1022251017,
+  "cat": "Abyssinian_67",
+  "dog": "boxer_38"
+ },
+ {
+  "id": "test-0116",
+  "split": "test",
+  "seed": 1155364643,
+  "cat": "Birman_72",
+  "dog": "english_cocker_spaniel_191"
+ },
+ {
+  "id": "test-0117",
+  "split": "test",
+  "seed": 1384624165,
+  "cat": "Ragdoll_93",
+  "dog": "american_bulldog_38"
+ },
+ {
+  "id": "test-0118",
+  "split": "test",
+  "seed": 1514161086,
+  "cat": "Bengal_22",
+  "dog": "keeshond_49"
+ },
+ {
+  "id": "test-0119",
+  "split": "test",
+  "seed": 1646740707,
+  "cat": "Persian_271",
+  "dog": "german_shorthaired_34"
+ },
+ {
+  "id": "test-0120",
+  "split": "test",
+  "seed": 1308623965,
+  "cat": "Persian_82",
+  "dog": "shiba_inu_50"
+ },
+ {
+  "id": "test-0121",
+  "split": "test",
+  "seed": 2013213812,
+  "cat": "British_Shorthair_79",
+  "dog": "shiba_inu_77"
+ },
+ {
+  "id": "test-0122",
+  "split": "test",
+  "seed": 1087492755,
+  "cat": "Egyptian_Mau_36",
+  "dog": "newfoundland_67"
+ },
+ {
+  "id": "test-0123",
+  "split": "test",
+  "seed": 1318422655,
+  "cat": "Ragdoll_85",
+  "dog": "boxer_69"
+ },
+ {
+  "id": "test-0124",
+  "split": "test",
+  "seed": 832441193,
+  "cat": "Persian_34",
+  "dog": "keeshond_191"
+ },
+ {
+  "id": "test-0125",
+  "split": "test",
+  "seed": 1776257217,
+  "cat": "Egyptian_Mau_34",
+  "dog": "beagle_31"
+ },
+ {
+  "id": "test-0126",
+  "split": "test",
+  "seed": 1674116499,
+  "cat": "Russian_Blue_24",
+  "dog": "newfoundland_66"
+ },
+ {
+  "id": "test-0127",
+  "split": "test",
+  "seed": 45122410,
+  "cat": "Abyssinian_91",
+  "dog": "chihuahua_55"
+ },
+ {
+  "id": "test-0128",
+  "split": "test",
+  "seed": 951123099,
+  "cat": "Persian_61",
+  "dog": "miniature_pinscher_50"
+ },
+ {
+  "id": "test-0129",
+  "split": "test",
+  "seed": 275003415,
+  "cat": "British_Shorthair_66",
+  "dog": "great_pyrenees_44"
+ },
+ {
+  "id": "test-0130",
+  "split": "test",
+  "seed": 1055358376,
+  "cat": "Birman_98",
+  "dog": "leonberger_25"
+ },
+ {
+  "id": "test-0131",
+  "split": "test",
+  "seed": 615889878,
+  "cat": "Russian_Blue_60",
+  "dog": "saint_bernard_44"
+ },
+ {
+  "id": "test-0132",
+  "split": "test",
+  "seed": 1197140469,
+  "cat": "Abyssinian_80",
+  "dog": "keeshond_65"
+ },
+ {
+  "id": "test-0133",
+  "split": "test",
+  "seed": 1011284560,
+  "cat": "Birman_197",
+  "dog": "scottish_terrier_191"
+ },
+ {
+  "id": "test-0134",
+  "split": "test",
+  "seed": 237588901,
+  "cat": "Russian_Blue_208",
+  "dog": "basset_hound_195"
+ },
+ {
+  "id": "test-0135",
+  "split": "test",
+  "seed": 299199069,
+  "cat": "Bengal_195",
+  "dog": "scottish_terrier_85"
+ },
+ {
+  "id": "test-0136",
+  "split": "test",
+  "seed": 537801387,
+  "cat": "Persian_94",
+  "dog": "saint_bernard_45"
+ },
+ {
+  "id": "test-0137",
+  "split": "test",
+  "seed": 1150456661,
+  "cat": "Bengal_46",
+  "dog": "basset_hound_67"
+ },
+ {
+  "id": "test-0138",
+  "split": "test",
+  "seed": 132188346,
+  "cat": "Egyptian_Mau_69",
+  "dog": "scottish_terrier_94"
+ },
+ {
+  "id": "test-0139",
+  "split": "test",
+  "seed": 885858455,
+  "cat": "Bengal_35",
+  "dog": "pomeranian_79"
+ },
+ {
+  "id": "test-0140",
+  "split": "test",
+  "seed": 1559089706,
+  "cat": "Maine_Coon_231",
+  "dog": "english_setter_55"
+ },
+ {
+  "id": "test-0141",
+  "split": "test",
+  "seed": 691355991,
+  "cat": "Bengal_5",
+  "dog": "scottish_terrier_77"
+ },
+ {
+  "id": "test-0142",
+  "split": "test",
+  "seed": 2071766985,
+  "cat": "Bengal_29",
+  "dog": "english_setter_52"
+ },
+ {
+  "id": "test-0143",
+  "split": "test",
+  "seed": 951679191,
+  "cat": "Maine_Coon_271",
+  "dog": "scottish_terrier_90"
+ },
+ {
+  "id": "test-0144",
+  "split": "test",
+  "seed": 383864631,
+  "cat": "Egyptian_Mau_9",
+  "dog": "beagle_72"
+ },
+ {
+  "id": "test-0145",
+  "split": "test",
+  "seed": 485511258,
+  "cat": "Bombay_30",
+  "dog": "great_pyrenees_197"
+ },
+ {
+  "id": "test-0146",
+  "split": "test",
+  "seed": 1311755313,
+  "cat": "Ragdoll_33",
+  "dog": "german_shorthaired_69"
+ },
+ {
+  "id": "test-0147",
+  "split": "test",
+  "seed": 1718896921,
+  "cat": "Russian_Blue_215",
+  "dog": "basset_hound_96"
+ },
+ {
+  "id": "test-0148",
+  "split": "test",
+  "seed": 724945673,
+  "cat": "Abyssinian_75",
+  "dog": "shiba_inu_52"
+ },
+ {
+  "id": "test-0149",
+  "split": "test",
+  "seed": 1108111344,
+  "cat": "Abyssinian_215",
+  "dog": "chihuahua_79"
+ },
+ {
+  "id": "test-0150",
+  "split": "test",
+  "seed": 1478090382,
+  "cat": "Abyssinian_33",
+  "dog": "basset_hound_54"
+ },
+ {
+  "id": "test-0151",
+  "split": "test",
+  "seed": 2144911561,
+  "cat": "Birman_74",
+  "dog": "saint_bernard_93"
+ },
+ {
+  "id": "test-0152",
+  "split": "test",
+  "seed": 462071300,
+  "cat": "Egyptian_Mau_25",
+  "dog": "saint_bernard_48"
+ },
+ {
+  "id": "test-0153",
+  "split": "test",
+  "seed": 618756563,
+  "cat": "Abyssinian_73",
+  "dog": "staffordshire_bull_terrier_46"
+ },
+ {
+  "id": "test-0154",
+  "split": "test",
+  "seed": 88979246,
+  "cat": "Ragdoll_262",
+  "dog": "newfoundland_55"
+ },
+ {
+  "id": "test-0155",
+  "split": "test",
+  "seed": 1601948786,
+  "cat": "Ragdoll_210",
+  "dog": "american_pit_bull_terrier_51"
+ },
+ {
+  "id": "test-0156",
+  "split": "test",
+  "seed": 2123075407,
+  "cat": "Bengal_99",
+  "dog": "basset_hound_197"
+ },
+ {
+  "id": "test-0157",
+  "split": "test",
+  "seed": 1954043923,
+  "cat": "Abyssinian_219",
+  "dog": "chihuahua_191"
+ },
+ {
+  "id": "test-0158",
+  "split": "test",
+  "seed": 94702935,
+  "cat": "Russian_Blue_20",
+  "dog": "leonberger_69"
+ },
+ {
+  "id": "test-0159",
+  "split": "test",
+  "seed": 1328356838,
+  "cat": "Abyssinian_74",
+  "dog": "english_setter_45"
+ },
+ {
+  "id": "test-0160",
+  "split": "test",
+  "seed": 1685547929,
+  "cat": "Russian_Blue_75",
+  "dog": "pug_40"
+ },
+ {
+  "id": "test-0161",
+  "split": "test",
+  "seed": 353584861,
+  "cat": "Birman_194",
+  "dog": "great_pyrenees_75"
+ },
+ {
+  "id": "test-0162",
+  "split": "test",
+  "seed": 877705035,
+  "cat": "Bombay_71",
+  "dog": "newfoundland_196"
+ },
+ {
+  "id": "test-0163",
+  "split": "test",
+  "seed": 535063181,
+  "cat": "Egyptian_Mau_210",
+  "dog": "chihuahua_199"
+ },
+ {
+  "id": "test-0164",
+  "split": "test",
+  "seed": 53112233,
+  "cat": "Abyssinian_37",
+  "dog": "keeshond_54"
+ },
+ {
+  "id": "test-0165",
+  "split": "test",
+  "seed": 128369406,
+  "cat": "British_Shorthair_53",
+  "dog": "german_shorthaired_78"
+ },
+ {
+  "id": "test-0166",
+  "split": "test",
+  "seed": 169615955,
+  "cat": "British_Shorthair_96",
+  "dog": "beagle_26"
+ },
+ {
+  "id": "test-0167",
+  "split": "test",
+  "seed": 197252384,
+  "cat": "Maine_Coon_82",
+  "dog": "american_bulldog_24"
+ },
+ {
+  "id": "test-0168",
+  "split": "test",
+  "seed": 1237855540,
+  "cat": "Persian_6",
+  "dog": "shiba_inu_209"
+ },
+ {
+  "id": "test-0169",
+  "split": "test",
+  "seed": 939510233,
+  "cat": "Abyssinian_27",
+  "dog": "shiba_inu_80"
+ },
+ {
+  "id": "test-0170",
+  "split": "test",
+  "seed": 2056772197,
+  "cat": "Birman_51",
+  "dog": "havanese_193"
+ },
+ {
+  "id": "test-0171",
+  "split": "test",
+  "seed": 1474747584,
+  "cat": "Egyptian_Mau_85",
+  "dog": "japanese_chin_79"
+ },
+ {
+  "id": "test-0172",
+  "split": "test",
+  "seed": 435205673,
+  "cat": "British_Shorthair_50",
+  "dog": "newfoundland_77"
+ },
+ {
+  "id": "test-0173",
+  "split": "test",
+  "seed": 188776462,
+  "cat": "Russian_Blue_263",
+  "dog": "american_pit_bull_terrier_7"
+ },
+ {
+  "id": "test-0174",
+  "split": "test",
+  "seed": 1843387897,
+  "cat": "Russian_Blue_240",
+  "dog": "saint_bernard_43"
+ },
+ {
+  "id": "test-0175",
+  "split": "test",
+  "seed": 1612723103,
+  "cat": "Ragdoll_3",
+  "dog": "samoyed_52"
+ },
+ {
+  "id": "test-0176",
+  "split": "test",
+  "seed": 1639832857,
+  "cat": "Bengal_38",
+  "dog": "pug_74"
+ },
+ {
+  "id": "test-0177",
+  "split": "test",
+  "seed": 1419801578,
+  "cat": "Birman_88",
+  "dog": "saint_bernard_82"
+ },
+ {
+  "id": "test-0178",
+  "split": "test",
+  "seed": 1365414193,
+  "cat": "British_Shorthair_98",
+  "dog": "basset_hound_48"
+ },
+ {
+  "id": "test-0179",
+  "split": "test",
+  "seed": 1373573868,
+  "cat": "Bengal_90",
+  "dog": "saint_bernard_19"
+ },
+ {
+  "id": "test-0180",
+  "split": "test",
+  "seed": 1485991221,
+  "cat": "Ragdoll_57",
+  "dog": "boxer_90"
+ },
+ {
+  "id": "test-0181",
+  "split": "test",
+  "seed": 1130306588,
+  "cat": "Ragdoll_224",
+  "dog": "basset_hound_51"
+ },
+ {
+  "id": "test-0182",
+  "split": "test",
+  "seed": 137468301,
+  "cat": "Abyssinian_226",
+  "dog": "saint_bernard_94"
+ },
+ {
+  "id": "test-0183",
+  "split": "test",
+  "seed": 527966603,
+  "cat": "Russian_Blue_226",
+  "dog": "staffordshire_bull_terrier_4"
+ },
+ {
+  "id": "test-0184",
+  "split": "test",
+  "seed": 1067033012,
+  "cat": "Birman_19",
+  "dog": "pomeranian_88"
+ },
+ {
+  "id": "test-0185",
+  "split": "test",
+  "seed": 667489373,
+  "cat": "Bombay_204",
+  "dog": "pomeranian_58"
+ },
+ {
+  "id": "test-0186",
+  "split": "test",
+  "seed": 1164457021,
+  "cat": "Bengal_61",
+  "dog": "scottish_terrier_54"
+ },
+ {
+  "id": "test-0187",
+  "split": "test",
+  "seed": 1803836176,
+  "cat": "Egyptian_Mau_7",
+  "dog": "newfoundland_194"
+ },
+ {
+  "id": "test-0188",
+  "split": "test",
+  "seed": 1172435230,
+  "cat": "Birman_8",
+  "dog": "boxer_54"
+ },
+ {
+  "id": "test-0189",
+  "split": "test",
+  "seed": 100761379,
+  "cat": "Persian_72",
+  "dog": "american_pit_bull_terrier_201"
+ },
+ {
+  "id": "test-0190",
+  "split": "test",
+  "seed": 645769743,
+  "cat": "Persian_74",
+  "dog": "leonberger_62"
+ },
+ {
+  "id": "test-0191",
+  "split": "test",
+  "seed": 1540727849,
+  "cat": "British_Shorthair_273",
+  "dog": "miniature_pinscher_4"
+ },
+ {
+  "id": "test-0192",
+  "split": "test",
+  "seed": 401284046,
+  "cat": "Ragdoll_257",
+  "dog": "pomeranian_24"
+ },
+ {
+  "id": "test-0193",
+  "split": "test",
+  "seed": 976026844,
+  "cat": "Bengal_25",
+  "dog": "samoyed_199"
+ },
+ {
+  "id": "test-0194",
+  "split": "test",
+  "seed": 1503541234,
+  "cat": "Persian_32",
+  "dog": "american_bulldog_74"
+ },
+ {
+  "id": "test-0195",
+  "split": "test",
+  "seed": 1887242772,
+  "cat": "Bombay_25",
+  "dog": "keeshond_19"
+ },
+ {
+  "id": "test-0196",
+  "split": "test",
+  "seed": 256604388,
+  "cat": "Maine_Coon_263",
+  "dog": "american_pit_bull_terrier_86"
+ },
+ {
+  "id": "test-0197",
+  "split": "test",
+  "seed": 613996290,
+  "cat": "Bengal_60",
+  "dog": "leonberger_80"
+ },
+ {
+  "id": "test-0198",
+  "split": "test",
+  "seed": 711781794,
+  "cat": "Egyptian_Mau_224",
+  "dog": "beagle_83"
+ },
+ {
+  "id": "test-0199",
+  "split": "test",
+  "seed": 1525945738,
+  "cat": "Birman_37",
+  "dog": "pomeranian_8"
+ },
+ {
+  "id": "test-0200",
+  "split": "test",
+  "seed": 1820948598,
+  "cat": "Ragdoll_63",
+  "dog": "newfoundland_91"
+ },
+ {
+  "id": "test-0201",
+  "split": "test",
+  "seed": 136025189,
+  "cat": "Bombay_213",
+  "dog": "english_setter_194"
+ },
+ {
+  "id": "test-0202",
+  "split": "test",
+  "seed": 1873016346,
+  "cat": "Birman_63",
+  "dog": "samoyed_6"
+ },
+ {
+  "id": "test-0203",
+  "split": "test",
+  "seed": 1637685273,
+  "cat": "Bengal_36",
+  "dog": "english_cocker_spaniel_41"
+ },
+ {
+  "id": "test-0204",
+  "split": "test",
+  "seed": 1465419065,
+  "cat": "Abyssinian_45",
+  "dog": "leonberger_39"
+ },
+ {
+  "id": "test-0205",
+  "split": "test",
+  "seed": 1824993511,
+  "cat": "Persian_87",
+  "dog": "great_pyrenees_6"
+ },
+ {
+  "id": "test-0206",
+  "split": "test",
+  "seed": 958342197,
+  "cat": "Abyssinian_98",
+  "dog": "german_shorthaired_9"
+ },
+ {
+  "id": "test-0207",
+  "split": "test",
+  "seed": 1155327446,
+  "cat": "British_Shorthair_37",
+  "dog": "scottish_terrier_7"
+ },
+ {
+  "id": "test-0208",
+  "split": "test",
+  "seed": 1310450695,
+  "cat": "Birman_193",
+  "dog": "american_pit_bull_terrier_80"
+ },
+ {
+  "id": "test-0209",
+  "split": "test",
+  "seed": 474367980,
+  "cat": "Egyptian_Mau_209",
+  "dog": "keeshond_3"
+ },
+ {
+  "id": "test-0210",
+  "split": "test",
+  "seed": 641442547,
+  "cat": "Birman_1",
+  "dog": "boxer_56"
+ },
+ {
+  "id": "test-0211",
+  "split": "test",
+  "seed": 787120608,
+  "cat": "Bombay_89",
+  "dog": "havanese_78"
+ },
+ {
+  "id": "test-0212",
+  "split": "test",
+  "seed": 1416398391,
+  "cat": "Ragdoll_219",
+  "dog": "basset_hound_88"
+ },
+ {
+  "id": "test-0213",
+  "split": "test",
+  "seed": 335598809,
+  "cat": "Bengal_193",
+  "dog": "beagle_92"
+ },
+ {
+  "id": "test-0214",
+  "split": "test",
+  "seed": 630856810,
+  "cat": "Maine_Coon_27",
+  "dog": "german_shorthaired_77"
+ },
+ {
+  "id": "test-0215",
+  "split": "test",
+  "seed": 1642003891,
+  "cat": "Bombay_73",
+  "dog": "american_pit_bull_terrier_194"
+ },
+ {
+  "id": "test-0216",
+  "split": "test",
+  "seed": 1647721132,
+  "cat": "British_Shorthair_241",
+  "dog": "keeshond_58"
+ },
+ {
+  "id": "test-0217",
+  "split": "test",
+  "seed": 38901279,
+  "cat": "Egyptian_Mau_39",
+  "dog": "japanese_chin_3"
+ },
+ {
+  "id": "test-0218",
+  "split": "test",
+  "seed": 1448456518,
+  "cat": "British_Shorthair_248",
+  "dog": "saint_bernard_56"
+ },
+ {
+  "id": "test-0219",
+  "split": "test",
+  "seed": 744087385,
+  "cat": "Bombay_21",
+  "dog": "shiba_inu_63"
+ },
+ {
+  "id": "test-0220",
+  "split": "test",
+  "seed": 1600193425,
+  "cat": "Maine_Coon_43",
+  "dog": "keeshond_95"
+ },
+ {
+  "id": "test-0221",
+  "split": "test",
+  "seed": 1725374045,
+  "cat": "Egyptian_Mau_27",
+  "dog": "japanese_chin_7"
+ },
+ {
+  "id": "test-0222",
+  "split": "test",
+  "seed": 1448963452,
+  "cat": "Abyssinian_202",
+  "dog": "saint_bernard_33"
+ },
+ {
+  "id": "test-0223",
+  "split": "test",
+  "seed": 1692803987,
+  "cat": "Abyssinian_97",
+  "dog": "shiba_inu_200"
+ },
+ {
+  "id": "test-0224",
+  "split": "test",
+  "seed": 467633009,
+  "cat": "British_Shorthair_87",
+  "dog": "american_bulldog_93"
+ },
+ {
+  "id": "test-0225",
+  "split": "test",
+  "seed": 172620661,
+  "cat": "Bombay_64",
+  "dog": "english_cocker_spaniel_44"
+ },
+ {
+  "id": "test-0226",
+  "split": "test",
+  "seed": 1828435998,
+  "cat": "Ragdoll_32",
+  "dog": "great_pyrenees_95"
+ },
+ {
+  "id": "test-0227",
+  "split": "test",
+  "seed": 1493167594,
+  "cat": "Bengal_44",
+  "dog": "english_setter_196"
+ },
+ {
+  "id": "test-0228",
+  "split": "test",
+  "seed": 1525356879,
+  "cat": "Birman_20",
+  "dog": "staffordshire_bull_terrier_24"
+ },
+ {
+  "id": "test-0229",
+  "split": "test",
+  "seed": 63674530,
+  "cat": "Abyssinian_68",
+  "dog": "german_shorthaired_198"
+ },
+ {
+  "id": "test-0230",
+  "split": "test",
+  "seed": 1360782223,
+  "cat": "Russian_Blue_40",
+  "dog": "staffordshire_bull_terrier_92"
+ },
+ {
+  "id": "test-0231",
+  "split": "test",
+  "seed": 2107446940,
+  "cat": "Russian_Blue_27",
+  "dog": "german_shorthaired_23"
+ },
+ {
+  "id": "test-0232",
+  "split": "test",
+  "seed": 642816081,
+  "cat": "Birman_77",
+  "dog": "great_pyrenees_28"
+ },
+ {
+  "id": "test-0233",
+  "split": "test",
+  "seed": 526306040,
+  "cat": "Abyssinian_4",
+  "dog": "saint_bernard_41"
+ },
+ {
+  "id": "test-0234",
+  "split": "test",
+  "seed": 2109386857,
+  "cat": "Egyptian_Mau_8",
+  "dog": "english_cocker_spaniel_93"
+ },
+ {
+  "id": "test-0235",
+  "split": "test",
+  "seed": 1390937820,
+  "cat": "Maine_Coon_21",
+  "dog": "english_cocker_spaniel_54"
+ },
+ {
+  "id": "test-0236",
+  "split": "test",
+  "seed": 205526229,
+  "cat": "Russian_Blue_220",
+  "dog": "chihuahua_73"
+ },
+ {
+  "id": "test-0237",
+  "split": "test",
+  "seed": 1421214792,
+  "cat": "Abyssinian_220",
+  "dog": "american_bulldog_21"
+ },
+ {
+  "id": "test-0238",
+  "split": "test",
+  "seed": 2131538828,
+  "cat": "Egyptian_Mau_84",
+  "dog": "basset_hound_95"
+ },
+ {
+  "id": "test-0239",
+  "split": "test",
+  "seed": 125238192,
+  "cat": "Russian_Blue_236",
+  "dog": "newfoundland_9"
+ },
+ {
+  "id": "test-0240",
+  "split": "test",
+  "seed": 144020131,
+  "cat": "Ragdoll_41",
+  "dog": "american_pit_bull_terrier_71"
+ },
+ {
+  "id": "test-0241",
+  "split": "test",
+  "seed": 739620691,
+  "cat": "Bombay_91",
+  "dog": "japanese_chin_6"
+ },
+ {
+  "id": "test-0242",
+  "split": "test",
+  "seed": 1207783468,
+  "cat": "Bombay_43",
+  "dog": "leonberger_8"
+ },
+ {
+  "id": "test-0243",
+  "split": "test",
+  "seed": 345156413,
+  "cat": "Maine_Coon_56",
+  "dog": "shiba_inu_47"
+ },
+ {
+  "id": "test-0244",
+  "split": "test",
+  "seed": 2114372954,
+  "cat": "Ragdoll_34",
+  "dog": "american_pit_bull_terrier_24"
+ },
+ {
+  "id": "test-0245",
+  "split": "test",
+  "seed": 1274697543,
+  "cat": "Bombay_97",
+  "dog": "keeshond_98"
+ },
+ {
+  "id": "test-0246",
+  "split": "test",
+  "seed": 934438049,
+  "cat": "British_Shorthair_78",
+  "dog": "pomeranian_75"
+ },
+ {
+  "id": "test-0247",
+  "split": "test",
+  "seed": 548640482,
+  "cat": "Russian_Blue_262",
+  "dog": "miniature_pinscher_25"
+ },
+ {
+  "id": "test-0248",
+  "split": "test",
+  "seed": 1682819591,
+  "cat": "Persian_78",
+  "dog": "leonberger_94"
+ },
+ {
+  "id": "test-0249",
+  "split": "test",
+  "seed": 1339220454,
+  "cat": "Bombay_67",
+  "dog": "english_setter_39"
+ },
+ {
+  "id": "test-0250",
+  "split": "test",
+  "seed": 13568550,
+  "cat": "British_Shorthair_39",
+  "dog": "leonberger_200"
+ },
+ {
+  "id": "test-0251",
+  "split": "test",
+  "seed": 915877028,
+  "cat": "Russian_Blue_50",
+  "dog": "american_pit_bull_terrier_38"
+ },
+ {
+  "id": "test-0252",
+  "split": "test",
+  "seed": 1257084901,
+  "cat": "Bengal_1",
+  "dog": "samoyed_66"
+ },
+ {
+  "id": "test-0253",
+  "split": "test",
+  "seed": 1344548157,
+  "cat": "Birman_97",
+  "dog": "beagle_90"
+ },
+ {
+  "id": "test-0254",
+  "split": "test",
+  "seed": 1486894880,
+  "cat": "Bengal_78",
+  "dog": "basset_hound_66"
+ },
+ {
+  "id": "test-0255",
+  "split": "test",
+  "seed": 2092142571,
+  "cat": "Bengal_48",
+  "dog": "beagle_66"
+ },
+ {
+  "id": "test-0256",
+  "split": "test",
+  "seed": 1391390192,
+  "cat": "Ragdoll_228",
+  "dog": "boxer_29"
+ },
+ {
+  "id": "test-0257",
+  "split": "test",
+  "seed": 144839122,
+  "cat": "Ragdoll_54",
+  "dog": "saint_bernard_25"
+ },
+ {
+  "id": "test-0258",
+  "split": "test",
+  "seed": 2140566771,
+  "cat": "Ragdoll_235",
+  "dog": "pomeranian_95"
+ },
+ {
+  "id": "test-0259",
+  "split": "test",
+  "seed": 1039384315,
+  "cat": "Birman_76",
+  "dog": "pug_26"
+ },
+ {
+  "id": "test-0260",
+  "split": "test",
+  "seed": 2045638225,
+  "cat": "Bombay_75",
+  "dog": "japanese_chin_42"
+ },
+ {
+  "id": "test-0261",
+  "split": "test",
+  "seed": 252065367,
+  "cat": "Maine_Coon_55",
+  "dog": "pomeranian_93"
+ },
+ {
+  "id": "test-0262",
+  "split": "test",
+  "seed": 1927624795,
+  "cat": "British_Shorthair_72",
+  "dog": "chihuahua_92"
+ },
+ {
+  "id": "test-0263",
+  "split": "test",
+  "seed": 1386071314,
+  "cat": "Bombay_56",
+  "dog": "samoyed_51"
+ },
+ {
+  "id": "test-0264",
+  "split": "test",
+  "seed": 840217862,
+  "cat": "Bombay_96",
+  "dog": "samoyed_43"
+ },
+ {
+  "id": "test-0265",
+  "split": "test",
+  "seed": 988844517,
+  "cat": "Abyssinian_99",
+  "dog": "pomeranian_196"
+ },
+ {
+  "id": "test-0266",
+  "split": "test",
+  "seed": 1889175638,
+  "cat": "Russian_Blue_45",
+  "dog": "leonberger_37"
+ },
+ {
+  "id": "test-0267",
+  "split": "test",
+  "seed": 1943009100,
+  "cat": "Bengal_200",
+  "dog": "saint_bernard_197"
+ },
+ {
+  "id": "test-0268",
+  "split": "test",
+  "seed": 1169941026,
+  "cat": "Bengal_7",
+  "dog": "havanese_32"
+ },
+ {
+  "id": "test-0269",
+  "split": "test",
+  "seed": 802860221,
+  "cat": "Maine_Coon_89",
+  "dog": "keeshond_23"
+ },
+ {
+  "id": "test-0270",
+  "split": "test",
+  "seed": 1430549588,
+  "cat": "Birman_49",
+  "dog": "havanese_60"
+ },
+ {
+  "id": "test-0271",
+  "split": "test",
+  "seed": 1177977829,
+  "cat": "Egyptian_Mau_31",
+  "dog": "beagle_60"
+ },
+ {
+  "id": "test-0272",
+  "split": "test",
+  "seed": 1752608887,
+  "cat": "Russian_Blue_216",
+  "dog": "english_setter_3"
+ },
+ {
+  "id": "test-0273",
+  "split": "test",
+  "seed": 1464795469,
+  "cat": "Maine_Coon_47",
+  "dog": "pomeranian_57"
+ },
+ {
+  "id": "test-0274",
+  "split": "test",
+  "seed": 1882601391,
+  "cat": "Abyssinian_77",
+  "dog": "newfoundland_27"
+ },
+ {
+  "id": "test-0275",
+  "split": "test",
+  "seed": 1713221751,
+  "cat": "Bengal_80",
+  "dog": "leonberger_23"
+ },
+ {
+  "id": "test-0276",
+  "split": "test",
+  "seed": 1174300557,
+  "cat": "Birman_62",
+  "dog": "boxer_95"
+ },
+ {
+  "id": "test-0277",
+  "split": "test",
+  "seed": 1226007845,
+  "cat": "Ragdoll_98",
+  "dog": "great_pyrenees_84"
+ },
+ {
+  "id": "test-0278",
+  "split": "test",
+  "seed": 1045744964,
+  "cat": "Egyptian_Mau_48",
+  "dog": "havanese_77"
+ },
+ {
+  "id": "test-0279",
+  "split": "test",
+  "seed": 803678560,
+  "cat": "Bombay_76",
+  "dog": "staffordshire_bull_terrier_21"
+ },
+ {
+  "id": "test-0280",
+  "split": "test",
+  "seed": 270258221,
+  "cat": "Russian_Blue_78",
+  "dog": "newfoundland_68"
+ },
+ {
+  "id": "test-0281",
+  "split": "test",
+  "seed": 2052568516,
+  "cat": "Abyssinian_81",
+  "dog": "havanese_46"
+ },
+ {
+  "id": "test-0282",
+  "split": "test",
+  "seed": 373267566,
+  "cat": "British_Shorthair_22",
+  "dog": "samoyed_64"
+ },
+ {
+  "id": "test-0283",
+  "split": "test",
+  "seed": 1039752772,
+  "cat": "Ragdoll_82",
+  "dog": "english_setter_58"
+ },
+ {
+  "id": "test-0284",
+  "split": "test",
+  "seed": 446763237,
+  "cat": "Russian_Blue_35",
+  "dog": "newfoundland_95"
+ },
+ {
+  "id": "test-0285",
+  "split": "test",
+  "seed": 63638434,
+  "cat": "British_Shorthair_92",
+  "dog": "japanese_chin_94"
+ },
+ {
+  "id": "test-0286",
+  "split": "test",
+  "seed": 1914088717,
+  "cat": "Abyssinian_232",
+  "dog": "beagle_57"
+ },
+ {
+  "id": "test-0287",
+  "split": "test",
+  "seed": 962839247,
+  "cat": "British_Shorthair_77",
+  "dog": "leonberger_83"
+ },
+ {
+  "id": "test-0288",
+  "split": "test",
+  "seed": 808821872,
+  "cat": "Abyssinian_24",
+  "dog": "english_cocker_spaniel_64"
+ },
+ {
+  "id": "test-0289",
+  "split": "test",
+  "seed": 1813170716,
+  "cat": "Birman_24",
+  "dog": "american_pit_bull_terrier_2"
+ },
+ {
+  "id": "test-0290",
+  "split": "test",
+  "seed": 1775259891,
+  "cat": "Persian_266",
+  "dog": "english_setter_24"
+ },
+ {
+  "id": "test-0291",
+  "split": "test",
+  "seed": 634911303,
+  "cat": "Birman_198",
+  "dog": "samoyed_26"
+ },
+ {
+  "id": "test-0292",
+  "split": "test",
+  "seed": 2115626443,
+  "cat": "British_Shorthair_28",
+  "dog": "saint_bernard_47"
+ },
+ {
+  "id": "test-0293",
+  "split": "test",
+  "seed": 981275947,
+  "cat": "Abyssinian_87",
+  "dog": "scottish_terrier_31"
+ },
+ {
+  "id": "test-0294",
+  "split": "test",
+  "seed": 1913647597,
+  "cat": "Ragdoll_60",
+  "dog": "staffordshire_bull_terrier_73"
+ },
+ {
+  "id": "test-0295",
+  "split": "test",
+  "seed": 557080971,
+  "cat": "Maine_Coon_75",
+  "dog": "havanese_93"
+ },
+ {
+  "id": "test-0296",
+  "split": "test",
+  "seed": 2080518205,
+  "cat": "Bombay_3",
+  "dog": "american_bulldog_60"
+ },
+ {
+  "id": "test-0297",
+  "split": "test",
+  "seed": 2111639445,
+  "cat": "Egyptian_Mau_87",
+  "dog": "havanese_29"
+ },
+ {
+  "id": "test-0298",
+  "split": "test",
+  "seed": 1159621975,
+  "cat": "Bengal_37",
+  "dog": "pug_202"
+ },
+ {
+  "id": "test-0299",
+  "split": "test",
+  "seed": 1452876836,
+  "cat": "Bengal_63",
+  "dog": "american_bulldog_25"
+ },
+ {
+  "id": "test-0300",
+  "split": "test",
+  "seed": 1272104748,
+  "cat": "British_Shorthair_34",
+  "dog": "japanese_chin_1"
+ },
+ {
+  "id": "test-0301",
+  "split": "test",
+  "seed": 1433598090,
+  "cat": "Egyptian_Mau_4",
+  "dog": "boxer_27"
+ },
+ {
+  "id": "test-0302",
+  "split": "test",
+  "seed": 1268086286,
+  "cat": "British_Shorthair_88",
+  "dog": "american_bulldog_28"
+ },
+ {
+  "id": "test-0303",
+  "split": "test",
+  "seed": 1155531905,
+  "cat": "Persian_269",
+  "dog": "staffordshire_bull_terrier_69"
+ },
+ {
+  "id": "test-0304",
+  "split": "test",
+  "seed": 1630620116,
+  "cat": "Bengal_73",
+  "dog": "miniature_pinscher_6"
+ },
+ {
+  "id": "test-0305",
+  "split": "test",
+  "seed": 428553911,
+  "cat": "Persian_49",
+  "dog": "japanese_chin_200"
+ },
+ {
+  "id": "test-0306",
+  "split": "test",
+  "seed": 1853209828,
+  "cat": "Maine_Coon_23",
+  "dog": "american_bulldog_221"
+ },
+ {
+  "id": "test-0307",
+  "split": "test",
+  "seed": 1562920750,
+  "cat": "Persian_83",
+  "dog": "american_bulldog_214"
+ },
+ {
+  "id": "test-0308",
+  "split": "test",
+  "seed": 1203846306,
+  "cat": "Bengal_199",
+  "dog": "saint_bernard_77"
+ },
+ {
+  "id": "test-0309",
+  "split": "test",
+  "seed": 1726134921,
+  "cat": "Russian_Blue_69",
+  "dog": "basset_hound_70"
+ },
+ {
+  "id": "test-0310",
+  "split": "test",
+  "seed": 2137678150,
+  "cat": "Egyptian_Mau_96",
+  "dog": "pug_42"
+ },
+ {
+  "id": "test-0311",
+  "split": "test",
+  "seed": 1290250322,
+  "cat": "Bengal_9",
+  "dog": "basset_hound_27"
+ },
+ {
+  "id": "test-0312",
+  "split": "test",
+  "seed": 187080544,
+  "cat": "Bombay_24",
+  "dog": "beagle_49"
+ },
+ {
+  "id": "test-0313",
+  "split": "test",
+  "seed": 113802906,
+  "cat": "Ragdoll_30",
+  "dog": "american_pit_bull_terrier_92"
+ },
+ {
+  "id": "test-0314",
+  "split": "test",
+  "seed": 1567470139,
+  "cat": "Russian_Blue_242",
+  "dog": "beagle_80"
+ },
+ {
+  "id": "test-0315",
+  "split": "test",
+  "seed": 106784561,
+  "cat": "Abyssinian_72",
+  "dog": "american_pit_bull_terrier_68"
+ },
+ {
+  "id": "test-0316",
+  "split": "test",
+  "seed": 1819317792,
+  "cat": "Persian_76",
+  "dog": "miniature_pinscher_63"
+ },
+ {
+  "id": "test-0317",
+  "split": "test",
+  "seed": 620364618,
+  "cat": "Ragdoll_245",
+  "dog": "american_pit_bull_terrier_69"
+ },
+ {
+  "id": "test-0318",
+  "split": "test",
+  "seed": 1077401852,
+  "cat": "Maine_Coon_91",
+  "dog": "leonberger_3"
+ },
+ {
+  "id": "test-0319",
+  "split": "test",
+  "seed": 2096770751,
+  "cat": "Bombay_221",
+  "dog": "staffordshire_bull_terrier_3"
+ },
+ {
+  "id": "test-0320",
+  "split": "test",
+  "seed": 1502970181,
+  "cat": "Abyssinian_90",
+  "dog": "samoyed_44"
+ },
+ {
+  "id": "test-0321",
+  "split": "test",
+  "seed": 1213615702,
+  "cat": "Birman_56",
+  "dog": "chihuahua_99"
+ },
+ {
+  "id": "test-0322",
+  "split": "test",
+  "seed": 1892831057,
+  "cat": "Bengal_84",
+  "dog": "scottish_terrier_27"
+ },
+ {
+  "id": "test-0323",
+  "split": "test",
+  "seed": 2044363574,
+  "cat": "Bombay_26",
+  "dog": "pomeranian_197"
+ },
+ {
+  "id": "test-0324",
+  "split": "test",
+  "seed": 1990419550,
+  "cat": "Birman_48",
+  "dog": "scottish_terrier_2"
+ },
+ {
+  "id": "test-0325",
+  "split": "test",
+  "seed": 1523532841,
+  "cat": "Bengal_39",
+  "dog": "newfoundland_46"
+ },
+ {
+  "id": "test-0326",
+  "split": "test",
+  "seed": 977596351,
+  "cat": "Abyssinian_83",
+  "dog": "pug_1"
+ },
+ {
+  "id": "test-0327",
+  "split": "test",
+  "seed": 638068654,
+  "cat": "Russian_Blue_47",
+  "dog": "havanese_198"
+ },
+ {
+  "id": "test-0328",
+  "split": "test",
+  "seed": 1982907740,
+  "cat": "Ragdoll_5",
+  "dog": "shiba_inu_95"
+ },
+ {
+  "id": "test-0329",
+  "split": "test",
+  "seed": 1339736962,
+  "cat": "Ragdoll_76",
+  "dog": "beagle_78"
+ },
+ {
+  "id": "test-0330",
+  "split": "test",
+  "seed": 721115837,
+  "cat": "Ragdoll_6",
+  "dog": "havanese_79"
+ },
+ {
+  "id": "test-0331",
+  "split": "test",
+  "seed": 924831069,
+  "cat": "Abyssinian_8",
+  "dog": "scottish_terrier_20"
+ },
+ {
+  "id": "test-0332",
+  "split": "test",
+  "seed": 2089587612,
+  "cat": "Maine_Coon_25",
+  "dog": "keeshond_94"
+ },
+ {
+  "id": "test-0333",
+  "split": "test",
+  "seed": 1080198347,
+  "cat": "Ragdoll_62",
+  "dog": "leonberger_95"
+ },
+ {
+  "id": "test-0334",
+  "split": "test",
+  "seed": 714001553,
+  "cat": "Persian_99",
+  "dog": "havanese_74"
+ },
+ {
+  "id": "test-0335",
+  "split": "test",
+  "seed": 1201237225,
+  "cat": "British_Shorthair_84",
+  "dog": "great_pyrenees_7"
+ },
+ {
+  "id": "test-0336",
+  "split": "test",
+  "seed": 424332809,
+  "cat": "Bengal_51",
+  "dog": "american_bulldog_22"
+ },
+ {
+  "id": "test-0337",
+  "split": "test",
+  "seed": 1018644389,
+  "cat": "Birman_96",
+  "dog": "keeshond_82"
+ },
+ {
+  "id": "test-0338",
+  "split": "test",
+  "seed": 9414148,
+  "cat": "Birman_50",
+  "dog": "great_pyrenees_77"
+ },
+ {
+  "id": "test-0339",
+  "split": "test",
+  "seed": 2059456879,
+  "cat": "Bombay_50",
+  "dog": "chihuahua_21"
+ },
+ {
+  "id": "test-0340",
+  "split": "test",
+  "seed": 1034495232,
+  "cat": "Maine_Coon_7",
+  "dog": "havanese_45"
+ },
+ {
+  "id": "test-0341",
+  "split": "test",
+  "seed": 1588940315,
+  "cat": "Persian_263",
+  "dog": "american_pit_bull_terrier_198"
+ },
+ {
+  "id": "test-0342",
+  "split": "test",
+  "seed": 837221015,
+  "cat": "British_Shorthair_265",
+  "dog": "shiba_inu_91"
+ },
+ {
+  "id": "test-0343",
+  "split": "test",
+  "seed": 272632240,
+  "cat": "Maine_Coon_28",
+  "dog": "chihuahua_52"
+ },
+ {
+  "id": "test-0344",
+  "split": "test",
+  "seed": 1946539648,
+  "cat": "Persian_84",
+  "dog": "american_pit_bull_terrier_32"
+ },
+ {
+  "id": "test-0345",
+  "split": "test",
+  "seed": 1185096235,
+  "cat": "Bombay_33",
+  "dog": "staffordshire_bull_terrier_74"
+ },
+ {
+  "id": "test-0346",
+  "split": "test",
+  "seed": 1232771878,
+  "cat": "Persian_65",
+  "dog": "miniature_pinscher_3"
+ },
+ {
+  "id": "test-0347",
+  "split": "test",
+  "seed": 1570738061,
+  "cat": "Birman_196",
+  "dog": "leonberger_58"
+ },
+ {
+  "id": "test-0348",
+  "split": "test",
+  "seed": 1977991250,
+  "cat": "Bengal_74",
+  "dog": "boxer_8"
+ },
+ {
+  "id": "test-0349",
+  "split": "test",
+  "seed": 1708281292,
+  "cat": "Abyssinian_54",
+  "dog": "pug_200"
+ },
+ {
+  "id": "test-0350",
+  "split": "test",
+  "seed": 1094254498,
+  "cat": "Birman_29",
+  "dog": "samoyed_56"
+ },
+ {
+  "id": "test-0351",
+  "split": "test",
+  "seed": 313852757,
+  "cat": "Persian_55",
+  "dog": "newfoundland_56"
+ },
+ {
+  "id": "test-0352",
+  "split": "test",
+  "seed": 262825905,
+  "cat": "Bombay_37",
+  "dog": "keeshond_90"
+ },
+ {
+  "id": "test-0353",
+  "split": "test",
+  "seed": 334232092,
+  "cat": "Ragdoll_255",
+  "dog": "great_pyrenees_45"
+ },
+ {
+  "id": "test-0354",
+  "split": "test",
+  "seed": 296066336,
+  "cat": "Abyssinian_65",
+  "dog": "english_setter_23"
+ },
+ {
+  "id": "test-0355",
+  "split": "test",
+  "seed": 1932455932,
+  "cat": "Bengal_56",
+  "dog": "japanese_chin_67"
+ },
+ {
+  "id": "test-0356",
+  "split": "test",
+  "seed": 385036167,
+  "cat": "Egyptian_Mau_40",
+  "dog": "german_shorthaired_43"
+ },
+ {
+  "id": "test-0357",
+  "split": "test",
+  "seed": 1043455173,
+  "cat": "British_Shorthair_263",
+  "dog": "beagle_8"
+ },
+ {
+  "id": "test-0358",
+  "split": "test",
+  "seed": 645150535,
+  "cat": "Ragdoll_37",
+  "dog": "leonberger_1"
+ },
+ {
+  "id": "test-0359",
+  "split": "test",
+  "seed": 1752684009,
+  "cat": "Russian_Blue_96",
+  "dog": "japanese_chin_193"
+ },
+ {
+  "id": "test-0360",
+  "split": "test",
+  "seed": 641458659,
+  "cat": "Russian_Blue_83",
+  "dog": "german_shorthaired_46"
+ },
+ {
+  "id": "test-0361",
+  "split": "test",
+  "seed": 1158190602,
+  "cat": "Egyptian_Mau_50",
+  "dog": "german_shorthaired_92"
+ },
+ {
+  "id": "test-0362",
+  "split": "test",
+  "seed": 870708768,
+  "cat": "Persian_52",
+  "dog": "miniature_pinscher_64"
+ },
+ {
+  "id": "test-0363",
+  "split": "test",
+  "seed": 1153304594,
+  "cat": "British_Shorthair_40",
+  "dog": "english_cocker_spaniel_66"
+ },
+ {
+  "id": "test-0364",
+  "split": "test",
+  "seed": 1361638302,
+  "cat": "Bengal_45",
+  "dog": "scottish_terrier_52"
+ },
+ {
+  "id": "test-0365",
+  "split": "test",
+  "seed": 307551377,
+  "cat": "Bengal_70",
+  "dog": "pomeranian_96"
+ },
+ {
+  "id": "test-0366",
+  "split": "test",
+  "seed": 364772289,
+  "cat": "Ragdoll_99",
+  "dog": "american_pit_bull_terrier_62"
+ },
+ {
+  "id": "test-0367",
+  "split": "test",
+  "seed": 1177742013,
+  "cat": "Ragdoll_265",
+  "dog": "keeshond_91"
+ },
+ {
+  "id": "test-0368",
+  "split": "test",
+  "seed": 95537509,
+  "cat": "Bombay_39",
+  "dog": "beagle_38"
+ },
+ {
+  "id": "test-0369",
+  "split": "test",
+  "seed": 53334554,
+  "cat": "Egyptian_Mau_90",
+  "dog": "american_pit_bull_terrier_64"
+ },
+ {
+  "id": "test-0370",
+  "split": "test",
+  "seed": 945218413,
+  "cat": "Ragdoll_59",
+  "dog": "pomeranian_51"
+ },
+ {
+  "id": "test-0371",
+  "split": "test",
+  "seed": 732292736,
+  "cat": "Egyptian_Mau_79",
+  "dog": "shiba_inu_210"
+ },
+ {
+  "id": "test-0372",
+  "split": "test",
+  "seed": 1665821385,
+  "cat": "Maine_Coon_266",
+  "dog": "samoyed_57"
+ },
+ {
+  "id": "test-0373",
+  "split": "test",
+  "seed": 1937718811,
+  "cat": "Egyptian_Mau_95",
+  "dog": "german_shorthaired_33"
+ },
+ {
+  "id": "test-0374",
+  "split": "test",
+  "seed": 558517806,
+  "cat": "Egyptian_Mau_5",
+  "dog": "boxer_62"
+ },
+ {
+  "id": "test-0375",
+  "split": "test",
+  "seed": 1947912248,
+  "cat": "Russian_Blue_8",
+  "dog": "keeshond_21"
+ },
+ {
+  "id": "test-0376",
+  "split": "test",
+  "seed": 551409489,
+  "cat": "Russian_Blue_49",
+  "dog": "shiba_inu_35"
+ },
+ {
+  "id": "test-0377",
+  "split": "test",
+  "seed": 8223646,
+  "cat": "Birman_85",
+  "dog": "pug_33"
+ },
+ {
+  "id": "test-0378",
+  "split": "test",
+  "seed": 317799618,
+  "cat": "Abyssinian_50",
+  "dog": "english_cocker_spaniel_50"
+ },
+ {
+  "id": "test-0379",
+  "split": "test",
+  "seed": 125823701,
+  "cat": "British_Shorthair_31",
+  "dog": "chihuahua_5"
+ },
+ {
+  "id": "test-0380",
+  "split": "test",
+  "seed": 1798818270,
+  "cat": "Abyssinian_79",
+  "dog": "havanese_34"
+ },
+ {
+  "id": "test-0381",
+  "split": "test",
+  "seed": 1658061814,
+  "cat": "Persian_42",
+  "dog": "american_bulldog_2"
+ },
+ {
+  "id": "test-0382",
+  "split": "test",
+  "seed": 1210003494,
+  "cat": "Persian_27",
+  "dog": "japanese_chin_199"
+ },
+ {
+  "id": "test-0383",
+  "split": "test",
+  "seed": 837750918,
+  "cat": "Abyssinian_95",
+  "dog": "staffordshire_bull_terrier_27"
+ },
+ {
+  "id": "test-0384",
+  "split": "test",
+  "seed": 872305328,
+  "cat": "Bombay_34",
+  "dog": "keeshond_195"
+ },
+ {
+  "id": "test-0385",
+  "split": "test",
+  "seed": 323150814,
+  "cat": "Maine_Coon_37",
+  "dog": "basset_hound_33"
+ },
+ {
+  "id": "test-0386",
+  "split": "test",
+  "seed": 1406162415,
+  "cat": "Egyptian_Mau_68",
+  "dog": "japanese_chin_73"
+ },
+ {
+  "id": "test-0387",
+  "split": "test",
+  "seed": 1636941335,
+  "cat": "British_Shorthair_274",
+  "dog": "scottish_terrier_79"
+ },
+ {
+  "id": "test-0388",
+  "split": "test",
+  "seed": 786572153,
+  "cat": "Egyptian_Mau_73",
+  "dog": "saint_bernard_78"
+ },
+ {
+  "id": "test-0389",
+  "split": "test",
+  "seed": 886122100,
+  "cat": "Maine_Coon_39",
+  "dog": "keeshond_51"
+ },
+ {
+  "id": "test-0390",
+  "split": "test",
+  "seed": 769089776,
+  "cat": "Bengal_31",
+  "dog": "shiba_inu_8"
+ },
+ {
+  "id": "test-0391",
+  "split": "test",
+  "seed": 871223920,
+  "cat": "British_Shorthair_266",
+  "dog": "american_bulldog_96"
+ },
+ {
+  "id": "test-0392",
+  "split": "test",
+  "seed": 1635270668,
+  "cat": "Ragdoll_87",
+  "dog": "havanese_92"
+ },
+ {
+  "id": "test-0393",
+  "split": "test",
+  "seed": 1939328124,
+  "cat": "Ragdoll_83",
+  "dog": "beagle_201"
+ },
+ {
+  "id": "test-0394",
+  "split": "test",
+  "seed": 1389599010,
+  "cat": "Abyssinian_31",
+  "dog": "shiba_inu_72"
+ },
+ {
+  "id": "test-0395",
+  "split": "test",
+  "seed": 37537104,
+  "cat": "Persian_54",
+  "dog": "havanese_47"
+ },
+ {
+  "id": "test-0396",
+  "split": "test",
+  "seed": 2140686134,
+  "cat": "Bengal_89",
+  "dog": "scottish_terrier_26"
+ },
+ {
+  "id": "test-0397",
+  "split": "test",
+  "seed": 1225212187,
+  "cat": "Persian_77",
+  "dog": "german_shorthaired_20"
+ },
+ {
+  "id": "test-0398",
+  "split": "test",
+  "seed": 1398139762,
+  "cat": "Ragdoll_47",
+  "dog": "japanese_chin_39"
+ },
+ {
+  "id": "test-0399",
+  "split": "test",
+  "seed": 2146676936,
+  "cat": "Persian_43",
+  "dog": "scottish_terrier_67"
+ },
+ {
+  "id": "test-0400",
+  "split": "test",
+  "seed": 670462582,
+  "cat": "Egyptian_Mau_29",
+  "dog": "leonberger_91"
+ },
+ {
+  "id": "test-0401",
+  "split": "test",
+  "seed": 84602317,
+  "cat": "Russian_Blue_209",
+  "dog": "english_setter_95"
+ },
+ {
+  "id": "test-0402",
+  "split": "test",
+  "seed": 1702642674,
+  "cat": "Bengal_69",
+  "dog": "english_setter_72"
+ },
+ {
+  "id": "test-0403",
+  "split": "test",
+  "seed": 749921860,
+  "cat": "Birman_80",
+  "dog": "english_setter_19"
+ },
+ {
+  "id": "test-0404",
+  "split": "test",
+  "seed": 999624604,
+  "cat": "Russian_Blue_38",
+  "dog": "pomeranian_191"
+ },
+ {
+  "id": "test-0405",
+  "split": "test",
+  "seed": 836960450,
+  "cat": "Bombay_201",
+  "dog": "german_shorthaired_40"
+ },
+ {
+  "id": "test-0406",
+  "split": "test",
+  "seed": 1167928674,
+  "cat": "Maine_Coon_53",
+  "dog": "beagle_94"
+ },
+ {
+  "id": "test-0407",
+  "split": "test",
+  "seed": 1782695505,
+  "cat": "Egyptian_Mau_91",
+  "dog": "german_shorthaired_30"
+ },
+ {
+  "id": "test-0408",
+  "split": "test",
+  "seed": 1045383927,
+  "cat": "Maine_Coon_68",
+  "dog": "english_cocker_spaniel_87"
+ },
+ {
+  "id": "test-0409",
+  "split": "test",
+  "seed": 1293391835,
+  "cat": "Russian_Blue_264",
+  "dog": "newfoundland_85"
+ },
+ {
+  "id": "test-0410",
+  "split": "test",
+  "seed": 508047420,
+  "cat": "British_Shorthair_63",
+  "dog": "havanese_63"
+ },
+ {
+  "id": "test-0411",
+  "split": "test",
+  "seed": 1499240697,
+  "cat": "Birman_99",
+  "dog": "staffordshire_bull_terrier_87"
+ },
+ {
+  "id": "test-0412",
+  "split": "test",
+  "seed": 402191651,
+  "cat": "Birman_82",
+  "dog": "german_shorthaired_96"
+ },
+ {
+  "id": "test-0413",
+  "split": "test",
+  "seed": 1220987771,
+  "cat": "Maine_Coon_85",
+  "dog": "chihuahua_37"
+ },
+ {
+  "id": "test-0414",
+  "split": "test",
+  "seed": 640033945,
+  "cat": "Bombay_82",
+  "dog": "keeshond_50"
+ },
+ {
+  "id": "test-0415",
+  "split": "test",
+  "seed": 1303863474,
+  "cat": "Abyssinian_206",
+  "dog": "newfoundland_31"
+ },
+ {
+  "id": "test-0416",
+  "split": "test",
+  "seed": 1973522995,
+  "cat": "British_Shorthair_25",
+  "dog": "japanese_chin_95"
+ },
+ {
+  "id": "test-0417",
+  "split": "test",
+  "seed": 1240050739,
+  "cat": "Birman_87",
+  "dog": "german_shorthaired_197"
+ },
+ {
+  "id": "test-0418",
+  "split": "test",
+  "seed": 1298019124,
+  "cat": "Birman_7",
+  "dog": "basset_hound_30"
+ },
+ {
+  "id": "test-0419",
+  "split": "test",
+  "seed": 869183190,
+  "cat": "Russian_Blue_91",
+  "dog": "great_pyrenees_81"
+ },
+ {
+  "id": "test-0420",
+  "split": "test",
+  "seed": 1369202361,
+  "cat": "Bombay_2",
+  "dog": "keeshond_61"
+ },
+ {
+  "id": "test-0421",
+  "split": "test",
+  "seed": 2122466802,
+  "cat": "Egyptian_Mau_59",
+  "dog": "great_pyrenees_60"
+ },
+ {
+  "id": "test-0422",
+  "split": "test",
+  "seed": 1203011268,
+  "cat": "Bengal_79",
+  "dog": "german_shorthaired_195"
+ },
+ {
+  "id": "test-0423",
+  "split": "test",
+  "seed": 234379352,
+  "cat": "Bengal_72",
+  "dog": "basset_hound_23"
+ },
+ {
+  "id": "test-0424",
+  "split": "test",
+  "seed": 1396826069,
+  "cat": "British_Shorthair_48",
+  "dog": "pug_91"
+ },
+ {
+  "id": "test-0425",
+  "split": "test",
+  "seed": 71927715,
+  "cat": "British_Shorthair_64",
+  "dog": "great_pyrenees_76"
+ },
+ {
+  "id": "test-0426",
+  "split": "test",
+  "seed": 1395341632,
+  "cat": "Egyptian_Mau_78",
+  "dog": "shiba_inu_89"
+ },
+ {
+  "id": "test-0427",
+  "split": "test",
+  "seed": 2138852218,
+  "cat": "Persian_47",
+  "dog": "scottish_terrier_36"
+ },
+ {
+  "id": "test-0428",
+  "split": "test",
+  "seed": 677333932,
+  "cat": "Maine_Coon_93",
+  "dog": "scottish_terrier_25"
+ },
+ {
+  "id": "test-0429",
+  "split": "test",
+  "seed": 340651423,
+  "cat": "Abyssinian_63",
+  "dog": "great_pyrenees_72"
+ },
+ {
+  "id": "test-0430",
+  "split": "test",
+  "seed": 1639906848,
+  "cat": "Bengal_59",
+  "dog": "boxer_22"
+ },
+ {
+  "id": "test-0431",
+  "split": "test",
+  "seed": 508931643,
+  "cat": "Egyptian_Mau_201",
+  "dog": "basset_hound_69"
+ },
+ {
+  "id": "test-0432",
+  "split": "test",
+  "seed": 1455964171,
+  "cat": "Ragdoll_88",
+  "dog": "english_setter_31"
+ },
+ {
+  "id": "test-0433",
+  "split": "test",
+  "seed": 2095377157,
+  "cat": "Egyptian_Mau_23",
+  "dog": "japanese_chin_38"
+ },
+ {
+  "id": "test-0434",
+  "split": "test",
+  "seed": 1561325885,
+  "cat": "Egyptian_Mau_220",
+  "dog": "pug_2"
+ },
+ {
+  "id": "test-0435",
+  "split": "test",
+  "seed": 1612088773,
+  "cat": "Maine_Coon_31",
+  "dog": "scottish_terrier_56"
+ },
+ {
+  "id": "test-0436",
+  "split": "test",
+  "seed": 724322678,
+  "cat": "British_Shorthair_33",
+  "dog": "chihuahua_58"
+ },
+ {
+  "id": "test-0437",
+  "split": "test",
+  "seed": 562891380,
+  "cat": "Ragdoll_89",
+  "dog": "boxer_23"
+ },
+ {
+  "id": "test-0438",
+  "split": "test",
+  "seed": 1197083706,
+  "cat": "Egyptian_Mau_60",
+  "dog": "keeshond_22"
+ },
+ {
+  "id": "test-0439",
+  "split": "test",
+  "seed": 510195535,
+  "cat": "Persian_63",
+  "dog": "pug_79"
+ },
+ {
+  "id": "test-0440",
+  "split": "test",
+  "seed": 699416349,
+  "cat": "British_Shorthair_3",
+  "dog": "japanese_chin_25"
+ },
+ {
+  "id": "test-0441",
+  "split": "test",
+  "seed": 1019825384,
+  "cat": "British_Shorthair_258",
+  "dog": "newfoundland_69"
+ },
+ {
+  "id": "test-0442",
+  "split": "test",
+  "seed": 1995737720,
+  "cat": "Birman_21",
+  "dog": "saint_bernard_5"
+ },
+ {
+  "id": "test-0443",
+  "split": "test",
+  "seed": 1663659034,
+  "cat": "Bengal_97",
+  "dog": "american_bulldog_29"
+ },
+ {
+  "id": "test-0444",
+  "split": "test",
+  "seed": 1088354762,
+  "cat": "Birman_94",
+  "dog": "keeshond_48"
+ },
+ {
+  "id": "test-0445",
+  "split": "test",
+  "seed": 1824813869,
+  "cat": "Ragdoll_43",
+  "dog": "pug_61"
+ },
+ {
+  "id": "test-0446",
+  "split": "test",
+  "seed": 1480796273,
+  "cat": "Persian_228",
+  "dog": "english_cocker_spaniel_37"
+ },
+ {
+  "id": "test-0447",
+  "split": "test",
+  "seed": 1699699962,
+  "cat": "Egyptian_Mau_61",
+  "dog": "staffordshire_bull_terrier_200"
+ },
+ {
+  "id": "test-0448",
+  "split": "test",
+  "seed": 1922308885,
+  "cat": "Maine_Coon_38",
+  "dog": "scottish_terrier_43"
+ },
+ {
+  "id": "test-0449",
+  "split": "test",
+  "seed": 371971096,
+  "cat": "Ragdoll_74",
+  "dog": "basset_hound_87"
+ },
+ {
+  "id": "test-0450",
+  "split": "test",
+  "seed": 2142440598,
+  "cat": "British_Shorthair_56",
+  "dog": "boxer_41"
+ },
+ {
+  "id": "test-0451",
+  "split": "test",
+  "seed": 302191372,
+  "cat": "Bombay_66",
+  "dog": "boxer_7"
+ },
+ {
+  "id": "test-0452",
+  "split": "test",
+  "seed": 1442165954,
+  "cat": "Maine_Coon_238",
+  "dog": "samoyed_30"
+ },
+ {
+  "id": "test-0453",
+  "split": "test",
+  "seed": 521091014,
+  "cat": "Egyptian_Mau_58",
+  "dog": "english_cocker_spaniel_82"
+ },
+ {
+  "id": "test-0454",
+  "split": "test",
+  "seed": 702230083,
+  "cat": "Abyssinian_84",
+  "dog": "japanese_chin_71"
+ },
+ {
+  "id": "test-0455",
+  "split": "test",
+  "seed": 1487702630,
+  "cat": "Persian_45",
+  "dog": "great_pyrenees_25"
+ },
+ {
+  "id": "test-0456",
+  "split": "test",
+  "seed": 154113510,
+  "cat": "Persian_28",
+  "dog": "havanese_56"
+ },
+ {
+  "id": "test-0457",
+  "split": "test",
+  "seed": 181664355,
+  "cat": "Bengal_55",
+  "dog": "leonberger_66"
+ },
+ {
+  "id": "test-0458",
+  "split": "test",
+  "seed": 2138927252,
+  "cat": "Egyptian_Mau_70",
+  "dog": "newfoundland_8"
+ },
+ {
+  "id": "test-0459",
+  "split": "test",
+  "seed": 1176028858,
+  "cat": "Birman_4",
+  "dog": "newfoundland_5"
+ },
+ {
+  "id": "test-0460",
+  "split": "test",
+  "seed": 158442906,
+  "cat": "Persian_38",
+  "dog": "great_pyrenees_55"
+ },
+ {
+  "id": "test-0461",
+  "split": "test",
+  "seed": 556221179,
+  "cat": "Persian_22",
+  "dog": "boxer_2"
+ },
+ {
+  "id": "test-0462",
+  "split": "test",
+  "seed": 1710338911,
+  "cat": "Persian_260",
+  "dog": "english_setter_193"
+ },
+ {
+  "id": "test-0463",
+  "split": "test",
+  "seed": 1186059215,
+  "cat": "Maine_Coon_50",
+  "dog": "pomeranian_59"
+ },
+ {
+  "id": "test-0464",
+  "split": "test",
+  "seed": 1236245955,
+  "cat": "British_Shorthair_95",
+  "dog": "scottish_terrier_58"
+ },
+ {
+  "id": "test-0465",
+  "split": "test",
+  "seed": 120828558,
+  "cat": "Bengal_92",
+  "dog": "newfoundland_70"
+ },
+ {
+  "id": "test-0466",
+  "split": "test",
+  "seed": 2126418675,
+  "cat": "Russian_Blue_61",
+  "dog": "great_pyrenees_200"
+ },
+ {
+  "id": "test-0467",
+  "split": "test",
+  "seed": 2068296378,
+  "cat": "Maine_Coon_80",
+  "dog": "pomeranian_28"
+ },
+ {
+  "id": "test-0468",
+  "split": "test",
+  "seed": 558226368,
+  "cat": "Bengal_76",
+  "dog": "scottish_terrier_23"
+ },
+ {
+  "id": "test-0469",
+  "split": "test",
+  "seed": 1264908828,
+  "cat": "Russian_Blue_41",
+  "dog": "basset_hound_37"
+ },
+ {
+  "id": "test-0470",
+  "split": "test",
+  "seed": 569538846,
+  "cat": "Maine_Coon_44",
+  "dog": "staffordshire_bull_terrier_202"
+ },
+ {
+  "id": "test-0471",
+  "split": "test",
+  "seed": 222027067,
+  "cat": "Maine_Coon_64",
+  "dog": "american_pit_bull_terrier_93"
+ },
+ {
+  "id": "test-0472",
+  "split": "test",
+  "seed": 1969093760,
+  "cat": "Persian_67",
+  "dog": "newfoundland_21"
+ },
+ {
+  "id": "test-0473",
+  "split": "test",
+  "seed": 1200689919,
+  "cat": "Birman_27",
+  "dog": "american_bulldog_6"
+ },
+ {
+  "id": "test-0474",
+  "split": "test",
+  "seed": 1591336711,
+  "cat": "Birman_200",
+  "dog": "saint_bernard_42"
+ },
+ {
+  "id": "test-0475",
+  "split": "test",
+  "seed": 905209537,
+  "cat": "Russian_Blue_71",
+  "dog": "beagle_86"
+ },
+ {
+  "id": "test-0476",
+  "split": "test",
+  "seed": 1565557332,
+  "cat": "Bengal_198",
+  "dog": "scottish_terrier_89"
+ },
+ {
+  "id": "test-0477",
+  "split": "test",
+  "seed": 2085956160,
+  "cat": "Egyptian_Mau_2",
+  "dog": "samoyed_1"
+ },
+ {
+  "id": "test-0478",
+  "split": "test",
+  "seed": 1832448755,
+  "cat": "Ragdoll_254",
+  "dog": "american_bulldog_91"
+ },
+ {
+  "id": "test-0479",
+  "split": "test",
+  "seed": 1250014240,
+  "cat": "Birman_91",
+  "dog": "leonberger_68"
+ },
+ {
+  "id": "test-0480",
+  "split": "test",
+  "seed": 1104170238,
+  "cat": "Persian_95",
+  "dog": "newfoundland_28"
+ },
+ {
+  "id": "test-0481",
+  "split": "test",
+  "seed": 357563156,
+  "cat": "Maine_Coon_6",
+  "dog": "english_setter_30"
+ },
+ {
+  "id": "test-0482",
+  "split": "test",
+  "seed": 1691702116,
+  "cat": "Ragdoll_27",
+  "dog": "american_pit_bull_terrier_91"
+ },
+ {
+  "id": "test-0483",
+  "split": "test",
+  "seed": 781934672,
+  "cat": "Birman_53",
+  "dog": "miniature_pinscher_68"
+ },
+ {
+  "id": "test-0484",
+  "split": "test",
+  "seed": 276868883,
+  "cat": "Abyssinian_92",
+  "dog": "pomeranian_20"
+ },
+ {
+  "id": "test-0485",
+  "split": "test",
+  "seed": 1507897471,
+  "cat": "Bengal_50",
+  "dog": "pomeranian_22"
+ },
+ {
+  "id": "test-0486",
+  "split": "test",
+  "seed": 375093208,
+  "cat": "Maine_Coon_33",
+  "dog": "pug_45"
+ },
+ {
+  "id": "test-0487",
+  "split": "test",
+  "seed": 1689164877,
+  "cat": "British_Shorthair_30",
+  "dog": "beagle_41"
+ },
+ {
+  "id": "test-0488",
+  "split": "test",
+  "seed": 1522177312,
+  "cat": "Egyptian_Mau_212",
+  "dog": "american_pit_bull_terrier_95"
+ },
+ {
+  "id": "test-0489",
+  "split": "test",
+  "seed": 935800768,
+  "cat": "Abyssinian_201",
+  "dog": "english_cocker_spaniel_99"
+ },
+ {
+  "id": "test-0490",
+  "split": "test",
+  "seed": 2039673349,
+  "cat": "Bengal_85",
+  "dog": "japanese_chin_2"
+ },
+ {
+  "id": "test-0491",
+  "split": "test",
+  "seed": 1436619902,
+  "cat": "Egyptian_Mau_44",
+  "dog": "english_setter_80"
+ },
+ {
+  "id": "test-0492",
+  "split": "test",
+  "seed": 1232609025,
+  "cat": "Russian_Blue_63",
+  "dog": "english_cocker_spaniel_39"
+ },
+ {
+  "id": "test-0493",
+  "split": "test",
+  "seed": 893659583,
+  "cat": "British_Shorthair_8",
+  "dog": "american_bulldog_43"
+ },
+ {
+  "id": "test-0494",
+  "split": "test",
+  "seed": 1785220542,
+  "cat": "Maine_Coon_245",
+  "dog": "pug_98"
+ },
+ {
+  "id": "test-0495",
+  "split": "test",
+  "seed": 509344527,
+  "cat": "Bengal_88",
+  "dog": "american_bulldog_85"
+ },
+ {
+  "id": "test-0496",
+  "split": "test",
+  "seed": 1222923178,
+  "cat": "Birman_35",
+  "dog": "miniature_pinscher_199"
+ },
+ {
+  "id": "test-0497",
+  "split": "test",
+  "seed": 2146662826,
+  "cat": "Bengal_43",
+  "dog": "chihuahua_74"
+ },
+ {
+  "id": "test-0498",
+  "split": "test",
+  "seed": 1332058252,
+  "cat": "Bombay_38",
+  "dog": "american_bulldog_217"
+ },
+ {
+  "id": "test-0499",
+  "split": "test",
+  "seed": 1908663709,
+  "cat": "Egyptian_Mau_92",
+  "dog": "american_pit_bull_terrier_195"
+ },
+ {
+  "id": "test-0500",
+  "split": "test",
+  "seed": 1913028673,
+  "cat": "Abyssinian_213",
+  "dog": "saint_bernard_65"
+ },
+ {
+  "id": "test-0501",
+  "split": "test",
+  "seed": 1226892796,
+  "cat": "Abyssinian_58",
+  "dog": "miniature_pinscher_192"
+ },
+ {
+  "id": "test-0502",
+  "split": "test",
+  "seed": 1334794755,
+  "cat": "British_Shorthair_267",
+  "dog": "samoyed_79"
+ },
+ {
+  "id": "test-0503",
+  "split": "test",
+  "seed": 668339441,
+  "cat": "Egyptian_Mau_93",
+  "dog": "samoyed_192"
+ },
+ {
+  "id": "test-0504",
+  "split": "test",
+  "seed": 1978475775,
+  "cat": "Bengal_20",
+  "dog": "scottish_terrier_192"
+ },
+ {
+  "id": "test-0505",
+  "split": "test",
+  "seed": 388007626,
+  "cat": "Abyssinian_217",
+  "dog": "samoyed_36"
+ },
+ {
+  "id": "test-0506",
+  "split": "test",
+  "seed": 1906228831,
+  "cat": "Bombay_46",
+  "dog": "saint_bernard_193"
+ },
+ {
+  "id": "test-0507",
+  "split": "test",
+  "seed": 1589699744,
+  "cat": "Abyssinian_223",
+  "dog": "basset_hound_58"
+ },
+ {
+  "id": "test-0508",
+  "split": "test",
+  "seed": 239469830,
+  "cat": "Ragdoll_64",
+  "dog": "english_cocker_spaniel_71"
+ },
+ {
+  "id": "test-0509",
+  "split": "test",
+  "seed": 1038580022,
+  "cat": "Birman_83",
+  "dog": "saint_bernard_58"
+ },
+ {
+  "id": "test-0510",
+  "split": "test",
+  "seed": 1733510085,
+  "cat": "Persian_98",
+  "dog": "american_bulldog_65"
+ },
+ {
+  "id": "test-0511",
+  "split": "test",
+  "seed": 243027126,
+  "cat": "Abyssinian_47",
+  "dog": "chihuahua_85"
+ },
+ {
+  "id": "test-0512",
+  "split": "test",
+  "seed": 351593042,
+  "cat": "Birman_64",
+  "dog": "miniature_pinscher_93"
+ },
+ {
+  "id": "test-0513",
+  "split": "test",
+  "seed": 1187959007,
+  "cat": "Bengal_194",
+  "dog": "miniature_pinscher_57"
+ },
+ {
+  "id": "test-0514",
+  "split": "test",
+  "seed": 1762191426,
+  "cat": "Ragdoll_8",
+  "dog": "pug_43"
+ },
+ {
+  "id": "test-0515",
+  "split": "test",
+  "seed": 911791720,
+  "cat": "Maine_Coon_244",
+  "dog": "leonberger_75"
+ },
+ {
+  "id": "test-0516",
+  "split": "test",
+  "seed": 836507838,
+  "cat": "Ragdoll_51",
+  "dog": "english_cocker_spaniel_27"
+ },
+ {
+  "id": "test-0517",
+  "split": "test",
+  "seed": 2106010760,
+  "cat": "Russian_Blue_239",
+  "dog": "american_pit_bull_terrier_19"
+ },
+ {
+  "id": "test-0518",
+  "split": "test",
+  "seed": 1958705858,
+  "cat": "Maine_Coon_36",
+  "dog": "keeshond_4"
+ },
+ {
+  "id": "test-0519",
+  "split": "test",
+  "seed": 670467052,
+  "cat": "Ragdoll_58",
+  "dog": "english_cocker_spaniel_34"
+ },
+ {
+  "id": "test-0520",
+  "split": "test",
+  "seed": 935793378,
+  "cat": "Ragdoll_31",
+  "dog": "saint_bernard_84"
+ },
+ {
+  "id": "test-0521",
+  "split": "test",
+  "seed": 543825998,
+  "cat": "Bombay_215",
+  "dog": "shiba_inu_54"
+ },
+ {
+  "id": "test-0522",
+  "split": "test",
+  "seed": 2041757440,
+  "cat": "Russian_Blue_93",
+  "dog": "keeshond_55"
+ },
+ {
+  "id": "test-0523",
+  "split": "test",
+  "seed": 1387032837,
+  "cat": "Ragdoll_92",
+  "dog": "chihuahua_8"
+ },
+ {
+  "id": "test-0524",
+  "split": "test",
+  "seed": 490628555,
+  "cat": "Bombay_6",
+  "dog": "german_shorthaired_99"
+ },
+ {
+  "id": "test-0525",
+  "split": "test",
+  "seed": 1968181658,
+  "cat": "Birman_22",
+  "dog": "great_pyrenees_39"
+ },
+ {
+  "id": "test-0526",
+  "split": "test",
+  "seed": 1832554122,
+  "cat": "British_Shorthair_270",
+  "dog": "japanese_chin_37"
+ },
+ {
+  "id": "test-0527",
+  "split": "test",
+  "seed": 1616687924,
+  "cat": "Abyssinian_224",
+  "dog": "leonberger_57"
+ },
+ {
+  "id": "test-0528",
+  "split": "test",
+  "seed": 1067640437,
+  "cat": "Russian_Blue_258",
+  "dog": "keeshond_46"
+ },
+ {
+  "id": "test-0529",
+  "split": "test",
+  "seed": 662194045,
+  "cat": "Egyptian_Mau_204",
+  "dog": "basset_hound_60"
+ },
+ {
+  "id": "test-0530",
+  "split": "test",
+  "seed": 762917174,
+  "cat": "Maine_Coon_24",
+  "dog": "beagle_44"
+ },
+ {
+  "id": "test-0531",
+  "split": "test",
+  "seed": 2069349204,
+  "cat": "Egyptian_Mau_88",
+  "dog": "shiba_inu_60"
+ },
+ {
+  "id": "test-0532",
+  "split": "test",
+  "seed": 1609494107,
+  "cat": "Bengal_91",
+  "dog": "american_pit_bull_terrier_84"
+ },
+ {
+  "id": "test-0533",
+  "split": "test",
+  "seed": 100965352,
+  "cat": "British_Shorthair_276",
+  "dog": "saint_bernard_49"
+ },
+ {
+  "id": "test-0534",
+  "split": "test",
+  "seed": 1712726313,
+  "cat": "Persian_272",
+  "dog": "pug_193"
+ },
+ {
+  "id": "test-0535",
+  "split": "test",
+  "seed": 1492763490,
+  "cat": "British_Shorthair_278",
+  "dog": "newfoundland_38"
+ },
+ {
+  "id": "test-0536",
+  "split": "test",
+  "seed": 1576567372,
+  "cat": "Birman_68",
+  "dog": "chihuahua_67"
+ },
+ {
+  "id": "test-0537",
+  "split": "test",
+  "seed": 1342627965,
+  "cat": "Russian_Blue_72",
+  "dog": "english_setter_34"
+ },
+ {
+  "id": "test-0538",
+  "split": "test",
+  "seed": 1440648059,
+  "cat": "Birman_26",
+  "dog": "american_bulldog_7"
+ },
+ {
+  "id": "test-0539",
+  "split": "test",
+  "seed": 377576510,
+  "cat": "Maine_Coon_95",
+  "dog": "chihuahua_77"
+ },
+ {
+  "id": "test-0540",
+  "split": "test",
+  "seed": 390414280,
+  "cat": "Maine_Coon_41",
+  "dog": "leonberger_78"
+ },
+ {
+  "id": "test-0541",
+  "split": "test",
+  "seed": 1490195131,
+  "cat": "Russian_Blue_237",
+  "dog": "keeshond_83"
+ },
+ {
+  "id": "test-0542",
+  "split": "test",
+  "seed": 1328580042,
+  "cat": "Russian_Blue_34",
+  "dog": "saint_bernard_51"
+ },
+ {
+  "id": "test-0543",
+  "split": "test",
+  "seed": 612424881,
+  "cat": "Persian_46",
+  "dog": "miniature_pinscher_58"
+ },
+ {
+  "id": "test-0544",
+  "split": "test",
+  "seed": 304561032,
+  "cat": "Russian_Blue_94",
+  "dog": "samoyed_33"
+ },
+ {
+  "id": "test-0545",
+  "split": "test",
+  "seed": 1906806685,
+  "cat": "Ragdoll_252",
+  "dog": "keeshond_30"
+ },
+ {
+  "id": "test-0546",
+  "split": "test",
+  "seed": 2145857781,
+  "cat": "Russian_Blue_76",
+  "dog": "english_cocker_spaniel_80"
+ },
+ {
+  "id": "test-0547",
+  "split": "test",
+  "seed": 1355895327,
+  "cat": "Bombay_80",
+  "dog": "keeshond_24"
+ },
+ {
+  "id": "test-0548",
+  "split": "test",
+  "seed": 695676721,
+  "cat": "Egyptian_Mau_213",
+  "dog": "havanese_191"
+ },
+ {
+  "id": "test-0549",
+  "split": "test",
+  "seed": 1583314710,
+  "cat": "Russian_Blue_62",
+  "dog": "chihuahua_87"
+ },
+ {
+  "id": "test-0550",
+  "split": "test",
+  "seed": 1229713348,
+  "cat": "Persian_37",
+  "dog": "pomeranian_91"
+ },
+ {
+  "id": "test-0551",
+  "split": "test",
+  "seed": 1597461904,
+  "cat": "Persian_30",
+  "dog": "basset_hound_3"
+ },
+ {
+  "id": "test-0552",
+  "split": "test",
+  "seed": 541201017,
+  "cat": "Egyptian_Mau_97",
+  "dog": "american_bulldog_3"
+ },
+ {
+  "id": "test-0553",
+  "split": "test",
+  "seed": 214375956,
+  "cat": "Ragdoll_204",
+  "dog": "american_pit_bull_terrier_65"
+ },
+ {
+  "id": "test-0554",
+  "split": "test",
+  "seed": 1563290570,
+  "cat": "Maine_Coon_222",
+  "dog": "boxer_57"
+ },
+ {
+  "id": "test-0555",
+  "split": "test",
+  "seed": 231368964,
+  "cat": "Maine_Coon_262",
+  "dog": "american_pit_bull_terrier_81"
+ },
+ {
+  "id": "test-0556",
+  "split": "test",
+  "seed": 2009256780,
+  "cat": "Ragdoll_20",
+  "dog": "miniature_pinscher_72"
+ },
+ {
+  "id": "test-0557",
+  "split": "test",
+  "seed": 19005972,
+  "cat": "Russian_Blue_205",
+  "dog": "basset_hound_194"
+ },
+ {
+  "id": "test-0558",
+  "split": "test",
+  "seed": 1990632619,
+  "cat": "Birman_39",
+  "dog": "american_bulldog_81"
+ },
+ {
+  "id": "test-0559",
+  "split": "test",
+  "seed": 1305374285,
+  "cat": "Birman_191",
+  "dog": "samoyed_73"
+ },
+ {
+  "id": "test-0560",
+  "split": "test",
+  "seed": 1096469057,
+  "cat": "British_Shorthair_57",
+  "dog": "beagle_64"
+ },
+ {
+  "id": "test-0561",
+  "split": "test",
+  "seed": 1601051888,
+  "cat": "Abyssinian_96",
+  "dog": "beagle_74"
+ },
+ {
+  "id": "test-0562",
+  "split": "test",
+  "seed": 1498651766,
+  "cat": "Abyssinian_70",
+  "dog": "boxer_87"
+ },
+ {
+  "id": "test-0563",
+  "split": "test",
+  "seed": 110819237,
+  "cat": "Birman_32",
+  "dog": "keeshond_57"
+ },
+ {
+  "id": "test-0564",
+  "split": "test",
+  "seed": 1028052673,
+  "cat": "Birman_58",
+  "dog": "beagle_76"
+ },
+ {
+  "id": "test-0565",
+  "split": "test",
+  "seed": 598278910,
+  "cat": "Bombay_95",
+  "dog": "boxer_48"
+ },
+ {
+  "id": "test-0566",
+  "split": "test",
+  "seed": 1431503195,
+  "cat": "Bombay_23",
+  "dog": "havanese_50"
+ },
+ {
+  "id": "test-0567",
+  "split": "test",
+  "seed": 1600414297,
+  "cat": "Ragdoll_35",
+  "dog": "english_cocker_spaniel_83"
+ },
+ {
+  "id": "test-0568",
+  "split": "test",
+  "seed": 283963585,
+  "cat": "Abyssinian_25",
+  "dog": "english_setter_96"
+ },
+ {
+  "id": "test-0569",
+  "split": "test",
+  "seed": 1053166878,
+  "cat": "Abyssinian_225",
+  "dog": "miniature_pinscher_32"
+ },
+ {
+  "id": "test-0570",
+  "split": "test",
+  "seed": 227701050,
+  "cat": "Egyptian_Mau_57",
+  "dog": "saint_bernard_79"
+ },
+ {
+  "id": "test-0571",
+  "split": "test",
+  "seed": 1799883112,
+  "cat": "Ragdoll_69",
+  "dog": "american_pit_bull_terrier_98"
+ },
+ {
+  "id": "test-0572",
+  "split": "test",
+  "seed": 1191703779,
+  "cat": "Ragdoll_42",
+  "dog": "shiba_inu_49"
+ },
+ {
+  "id": "test-0573",
+  "split": "test",
+  "seed": 736139109,
+  "cat": "Abyssinian_76",
+  "dog": "miniature_pinscher_86"
+ },
+ {
+  "id": "test-0574",
+  "split": "test",
+  "seed": 813828290,
+  "cat": "Persian_39",
+  "dog": "american_pit_bull_terrier_53"
+ },
+ {
+  "id": "test-0575",
+  "split": "test",
+  "seed": 1202311975,
+  "cat": "British_Shorthair_218",
+  "dog": "scottish_terrier_3"
+ },
+ {
+  "id": "test-0576",
+  "split": "test",
+  "seed": 470038759,
+  "cat": "Bombay_78",
+  "dog": "basset_hound_24"
+ },
+ {
+  "id": "test-0577",
+  "split": "test",
+  "seed": 1875807559,
+  "cat": "Abyssinian_55",
+  "dog": "leonberger_59"
+ },
+ {
+  "id": "test-0578",
+  "split": "test",
+  "seed": 1685090764,
+  "cat": "Maine_Coon_227",
+  "dog": "chihuahua_35"
+ },
+ {
+  "id": "test-0579",
+  "split": "test",
+  "seed": 160541832,
+  "cat": "Birman_55",
+  "dog": "shiba_inu_207"
+ },
+ {
+  "id": "test-0580",
+  "split": "test",
+  "seed": 817921413,
+  "cat": "Russian_Blue_43",
+  "dog": "scottish_terrier_28"
+ },
+ {
+  "id": "test-0581",
+  "split": "test",
+  "seed": 943687617,
+  "cat": "Persian_261",
+  "dog": "miniature_pinscher_33"
+ },
+ {
+  "id": "test-0582",
+  "split": "test",
+  "seed": 888710776,
+  "cat": "Persian_56",
+  "dog": "keeshond_25"
+ },
+ {
+  "id": "test-0583",
+  "split": "test",
+  "seed": 1455137413,
+  "cat": "Maine_Coon_52",
+  "dog": "samoyed_42"
+ },
+ {
+  "id": "test-0584",
+  "split": "test",
+  "seed": 1903148798,
+  "cat": "Bombay_52",
+  "dog": "great_pyrenees_68"
+ },
+ {
+  "id": "test-0585",
+  "split": "test",
+  "seed": 370912251,
+  "cat": "Ragdoll_258",
+  "dog": "staffordshire_bull_terrier_93"
+ },
+ {
+  "id": "test-0586",
+  "split": "test",
+  "seed": 715498095,
+  "cat": "Russian_Blue_88",
+  "dog": "japanese_chin_83"
+ },
+ {
+  "id": "test-0587",
+  "split": "test",
+  "seed": 1744676523,
+  "cat": "Birman_30",
+  "dog": "basset_hound_63"
+ },
+ {
+  "id": "test-0588",
+  "split": "test",
+  "seed": 1430823267,
+  "cat": "Abyssinian_49",
+  "dog": "american_bulldog_66"
+ },
+ {
+  "id": "test-0589",
+  "split": "test",
+  "seed": 753627553,
+  "cat": "Persian_264",
+  "dog": "boxer_31"
+ },
+ {
+  "id": "test-0590",
+  "split": "test",
+  "seed": 1671779398,
+  "cat": "Egyptian_Mau_20",
+  "dog": "american_bulldog_63"
+ },
+ {
+  "id": "test-0591",
+  "split": "test",
+  "seed": 1488853405,
+  "cat": "Ragdoll_264",
+  "dog": "miniature_pinscher_60"
+ },
+ {
+  "id": "test-0592",
+  "split": "test",
+  "seed": 489874578,
+  "cat": "Russian_Blue_74",
+  "dog": "newfoundland_93"
+ },
+ {
+  "id": "test-0593",
+  "split": "test",
+  "seed": 976564095,
+  "cat": "Abyssinian_207",
+  "dog": "shiba_inu_24"
+ },
+ {
+  "id": "test-0594",
+  "split": "test",
+  "seed": 314385576,
+  "cat": "Birman_81",
+  "dog": "great_pyrenees_21"
+ },
+ {
+  "id": "test-0595",
+  "split": "test",
+  "seed": 444351210,
+  "cat": "Ragdoll_49",
+  "dog": "samoyed_65"
+ },
+ {
+  "id": "test-0596",
+  "split": "test",
+  "seed": 54513760,
+  "cat": "Birman_192",
+  "dog": "german_shorthaired_81"
+ },
+ {
+  "id": "test-0597",
+  "split": "test",
+  "seed": 1122353785,
+  "cat": "British_Shorthair_9",
+  "dog": "beagle_70"
+ },
+ {
+  "id": "test-0598",
+  "split": "test",
+  "seed": 1889632718,
+  "cat": "Bombay_57",
+  "dog": "english_cocker_spaniel_200"
+ },
+ {
+  "id": "test-0599",
+  "split": "test",
+  "seed": 683198259,
+  "cat": "Maine_Coon_92",
+  "dog": "samoyed_86"
+ },
+ {
+  "id": "ood-0000",
+  "split": "ood",
+  "seed": 13800491,
+  "cat": "Siamese_89"
+ },
+ {
+  "id": "ood-0001",
+  "split": "ood",
+  "seed": 204218787,
+  "dog": "wheaten_terrier_28"
+ },
+ {
+  "id": "ood-0002",
+  "split": "ood",
+  "seed": 112349510,
+  "cat": "Siamese_218"
+ },
+ {
+  "id": "ood-0003",
+  "split": "ood",
+  "seed": 1136880348,
+  "dog": "yorkshire_terrier_38"
+ },
+ {
+  "id": "ood-0004",
+  "split": "ood",
+  "seed": 2026195177,
+  "cat": "Siamese_96"
+ },
+ {
+  "id": "ood-0005",
+  "split": "ood",
+  "seed": 687142642,
+  "dog": "wheaten_terrier_9"
+ },
+ {
+  "id": "ood-0006",
+  "split": "ood",
+  "seed": 576894313,
+  "cat": "Siamese_43"
+ },
+ {
+  "id": "ood-0007",
+  "split": "ood",
+  "seed": 1475754252,
+  "dog": "yorkshire_terrier_65"
+ },
+ {
+  "id": "ood-0008",
+  "split": "ood",
+  "seed": 1490329290,
+  "cat": "Siamese_98"
+ },
+ {
+  "id": "ood-0009",
+  "split": "ood",
+  "seed": 1994455845,
+  "dog": "yorkshire_terrier_83"
+ },
+ {
+  "id": "ood-0010",
+  "split": "ood",
+  "seed": 378325274,
+  "cat": "Sphynx_230"
+ },
+ {
+  "id": "ood-0011",
+  "split": "ood",
+  "seed": 1022740119,
+  "dog": "yorkshire_terrier_199"
+ },
+ {
+  "id": "ood-0012",
+  "split": "ood",
+  "seed": 1365728209,
+  "cat": "Siamese_227"
+ },
+ {
+  "id": "ood-0013",
+  "split": "ood",
+  "seed": 620769539,
+  "dog": "wheaten_terrier_57"
+ },
+ {
+  "id": "ood-0014",
+  "split": "ood",
+  "seed": 743173171,
+  "cat": "Sphynx_23"
+ },
+ {
+  "id": "ood-0015",
+  "split": "ood",
+  "seed": 428749822,
+  "dog": "yorkshire_terrier_43"
+ },
+ {
+  "id": "ood-0016",
+  "split": "ood",
+  "seed": 1078092840,
+  "cat": "Sphynx_73"
+ },
+ {
+  "id": "ood-0017",
+  "split": "ood",
+  "seed": 873155882,
+  "dog": "yorkshire_terrier_60"
+ },
+ {
+  "id": "ood-0018",
+  "split": "ood",
+  "seed": 1360780111,
+  "cat": "Sphynx_93"
+ },
+ {
+  "id": "ood-0019",
+  "split": "ood",
+  "seed": 146328031,
+  "dog": "yorkshire_terrier_70"
+ },
+ {
+  "id": "ood-0020",
+  "split": "ood",
+  "seed": 290082599,
+  "cat": "Siamese_40"
+ },
+ {
+  "id": "ood-0021",
+  "split": "ood",
+  "seed": 2010554073,
+  "dog": "yorkshire_terrier_200"
+ },
+ {
+  "id": "ood-0022",
+  "split": "ood",
+  "seed": 2100419804,
+  "cat": "Sphynx_72"
+ },
+ {
+  "id": "ood-0023",
+  "split": "ood",
+  "seed": 1886374177,
+  "dog": "wheaten_terrier_24"
+ },
+ {
+  "id": "ood-0024",
+  "split": "ood",
+  "seed": 1558593167,
+  "cat": "Siamese_224"
+ },
+ {
+  "id": "ood-0025",
+  "split": "ood",
+  "seed": 1644345035,
+  "dog": "wheaten_terrier_79"
+ },
+ {
+  "id": "ood-0026",
+  "split": "ood",
+  "seed": 1831326981,
+  "cat": "Sphynx_213"
+ },
+ {
+  "id": "ood-0027",
+  "split": "ood",
+  "seed": 1058721975,
+  "dog": "yorkshire_terrier_59"
+ },
+ {
+  "id": "ood-0028",
+  "split": "ood",
+  "seed": 1511145651,
+  "cat": "Siamese_37"
+ },
+ {
+  "id": "ood-0029",
+  "split": "ood",
+  "seed": 831382143,
+  "dog": "yorkshire_terrier_197"
+ },
+ {
+  "id": "ood-0030",
+  "split": "ood",
+  "seed": 93341016,
+  "cat": "Sphynx_222"
+ },
+ {
+  "id": "ood-0031",
+  "split": "ood",
+  "seed": 891759320,
+  "dog": "wheaten_terrier_43"
+ },
+ {
+  "id": "ood-0032",
+  "split": "ood",
+  "seed": 1620929057,
+  "cat": "Sphynx_37"
+ },
+ {
+  "id": "ood-0033",
+  "split": "ood",
+  "seed": 1920553974,
+  "dog": "wheaten_terrier_88"
+ },
+ {
+  "id": "ood-0034",
+  "split": "ood",
+  "seed": 1818879121,
+  "cat": "Siamese_55"
+ },
+ {
+  "id": "ood-0035",
+  "split": "ood",
+  "seed": 535405155,
+  "dog": "wheaten_terrier_19"
+ },
+ {
+  "id": "ood-0036",
+  "split": "ood",
+  "seed": 159187155,
+  "cat": "Sphynx_75"
+ },
+ {
+  "id": "ood-0037",
+  "split": "ood",
+  "seed": 1701160873,
+  "dog": "wheaten_terrier_97"
+ },
+ {
+  "id": "ood-0038",
+  "split": "ood",
+  "seed": 1908901282,
+  "cat": "Sphynx_29"
+ },
+ {
+  "id": "ood-0039",
+  "split": "ood",
+  "seed": 550136682,
+  "dog": "wheaten_terrier_78"
+ },
+ {
+  "id": "ood-0040",
+  "split": "ood",
+  "seed": 554706030,
+  "cat": "Siamese_94"
+ },
+ {
+  "id": "ood-0041",
+  "split": "ood",
+  "seed": 182152333,
+  "dog": "wheaten_terrier_22"
+ },
+ {
+  "id": "ood-0042",
+  "split": "ood",
+  "seed": 1206145331,
+  "cat": "Sphynx_42"
+ },
+ {
+  "id": "ood-0043",
+  "split": "ood",
+  "seed": 1852134007,
+  "dog": "wheaten_terrier_36"
+ },
+ {
+  "id": "ood-0044",
+  "split": "ood",
+  "seed": 406192322,
+  "cat": "Sphynx_88"
+ },
+ {
+  "id": "ood-0045",
+  "split": "ood",
+  "seed": 62591906,
+  "dog": "wheaten_terrier_192"
+ },
+ {
+  "id": "ood-0046",
+  "split": "ood",
+  "seed": 811318967,
+  "cat": "Siamese_247"
+ },
+ {
+  "id": "ood-0047",
+  "split": "ood",
+  "seed": 1532035639,
+  "dog": "yorkshire_terrier_9"
+ },
+ {
+  "id": "ood-0048",
+  "split": "ood",
+  "seed": 737756501,
+  "cat": "Siamese_222"
+ },
+ {
+  "id": "ood-0049",
+  "split": "ood",
+  "seed": 191945333,
+  "dog": "wheaten_terrier_199"
+ },
+ {
+  "id": "ood-0050",
+  "split": "ood",
+  "seed": 329628453,
+  "cat": "Siamese_22"
+ },
+ {
+  "id": "ood-0051",
+  "split": "ood",
+  "seed": 1972669609,
+  "dog": "yorkshire_terrier_42"
+ },
+ {
+  "id": "ood-0052",
+  "split": "ood",
+  "seed": 382799136,
+  "cat": "Sphynx_21"
+ },
+ {
+  "id": "ood-0053",
+  "split": "ood",
+  "seed": 1125524579,
+  "dog": "yorkshire_terrier_96"
+ },
+ {
+  "id": "ood-0054",
+  "split": "ood",
+  "seed": 1288663672,
+  "cat": "Siamese_48"
+ },
+ {
+  "id": "ood-0055",
+  "split": "ood",
+  "seed": 1797514047,
+  "dog": "wheaten_terrier_41"
+ },
+ {
+  "id": "ood-0056",
+  "split": "ood",
+  "seed": 944292412,
+  "cat": "Sphynx_53"
+ },
+ {
+  "id": "ood-0057",
+  "split": "ood",
+  "seed": 626274376,
+  "dog": "yorkshire_terrier_99"
+ },
+ {
+  "id": "ood-0058",
+  "split": "ood",
+  "seed": 1904616437,
+  "cat": "Siamese_72"
+ },
+ {
+  "id": "ood-0059",
+  "split": "ood",
+  "seed": 999159974,
+  "dog": "yorkshire_terrier_78"
+ },
+ {
+  "id": "ood-0060",
+  "split": "ood",
+  "seed": 1237270290,
+  "cat": "Sphynx_46"
+ },
+ {
+  "id": "ood-0061",
+  "split": "ood",
+  "seed": 948980296,
+  "dog": "wheaten_terrier_47"
+ },
+ {
+  "id": "ood-0062",
+  "split": "ood",
+  "seed": 487959482,
+  "cat": "Siamese_81"
+ },
+ {
+  "id": "ood-0063",
+  "split": "ood",
+  "seed": 1888715892,
+  "dog": "wheaten_terrier_58"
+ },
+ {
+  "id": "ood-0064",
+  "split": "ood",
+  "seed": 371086063,
+  "cat": "Siamese_29"
+ },
+ {
+  "id": "ood-0065",
+  "split": "ood",
+  "seed": 579780811,
+  "dog": "wheaten_terrier_53"
+ },
+ {
+  "id": "ood-0066",
+  "split": "ood",
+  "seed": 706377721,
+  "cat": "Siamese_85"
+ },
+ {
+  "id": "ood-0067",
+  "split": "ood",
+  "seed": 161921175,
+  "dog": "wheaten_terrier_84"
+ },
+ {
+  "id": "ood-0068",
+  "split": "ood",
+  "seed": 1474630366,
+  "cat": "Siamese_30"
+ },
+ {
+  "id": "ood-0069",
+  "split": "ood",
+  "seed": 1979535352,
+  "dog": "yorkshire_terrier_35"
+ },
+ {
+  "id": "ood-0070",
+  "split": "ood",
+  "seed": 1536555672,
+  "cat": "Sphynx_47"
+ },
+ {
+  "id": "ood-0071",
+  "split": "ood",
+  "seed": 278035952,
+  "dog": "yorkshire_terrier_196"
+ },
+ {
+  "id": "ood-0072",
+  "split": "ood",
+  "seed": 612220289,
+  "cat": "Siamese_36"
+ },
+ {
+  "id": "ood-0073",
+  "split": "ood",
+  "seed": 1417540899,
+  "dog": "wheaten_terrier_67"
+ },
+ {
+  "id": "ood-0074",
+  "split": "ood",
+  "seed": 869819703,
+  "cat": "Sphynx_3"
+ },
+ {
+  "id": "ood-0075",
+  "split": "ood",
+  "seed": 627081979,
+  "dog": "wheaten_terrier_33"
+ },
+ {
+  "id": "ood-0076",
+  "split": "ood",
+  "seed": 1249918231,
+  "cat": "Sphynx_229"
+ },
+ {
+  "id": "ood-0077",
+  "split": "ood",
+  "seed": 1382105410,
+  "dog": "yorkshire_terrier_89"
+ },
+ {
+  "id": "ood-0078",
+  "split": "ood",
+  "seed": 984348721,
+  "cat": "Siamese_67"
+ },
+ {
+  "id": "ood-0079",
+  "split": "ood",
+  "seed": 342921348,
+  "dog": "wheaten_terrier_32"
+ },
+ {
+  "id": "ood-0080",
+  "split": "ood",
+  "seed": 1934484114,
+  "cat": "Siamese_46"
+ },
+ {
+  "id": "ood-0081",
+  "split": "ood",
+  "seed": 1405384028,
+  "dog": "yorkshire_terrier_7"
+ },
+ {
+  "id": "ood-0082",
+  "split": "ood",
+  "seed": 831696591,
+  "cat": "Siamese_87"
+ },
+ {
+  "id": "ood-0083",
+  "split": "ood",
+  "seed": 1309284394,
+  "dog": "wheaten_terrier_92"
+ },
+ {
+  "id": "ood-0084",
+  "split": "ood",
+  "seed": 1305220096,
+  "cat": "Siamese_23"
+ },
+ {
+  "id": "ood-0085",
+  "split": "ood",
+  "seed": 496309473,
+  "dog": "yorkshire_terrier_25"
+ },
+ {
+  "id": "ood-0086",
+  "split": "ood",
+  "seed": 1407351283,
+  "cat": "Siamese_53"
+ },
+ {
+  "id": "ood-0087",
+  "split": "ood",
+  "seed": 329259707,
+  "dog": "wheaten_terrier_45"
+ },
+ {
+  "id": "ood-0088",
+  "split": "ood",
+  "seed": 549890223,
+  "cat": "Sphynx_24"
+ },
+ {
+  "id": "ood-0089",
+  "split": "ood",
+  "seed": 1001789705,
+  "dog": "wheaten_terrier_195"
+ },
+ {
+  "id": "ood-0090",
+  "split": "ood",
+  "seed": 757665777,
+  "cat": "Sphynx_59"
+ },
+ {
+  "id": "ood-0091",
+  "split": "ood",
+  "seed": 842878428,
+  "dog": "yorkshire_terrier_20"
+ },
+ {
+  "id": "ood-0092",
+  "split": "ood",
+  "seed": 628214511,
+  "cat": "Sphynx_236"
+ },
+ {
+  "id": "ood-0093",
+  "split": "ood",
+  "seed": 1451467274,
+  "dog": "wheaten_terrier_96"
+ },
+ {
+  "id": "ood-0094",
+  "split": "ood",
+  "seed": 86798372,
+  "cat": "Sphynx_251"
+ },
+ {
+  "id": "ood-0095",
+  "split": "ood",
+  "seed": 752441020,
+  "dog": "wheaten_terrier_94"
+ },
+ {
+  "id": "ood-0096",
+  "split": "ood",
+  "seed": 451919145,
+  "cat": "Siamese_61"
+ },
+ {
+  "id": "ood-0097",
+  "split": "ood",
+  "seed": 268930362,
+  "dog": "yorkshire_terrier_79"
+ },
+ {
+  "id": "ood-0098",
+  "split": "ood",
+  "seed": 2115013684,
+  "cat": "Sphynx_244"
+ },
+ {
+  "id": "ood-0099",
+  "split": "ood",
+  "seed": 2061718973,
+  "dog": "wheaten_terrier_8"
+ },
+ {
+  "id": "ood-0100",
+  "split": "ood",
+  "seed": 1860474455,
+  "cat": "Siamese_93"
+ },
+ {
+  "id": "ood-0101",
+  "split": "ood",
+  "seed": 1587562604,
+  "dog": "wheaten_terrier_20"
+ },
+ {
+  "id": "ood-0102",
+  "split": "ood",
+  "seed": 1877229790,
+  "cat": "Siamese_78"
+ },
+ {
+  "id": "ood-0103",
+  "split": "ood",
+  "seed": 1935545287,
+  "dog": "yorkshire_terrier_94"
+ },
+ {
+  "id": "ood-0104",
+  "split": "ood",
+  "seed": 1541685245,
+  "cat": "Sphynx_67"
+ },
+ {
+  "id": "ood-0105",
+  "split": "ood",
+  "seed": 945532928,
+  "dog": "yorkshire_terrier_92"
+ },
+ {
+  "id": "ood-0106",
+  "split": "ood",
+  "seed": 637263691,
+  "cat": "Siamese_216"
+ },
+ {
+  "id": "ood-0107",
+  "split": "ood",
+  "seed": 817856152,
+  "dog": "wheaten_terrier_34"
+ },
+ {
+  "id": "ood-0108",
+  "split": "ood",
+  "seed": 1885562572,
+  "cat": "Siamese_41"
+ },
+ {
+  "id": "ood-0109",
+  "split": "ood",
+  "seed": 2068453501,
+  "dog": "wheaten_terrier_5"
+ },
+ {
+  "id": "ood-0110",
+  "split": "ood",
+  "seed": 1509695437,
+  "cat": "Sphynx_71"
+ },
+ {
+  "id": "ood-0111",
+  "split": "ood",
+  "seed": 292879062,
+  "dog": "yorkshire_terrier_37"
+ },
+ {
+  "id": "ood-0112",
+  "split": "ood",
+  "seed": 1719264773,
+  "cat": "Siamese_77"
+ },
+ {
+  "id": "ood-0113",
+  "split": "ood",
+  "seed": 187138956,
+  "dog": "wheaten_terrier_25"
+ },
+ {
+  "id": "ood-0114",
+  "split": "ood",
+  "seed": 1405448488,
+  "cat": "Siamese_24"
+ },
+ {
+  "id": "ood-0115",
+  "split": "ood",
+  "seed": 728855849,
+  "dog": "yorkshire_terrier_41"
+ },
+ {
+  "id": "ood-0116",
+  "split": "ood",
+  "seed": 805204209,
+  "cat": "Siamese_80"
+ },
+ {
+  "id": "ood-0117",
+  "split": "ood",
+  "seed": 608458959,
+  "dog": "wheaten_terrier_44"
+ },
+ {
+  "id": "ood-0118",
+  "split": "ood",
+  "seed": 510517144,
+  "cat": "Siamese_97"
+ },
+ {
+  "id": "ood-0119",
+  "split": "ood",
+  "seed": 1743062668,
+  "dog": "yorkshire_terrier_80"
+ },
+ {
+  "id": "ood-0120",
+  "split": "ood",
+  "seed": 2094771120,
+  "cat": "Siamese_49"
+ },
+ {
+  "id": "ood-0121",
+  "split": "ood",
+  "seed": 859452776,
+  "dog": "yorkshire_terrier_36"
+ },
+ {
+  "id": "ood-0122",
+  "split": "ood",
+  "seed": 2073800415,
+  "cat": "Siamese_70"
+ },
+ {
+  "id": "ood-0123",
+  "split": "ood",
+  "seed": 1471061563,
+  "dog": "yorkshire_terrier_91"
+ },
+ {
+  "id": "ood-0124",
+  "split": "ood",
+  "seed": 711283052,
+  "cat": "Siamese_9"
+ },
+ {
+  "id": "ood-0125",
+  "split": "ood",
+  "seed": 1721151344,
+  "dog": "wheaten_terrier_98"
+ },
+ {
+  "id": "ood-0126",
+  "split": "ood",
+  "seed": 1928455833,
+  "cat": "Siamese_237"
+ },
+ {
+  "id": "ood-0127",
+  "split": "ood",
+  "seed": 146275660,
+  "dog": "yorkshire_terrier_50"
+ },
+ {
+  "id": "ood-0128",
+  "split": "ood",
+  "seed": 685446602,
+  "cat": "Siamese_60"
+ },
+ {
+  "id": "ood-0129",
+  "split": "ood",
+  "seed": 141270949,
+  "dog": "wheaten_terrier_35"
+ },
+ {
+  "id": "ood-0130",
+  "split": "ood",
+  "seed": 1476788255,
+  "cat": "Sphynx_44"
+ },
+ {
+  "id": "ood-0131",
+  "split": "ood",
+  "seed": 1767157302,
+  "dog": "wheaten_terrier_193"
+ },
+ {
+  "id": "ood-0132",
+  "split": "ood",
+  "seed": 241228304,
+  "cat": "Siamese_88"
+ },
+ {
+  "id": "ood-0133",
+  "split": "ood",
+  "seed": 1298237989,
+  "dog": "yorkshire_terrier_62"
+ },
+ {
+  "id": "ood-0134",
+  "split": "ood",
+  "seed": 645343996,
+  "cat": "Sphynx_212"
+ },
+ {
+  "id": "ood-0135",
+  "split": "ood",
+  "seed": 77730250,
+  "dog": "yorkshire_terrier_81"
+ },
+ {
+  "id": "ood-0136",
+  "split": "ood",
+  "seed": 440276757,
+  "cat": "Sphynx_245"
+ },
+ {
+  "id": "ood-0137",
+  "split": "ood",
+  "seed": 830887299,
+  "dog": "yorkshire_terrier_61"
+ },
+ {
+  "id": "ood-0138",
+  "split": "ood",
+  "seed": 290734279,
+  "cat": "Siamese_83"
+ },
+ {
+  "id": "ood-0139",
+  "split": "ood",
+  "seed": 1423628022,
+  "dog": "yorkshire_terrier_33"
+ },
+ {
+  "id": "ood-0140",
+  "split": "ood",
+  "seed": 1790173809,
+  "cat": "Sphynx_90"
+ },
+ {
+  "id": "ood-0141",
+  "split": "ood",
+  "seed": 1983067438,
+  "dog": "wheaten_terrier_196"
+ },
+ {
+  "id": "ood-0142",
+  "split": "ood",
+  "seed": 1579893145,
+  "cat": "Sphynx_54"
+ },
+ {
+  "id": "ood-0143",
+  "split": "ood",
+  "seed": 504559268,
+  "dog": "wheaten_terrier_6"
+ },
+ {
+  "id": "ood-0144",
+  "split": "ood",
+  "seed": 1012670570,
+  "cat": "Sphynx_82"
+ },
+ {
+  "id": "ood-0145",
+  "split": "ood",
+  "seed": 597280129,
+  "dog": "wheaten_terrier_48"
+ },
+ {
+  "id": "ood-0146",
+  "split": "ood",
+  "seed": 1469036644,
+  "cat": "Siamese_91"
+ },
+ {
+  "id": "ood-0147",
+  "split": "ood",
+  "seed": 1981761039,
+  "dog": "yorkshire_terrier_4"
+ },
+ {
+  "id": "ood-0148",
+  "split": "ood",
+  "seed": 20638743,
+  "cat": "Sphynx_252"
+ },
+ {
+  "id": "ood-0149",
+  "split": "ood",
+  "seed": 353402340,
+  "dog": "yorkshire_terrier_57"
+ },
+ {
+  "id": "ood-0150",
+  "split": "ood",
+  "seed": 517784767,
+  "cat": "Sphynx_78"
+ },
+ {
+  "id": "ood-0151",
+  "split": "ood",
+  "seed": 1289407900,
+  "dog": "yorkshire_terrier_48"
+ },
+ {
+  "id": "ood-0152",
+  "split": "ood",
+  "seed": 1480857561,
+  "cat": "Siamese_39"
+ },
+ {
+  "id": "ood-0153",
+  "split": "ood",
+  "seed": 563680611,
+  "dog": "wheaten_terrier_29"
+ },
+ {
+  "id": "ood-0154",
+  "split": "ood",
+  "seed": 1154432185,
+  "cat": "Sphynx_232"
+ },
+ {
+  "id": "ood-0155",
+  "split": "ood",
+  "seed": 220015796,
+  "dog": "wheaten_terrier_197"
+ },
+ {
+  "id": "ood-0156",
+  "split": "ood",
+  "seed": 1045856221,
+  "cat": "Siamese_50"
+ },
+ {
+  "id": "ood-0157",
+  "split": "ood",
+  "seed": 1840120230,
+  "dog": "yorkshire_terrier_93"
+ },
+ {
+  "id": "ood-0158",
+  "split": "ood",
+  "seed": 672963207,
+  "cat": "Siamese_82"
+ },
+ {
+  "id": "ood-0159",
+  "split": "ood",
+  "seed": 71710789,
+  "dog": "yorkshire_terrier_76"
+ },
+ {
+  "id": "ood-0160",
+  "split": "ood",
+  "seed": 1821847268,
+  "cat": "Sphynx_84"
+ },
+ {
+  "id": "ood-0161",
+  "split": "ood",
+  "seed": 909682553,
+  "dog": "wheaten_terrier_63"
+ },
+ {
+  "id": "ood-0162",
+  "split": "ood",
+  "seed": 1848695969,
+  "cat": "Siamese_31"
+ },
+ {
+  "id": "ood-0163",
+  "split": "ood",
+  "seed": 746913390,
+  "dog": "yorkshire_terrier_3"
+ },
+ {
+  "id": "ood-0164",
+  "split": "ood",
+  "seed": 939061843,
+  "cat": "Siamese_238"
+ },
+ {
+  "id": "ood-0165",
+  "split": "ood",
+  "seed": 126480675,
+  "dog": "yorkshire_terrier_67"
+ },
+ {
+  "id": "ood-0166",
+  "split": "ood",
+  "seed": 1346163284,
+  "cat": "Sphynx_94"
+ },
+ {
+  "id": "ood-0167",
+  "split": "ood",
+  "seed": 1501102239,
+  "dog": "yorkshire_terrier_23"
+ },
+ {
+  "id": "ood-0168",
+  "split": "ood",
+  "seed": 1732650084,
+  "cat": "Sphynx_41"
+ },
+ {
+  "id": "ood-0169",
+  "split": "ood",
+  "seed": 1075837646,
+  "dog": "wheaten_terrier_71"
+ },
+ {
+  "id": "ood-0170",
+  "split": "ood",
+  "seed": 1623916341,
+  "cat": "Siamese_254"
+ },
+ {
+  "id": "ood-0171",
+  "split": "ood",
+  "seed": 599210663,
+  "dog": "yorkshire_terrier_72"
+ },
+ {
+  "id": "ood-0172",
+  "split": "ood",
+  "seed": 1748526878,
+  "cat": "Sphynx_80"
+ },
+ {
+  "id": "ood-0173",
+  "split": "ood",
+  "seed": 1664601445,
+  "dog": "wheaten_terrier_64"
+ },
+ {
+  "id": "ood-0174",
+  "split": "ood",
+  "seed": 1720282855,
+  "cat": "Sphynx_61"
+ },
+ {
+  "id": "ood-0175",
+  "split": "ood",
+  "seed": 1068975634,
+  "dog": "wheaten_terrier_60"
+ },
+ {
+  "id": "ood-0176",
+  "split": "ood",
+  "seed": 361958955,
+  "cat": "Siamese_76"
+ },
+ {
+  "id": "ood-0177",
+  "split": "ood",
+  "seed": 1498750442,
+  "dog": "wheaten_terrier_82"
+ },
+ {
+  "id": "ood-0178",
+  "split": "ood",
+  "seed": 732454518,
+  "cat": "Siamese_25"
+ },
+ {
+  "id": "ood-0179",
+  "split": "ood",
+  "seed": 107113167,
+  "dog": "yorkshire_terrier_198"
+ },
+ {
+  "id": "ood-0180",
+  "split": "ood",
+  "seed": 1598167046,
+  "cat": "Siamese_75"
+ },
+ {
+  "id": "ood-0181",
+  "split": "ood",
+  "seed": 1504462753,
+  "dog": "wheaten_terrier_81"
+ },
+ {
+  "id": "ood-0182",
+  "split": "ood",
+  "seed": 298090855,
+  "cat": "Sphynx_55"
+ },
+ {
+  "id": "ood-0183",
+  "split": "ood",
+  "seed": 43381918,
+  "dog": "yorkshire_terrier_26"
+ },
+ {
+  "id": "ood-0184",
+  "split": "ood",
+  "seed": 1401111014,
+  "cat": "Siamese_20"
+ },
+ {
+  "id": "ood-0185",
+  "split": "ood",
+  "seed": 1403258551,
+  "dog": "yorkshire_terrier_54"
+ },
+ {
+  "id": "ood-0186",
+  "split": "ood",
+  "seed": 614696730,
+  "cat": "Siamese_54"
+ },
+ {
+  "id": "ood-0187",
+  "split": "ood",
+  "seed": 1345245439,
+  "dog": "yorkshire_terrier_45"
+ },
+ {
+  "id": "ood-0188",
+  "split": "ood",
+  "seed": 1928479816,
+  "cat": "Sphynx_43"
+ },
+ {
+  "id": "ood-0189",
+  "split": "ood",
+  "seed": 1908239195,
+  "dog": "yorkshire_terrier_6"
+ },
+ {
+  "id": "ood-0190",
+  "split": "ood",
+  "seed": 1046575582,
+  "cat": "Siamese_27"
+ },
+ {
+  "id": "ood-0191",
+  "split": "ood",
+  "seed": 443678896,
+  "dog": "yorkshire_terrier_30"
+ },
+ {
+  "id": "ood-0192",
+  "split": "ood",
+  "seed": 1337698757,
+  "cat": "Sphynx_243"
+ },
+ {
+  "id": "ood-0193",
+  "split": "ood",
+  "seed": 126702356,
+  "dog": "wheaten_terrier_1"
+ },
+ {
+  "id": "ood-0194",
+  "split": "ood",
+  "seed": 1514579617,
+  "cat": "Siamese_6"
+ },
+ {
+  "id": "ood-0195",
+  "split": "ood",
+  "seed": 1761887546,
+  "dog": "yorkshire_terrier_71"
+ },
+ {
+  "id": "ood-0196",
+  "split": "ood",
+  "seed": 1803087448,
+  "cat": "Sphynx_249"
+ },
+ {
+  "id": "ood-0197",
+  "split": "ood",
+  "seed": 203485746,
+  "dog": "wheaten_terrier_72"
+ },
+ {
+  "id": "ood-0198",
+  "split": "ood",
+  "seed": 1960288892,
+  "cat": "Sphynx_237"
+ },
+ {
+  "id": "ood-0199",
+  "split": "ood",
+  "seed": 954982826,
+  "dog": "wheaten_terrier_191"
+ }
+]

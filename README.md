@@ -78,4 +78,24 @@ After the primary test, run `python ablate.py --device cpu` for all 11 paired co
 | [train.py](train.py), [diagnostics.py](diagnostics.py), [benchmark.py](benchmark.py) | Probe fitting, diagnostic comparisons and timing |
 | [experimental](experimental/) | Work in progress on answer bias and score fusion |
 
-The experimental scripts depend on intermediate checkpoints. Keep them separate from the primary analysis. The random-policy seed alignment and separation of development selection from OOD evaluation remain unresolved. Do not use these scripts to select a policy on held-out data.
+## Companion evaluation (v23)
+
+This continuation requires the Stage7 cv11 checkpoint. A fresh clone can run the primary experiment and tests independently. Keep the checkpoint local. Copy the following files from cv11 into their matching paths in a separate checkout with prepared assets.
+
+- `runs/test/run.json` for frozen configuration and provenance only
+- `runs/train/raw.csv` for the six reference pairs
+- `runs/bias18/train/{raw.csv,run.json}` for the original 320 pairs and both prompts
+
+The original companion used a fixed seed of 173 for Random. The primary baseline uses the manifest seed of each pair. The repair reuses one mask for both images and both prompts, writes the indices and checks all 12 original-order margins against the six reference pairs. The reverse order has no independent reference in that checkpoint. The other five policies remain unchanged.
+
+```bash
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+python -m experimental.random_fix23
+python -m experimental.random_fix23 --full
+python -m experimental.bias_eval18 dev
+python -m experimental.bias_eval18 select
+```
+
+The full run stops if the maximum absolute difference exceeds 0.002. Restart with the same command to resume. Outputs live in `runs/random23/` and `runs/bias23/`. Never combine old fixed-seed rows with repaired rows.
+
+Review `runs/bias23/selection.json` before running `python -m experimental.bias_eval18 lock`. The [selection protocol](experimental/design.md) fits thresholds only on training margins. It compares 36 combinations on 80 development pairs, requiring at least 79 correct dog predictions. Full is descriptive. An infeasible pool records no choice. A lock records the development choice, without running OOD or reading primary test outcomes. Development accuracy is a selection statistic, not a held-out estimate.

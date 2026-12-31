@@ -9,7 +9,7 @@ import torch
 from PIL import Image
 
 import validate
-from prepare import prepare
+from prepare import prepare, cleaned
 from routegap.data import groups, select
 from routegap.model import CELLS, attention
 from test_core import Attention
@@ -17,12 +17,12 @@ from test_core import Attention
 
 @pytest.mark.parametrize("kind", ["exact", "perceptual"])
 def test_split_leakage_fails_closed(tmp_path, monkeypatch, kind):
-    manifests = Path("verification_v2/data").resolve()
+    manifests = Path("tests/fixtures").resolve()
     monkeypatch.chdir(tmp_path)
     root = Path("assets/pets")
     (root / "images").mkdir(parents=True)
-    for name in ("splits.json", "clean.json"):
-        shutil.copy(manifests / name, root / name)
+    shutil.copy(manifests / "splits.json", root / "splits.json")
+    cleaned(root / "splits.json")
     # The input file identities represent two different split records.
     left, right = root / "images/left.jpg", root / "images/right.jpg"
     Image.new("RGB", (32, 32), "red").save(left)
@@ -97,7 +97,7 @@ def test_v2_reconstructs_candidate_logits(tmp_path):
     from routegap.stats import evaluate
     from routegap.storage import read_rows, signature
 
-    folder = Path("verification_v2/smoke")
+    folder = Path("tests/fixtures")
     shutil.copy(folder / "run.json", tmp_path)
     rows = read_rows(folder / "raw.csv")
     rows[0]["logit_a_11_cat"] = str(float(rows[0]["logit_a_11_cat"]) + 1.0)
@@ -116,7 +116,7 @@ def test_closure_scope(tmp_path, window):
     from routegap.stats import evaluate
     from routegap.storage import read_rows, signature
 
-    folder = Path("verification_v2/smoke")
+    folder = Path("tests/fixtures")
     meta = json.loads((folder / "run.json").read_text())
     meta["args"]["window"] = window
     (tmp_path / "run.json").write_text(json.dumps(meta))
