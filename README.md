@@ -117,3 +117,22 @@ python -m experimental.ood_report25
 The first command resumes from signed rows and saves a checkpoint every 50 images. The second requires all 200 images. In `runs/ood25/summary.csv`, the primary contrast is the natural minus center-masked cat-minus-dog margin, multiplied by +1 for cats and −1 for dogs. Positive values indicate more evidence for the true class on the intact image. The central 256 × 256 pixels of the 512 × 512 canvas are replaced with a constant shade. This does not isolate a segmented animal.
 
 Each locked policy is compared with its original-order, zero-threshold counterpart. Far averages two prompt margins. Near and Uniform use reversed order. Full uses all 64 positions as a reference. Gains and percentile intervals use 10,000 paired, class-stratified bootstrap samples. Intervals describe image variability within this sample of four breeds. They cannot establish generalization across breeds, datasets or models. This is a readout diagnostic, separate from the four-cell interaction analysis.
+
+## Matched prompt control (v26)
+
+[Results and limitations](results/v26.md) · [Planned multi-object evaluation](docs/multi_object_plan.md)
+
+With the v25 checkpoint and its original raw CSV in place, run these commands from the repository root:
+
+```bash
+python -m experimental.ood26
+python -m experimental.report26
+```
+
+This reuses the v25 inference engine in a separate output directory. Both prompt orders are evaluated at every token budget. Mean averages the two cat-minus-dog margins before the zero-threshold decision. The report checks all previously available margins against the archived v25 run. The two Full comparisons added after seeing v25 are exploratory.
+
+## Texture sensitivity (v27)
+
+[Texture results and replication audit](results/v27.md)
+
+Run `python run_pilot.py --split test --texture --threads 2 --resume --out runs/ablation_texture`. Evaluate the completed run with `python evaluate.py runs/ablation_texture`. The archived v27 checkpoint contains all 12 periodic backups, the six-pair Python patch replication, and the paired report. From that checkpoint use `python -m experimental.texture27` to verify and reproduce the report.
