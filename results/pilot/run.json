@@ -1,0 +1,56 @@
+{
+  "args": {
+    "split": "pilot",
+    "device": "cpu",
+    "k": 16,
+    "policy": "far",
+    "mode": "replay",
+    "window": "all",
+    "compact": false,
+    "reverse": false,
+    "texture": false,
+    "neutral": false,
+    "threads": 4,
+    "out": "results/pilot"
+  },
+  "config": {
+    "project": "RouteGap",
+    "seed": 173,
+    "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+    "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+    "prompt": "Is this animal a cat or a dog? Answer with one word.",
+    "reverse": "Is this animal a dog or a cat? Answer with one word.",
+    "n": {
+      "smoke": 2,
+      "pilot": 48,
+      "train": 320,
+      "dev": 80,
+      "test": 600,
+      "ood": 200
+    },
+    "ood_breeds": [
+      33,
+      34,
+      36,
+      37
+    ],
+    "primary": {
+      "k": 16,
+      "policy": "far",
+      "mode": "replay"
+    },
+    "bootstrap": 10000,
+    "full_ba": 0.85,
+    "full_joint": 0.7,
+    "signal": 0.5,
+    "rank": 0.7,
+    "min_abs_interaction": 0.5,
+    "alpha": 0.05,
+    "tolerance": 0.002
+  },
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.50.3",
+  "device": "x86_64",
+  "manifest_sha256": "087b75b43adcde94a89368ea9d47f45d1d90f89eae088d8aadab48a81a12de68"
+}
