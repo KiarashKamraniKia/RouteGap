@@ -99,3 +99,7 @@ python -m experimental.bias_eval18 select
 The full run stops if the maximum absolute difference exceeds 0.002. Restart with the same command to resume. Outputs live in `runs/random23/` and `runs/bias23/`. Never combine old fixed-seed rows with repaired rows.
 
 Review `runs/bias23/selection.json` before running `python -m experimental.bias_eval18 lock`. The [selection protocol](experimental/design.md) fits thresholds only on training margins. It compares 36 combinations on 80 development pairs, requiring at least 79 correct dog predictions. Full is descriptive. An infeasible pool records no choice. A lock records the development choice, without running OOD or reading primary test outcomes. Development accuracy is a selection statistic, not a held-out estimate.
+
+## Paired sensitivity report
+
+Run `python -m experimental.paired24` after completing the primary test and the reverse, neutral and cut runs. It checks row integrity, image identities, retained positions and run configuration before writing paired contrasts, class-specific error transitions and input hashes to `runs/paired24/`. Accuracy uses the open 11 cell. Interaction uses all four cells. Intervals use 10,000 paired bootstrap draws and are unadjusted. Reserve familywise inference for the full 11-condition analysis.
