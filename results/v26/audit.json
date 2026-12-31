@@ -1,0 +1,10 @@
+{
+  "rechecked": 2800,
+  "max_absolute_delta": 0.0,
+  "prediction_changes": 0,
+  "seed": 173,
+  "bootstrap": 10000,
+  "raw": "4d5d53413a7f534b207cf0f1309a94543b1ce0db17ab909f2ab25e40e9da2848",
+  "runner": "fc6b32f02cb924ce8a9790a59249a23d55bdb9ff6b5072afe7a52110563d270f",
+  "analysis": "e1e194495cd8d9ceba0df857873ac244ea23e98597341edd4ed30c05ce50a448"
+}
