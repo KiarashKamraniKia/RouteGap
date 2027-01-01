@@ -1,0 +1,31 @@
+{
+  "scope": "40-image subset of 100-image development pilot, same-size translated sham",
+  "seed": 173,
+  "k": 8,
+  "branches": [
+    "11",
+    "10",
+    "01",
+    "00",
+    "target_ref",
+    "sham01",
+    "sham_ref"
+  ],
+  "threads": 4,
+  "manifest_sha256": "f52068f7c9682aee56f4a9ed330d82786496edd6086cc8084af35c77671e3abb",
+  "parent_sha256": "c4dbfaccbdb90adbd4c25bfcc33aef81c2b14785e49a1bee18799f14ca0259fe",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "model_sha256": "74dea5904032e5ae99a2e0eef5179e6ac0f1dedc3ab0c7c2a5d4d387c843203e",
+  "code_sha256": {
+    "experimental/v36.py": "22072f4845e6d52b81a58d7e425f6433182b855cf9c9aef5a7176be9ec7bea1b",
+    "experimental/v35.py": "a4d72c0c998a900d93b20d6377c2a11e44271a4facfc4a1b54ac0fbb5169c6bc",
+    "experimental/route33b.py": "1363ec455625535e6bada5da8ffedae2ac57863c958c4ac4edb79f018fdee4da",
+    "routegap/model.py": "e3cd431d94f3468f66324ecb35173c2ae0bef77508a4f083ae56850da1ee7a37"
+  },
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.50.3",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  }
+}
