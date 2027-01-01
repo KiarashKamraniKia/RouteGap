@@ -1,0 +1,16 @@
+{
+  "code": "a5518b1589bab6c66dd18b076a5a7ad07414f7d45bbdb14195061e939f640fef",
+  "archive": "add8ca25f83e89a9df136beb409ef626b50b3069bc6a178d5ac9a6f6e754ef73",
+  "parent": "c4dbfaccbdb90adbd4c25bfcc33aef81c2b14785e49a1bee18799f14ca0259fe",
+  "methods": [
+    "original",
+    "binary",
+    "gate",
+    "full"
+  ],
+  "threshold": 2.9444389791664403,
+  "threads": 4,
+  "seed": 173,
+  "torch": "2.6.0+cpu",
+  "criterion": "No observed BA drop vs original and lower mean latency on development"
+}
