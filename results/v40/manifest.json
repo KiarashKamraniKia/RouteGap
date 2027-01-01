@@ -1,0 +1,2698 @@
+[
+  {
+    "id": "000000099039.jpg",
+    "image_id": 99039,
+    "positive": "person",
+    "source": [
+      15,
+      23,
+      30,
+      31,
+      38,
+      39,
+      46,
+      47
+    ],
+    "ann": 500618,
+    "present": [
+      "bowl",
+      "fork",
+      "knife",
+      "person",
+      "pizza",
+      "spoon",
+      "wine glass"
+    ],
+    "negative": "parking meter"
+  },
+  {
+    "id": "000000099182.jpg",
+    "image_id": 99182,
+    "positive": "bed",
+    "source": [
+      37,
+      38,
+      39,
+      45,
+      46,
+      47,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63
+    ],
+    "ann": 316367,
+    "present": [
+      "bed",
+      "book",
+      "person"
+    ],
+    "negative": "bus"
+  },
+  {
+    "id": "000000099810.jpg",
+    "image_id": 99810,
+    "positive": "dining table",
+    "source": [
+      46,
+      47,
+      51,
+      52,
+      53,
+      54,
+      55,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "ann": 420540,
+    "present": [
+      "chair",
+      "dining table",
+      "donut",
+      "person"
+    ],
+    "negative": "cup"
+  },
+  {
+    "id": "000000100510.jpg",
+    "image_id": 100510,
+    "positive": "horse",
+    "source": [
+      11,
+      12,
+      19,
+      20,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      36,
+      40,
+      41,
+      48,
+      49
+    ],
+    "ann": 56699,
+    "present": [
+      "chair",
+      "horse",
+      "person"
+    ],
+    "negative": "cake"
+  },
+  {
+    "id": "000000102411.jpg",
+    "image_id": 102411,
+    "positive": "motorcycle",
+    "source": [
+      26,
+      27,
+      34,
+      35,
+      36,
+      37,
+      42,
+      43,
+      44,
+      45,
+      50,
+      51,
+      52,
+      53
+    ],
+    "ann": 152893,
+    "present": [
+      "car",
+      "handbag",
+      "motorcycle",
+      "person"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000102707.jpg",
+    "image_id": 102707,
+    "positive": "bottle",
+    "source": [
+      21,
+      28,
+      29,
+      30,
+      36,
+      37,
+      38,
+      44,
+      45,
+      46,
+      52,
+      53,
+      54,
+      60,
+      61,
+      62
+    ],
+    "ann": 79735,
+    "present": [
+      "bottle",
+      "cup",
+      "oven"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000104424.jpg",
+    "image_id": 104424,
+    "positive": "person",
+    "source": [
+      18,
+      19,
+      20,
+      26,
+      27,
+      28,
+      34,
+      35,
+      36,
+      43,
+      44,
+      51,
+      52
+    ],
+    "ann": 439585,
+    "present": [
+      "person",
+      "sports ball",
+      "tennis racket"
+    ],
+    "negative": "kite"
+  },
+  {
+    "id": "000000105249.jpg",
+    "image_id": 105249,
+    "positive": "toilet",
+    "source": [
+      43,
+      44,
+      51,
+      52,
+      53,
+      59,
+      60,
+      61
+    ],
+    "ann": 1095599,
+    "present": [
+      "sink",
+      "toilet"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000105923.jpg",
+    "image_id": 105923,
+    "positive": "elephant",
+    "source": [
+      13,
+      14,
+      21,
+      22,
+      29,
+      30,
+      37,
+      38,
+      45,
+      46
+    ],
+    "ann": 582578,
+    "present": [
+      "car",
+      "elephant",
+      "person"
+    ],
+    "negative": "couch"
+  },
+  {
+    "id": "000000106235.jpg",
+    "image_id": 106235,
+    "positive": "dining table",
+    "source": [
+      29,
+      30,
+      36,
+      37,
+      38,
+      39,
+      44,
+      45,
+      46,
+      47,
+      52,
+      53,
+      54
+    ],
+    "ann": 1958654,
+    "present": [
+      "chair",
+      "couch",
+      "dining table",
+      "potted plant",
+      "remote"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000106389.jpg",
+    "image_id": 106389,
+    "positive": "bed",
+    "source": [
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11,
+      18,
+      19,
+      27
+    ],
+    "ann": 1611231,
+    "present": [
+      "bed",
+      "book",
+      "cat",
+      "chair",
+      "scissors"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000107087.jpg",
+    "image_id": 107087,
+    "positive": "car",
+    "source": [
+      24,
+      32,
+      40,
+      41,
+      48,
+      49,
+      56,
+      57,
+      60,
+      61,
+      62,
+      63
+    ],
+    "ann": 138412,
+    "present": [
+      "car",
+      "cat",
+      "chair"
+    ],
+    "negative": "elephant"
+  },
+  {
+    "id": "000000107094.jpg",
+    "image_id": 107094,
+    "positive": "person",
+    "source": [
+      14,
+      22,
+      23,
+      30,
+      31,
+      37,
+      38,
+      39,
+      46,
+      47,
+      54,
+      55,
+      62,
+      63
+    ],
+    "ann": 448985,
+    "present": [
+      "backpack",
+      "person",
+      "skis"
+    ],
+    "negative": "tv"
+  },
+  {
+    "id": "000000108026.jpg",
+    "image_id": 108026,
+    "positive": "keyboard",
+    "source": [
+      24,
+      25,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      40,
+      41,
+      42,
+      48,
+      49,
+      50,
+      56,
+      57,
+      58
+    ],
+    "ann": 1117740,
+    "present": [
+      "keyboard",
+      "mouse",
+      "person"
+    ],
+    "negative": "microwave"
+  },
+  {
+    "id": "000000108253.jpg",
+    "image_id": 108253,
+    "positive": "person",
+    "source": [
+      0,
+      1,
+      8,
+      9,
+      10,
+      16,
+      17,
+      18,
+      24,
+      25
+    ],
+    "ann": 1731875,
+    "present": [
+      "bottle",
+      "cup",
+      "dining table",
+      "fork",
+      "knife",
+      "person",
+      "pizza",
+      "spoon"
+    ],
+    "negative": "tv"
+  },
+  {
+    "id": "000000109313.jpg",
+    "image_id": 109313,
+    "positive": "couch",
+    "source": [
+      32,
+      40,
+      41,
+      48,
+      56
+    ],
+    "ann": 112836,
+    "present": [
+      "book",
+      "couch",
+      "cup",
+      "person",
+      "remote"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000109798.jpg",
+    "image_id": 109798,
+    "positive": "dining table",
+    "source": [
+      46,
+      47,
+      54,
+      55,
+      62,
+      63
+    ],
+    "ann": 1963959,
+    "present": [
+      "dining table",
+      "donut"
+    ],
+    "negative": "refrigerator"
+  },
+  {
+    "id": "000000109900.jpg",
+    "image_id": 109900,
+    "positive": "truck",
+    "source": [
+      15,
+      20,
+      21,
+      22,
+      23,
+      28,
+      29,
+      30,
+      31,
+      36,
+      37,
+      38,
+      39,
+      47
+    ],
+    "ann": 2052861,
+    "present": [
+      "airplane",
+      "person",
+      "truck"
+    ],
+    "negative": "carrot"
+  },
+  {
+    "id": "000000109916.jpg",
+    "image_id": 109916,
+    "positive": "cake",
+    "source": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      26,
+      27
+    ],
+    "ann": 1928153,
+    "present": [
+      "bowl",
+      "cake"
+    ],
+    "negative": "motorcycle"
+  },
+  {
+    "id": "000000109976.jpg",
+    "image_id": 109976,
+    "positive": "microwave",
+    "source": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      18,
+      19
+    ],
+    "ann": 1120978,
+    "present": [
+      "bottle",
+      "microwave",
+      "oven"
+    ],
+    "negative": "bowl"
+  },
+  {
+    "id": "000000110042.jpg",
+    "image_id": 110042,
+    "positive": "toilet",
+    "source": [
+      42,
+      43,
+      44,
+      50,
+      51,
+      52,
+      59,
+      60
+    ],
+    "ann": 1096251,
+    "present": [
+      "person",
+      "potted plant",
+      "toilet"
+    ],
+    "negative": "refrigerator"
+  },
+  {
+    "id": "000000110784.jpg",
+    "image_id": 110784,
+    "positive": "truck",
+    "source": [
+      18,
+      19,
+      20,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      36,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "ann": 1800313,
+    "present": [
+      "bus",
+      "person",
+      "truck"
+    ],
+    "negative": "chair"
+  },
+  {
+    "id": "000000110884.jpg",
+    "image_id": 110884,
+    "positive": "sink",
+    "source": [
+      32,
+      33,
+      34,
+      35,
+      40,
+      41,
+      42,
+      43,
+      49,
+      50
+    ],
+    "ann": 1130652,
+    "present": [
+      "bowl",
+      "sink",
+      "toilet"
+    ],
+    "negative": "fire hydrant"
+  },
+  {
+    "id": "000000110999.jpg",
+    "image_id": 110999,
+    "positive": "person",
+    "source": [
+      11,
+      12,
+      13,
+      19,
+      20,
+      21,
+      22,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "ann": 1726371,
+    "present": [
+      "apple",
+      "bowl",
+      "cup",
+      "fork",
+      "knife",
+      "orange",
+      "person",
+      "spoon"
+    ],
+    "negative": "car"
+  },
+  {
+    "id": "000000111609.jpg",
+    "image_id": 111609,
+    "positive": "person",
+    "source": [
+      12,
+      13,
+      20,
+      21,
+      28,
+      29,
+      37,
+      45,
+      53
+    ],
+    "ann": 461009,
+    "present": [
+      "bed",
+      "laptop",
+      "person"
+    ],
+    "negative": "knife"
+  },
+  {
+    "id": "000000111951.jpg",
+    "image_id": 111951,
+    "positive": "toilet",
+    "source": [
+      45,
+      46,
+      47,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63
+    ],
+    "ann": 1092744,
+    "present": [
+      "sink",
+      "toilet",
+      "vase"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000112298.jpg",
+    "image_id": 112298,
+    "positive": "person",
+    "source": [
+      26,
+      27,
+      34,
+      35,
+      41,
+      42,
+      43,
+      49,
+      50,
+      51,
+      57,
+      58,
+      59
+    ],
+    "ann": 183831,
+    "present": [
+      "bottle",
+      "person",
+      "tennis racket"
+    ],
+    "negative": "motorcycle"
+  },
+  {
+    "id": "000000112798.jpg",
+    "image_id": 112798,
+    "positive": "laptop",
+    "source": [
+      8,
+      9,
+      16,
+      17,
+      24,
+      25,
+      32,
+      33,
+      40
+    ],
+    "ann": 1100364,
+    "present": [
+      "book",
+      "cat",
+      "laptop"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000113235.jpg",
+    "image_id": 113235,
+    "positive": "carrot",
+    "source": [
+      44,
+      49,
+      50,
+      51,
+      52,
+      57,
+      58,
+      59
+    ],
+    "ann": 1064809,
+    "present": [
+      "car",
+      "carrot",
+      "horse",
+      "person"
+    ],
+    "negative": "bottle"
+  },
+  {
+    "id": "000000113589.jpg",
+    "image_id": 113589,
+    "positive": "bowl",
+    "source": [
+      28,
+      29,
+      30,
+      36,
+      37,
+      38,
+      44,
+      45,
+      46,
+      47,
+      52,
+      53,
+      54,
+      55,
+      60,
+      61,
+      62
+    ],
+    "ann": 2108886,
+    "present": [
+      "apple",
+      "banana",
+      "bowl",
+      "pizza",
+      "sandwich"
+    ],
+    "negative": "truck"
+  },
+  {
+    "id": "000000114770.jpg",
+    "image_id": 114770,
+    "positive": "motorcycle",
+    "source": [
+      35,
+      36,
+      41,
+      42,
+      43,
+      44,
+      45,
+      49,
+      50,
+      51,
+      52,
+      53,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "ann": 153179,
+    "present": [
+      "airplane",
+      "car",
+      "motorcycle"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000116068.jpg",
+    "image_id": 116068,
+    "positive": "kite",
+    "source": [
+      26,
+      33,
+      34,
+      35,
+      41,
+      42,
+      43,
+      49,
+      50,
+      51,
+      57,
+      58
+    ],
+    "ann": 625525,
+    "present": [
+      "kite",
+      "person"
+    ],
+    "negative": "truck"
+  },
+  {
+    "id": "000000116206.jpg",
+    "image_id": 116206,
+    "positive": "carrot",
+    "source": [
+      17,
+      18,
+      19,
+      25,
+      26,
+      27,
+      33,
+      34,
+      41,
+      42
+    ],
+    "ann": 1565621,
+    "present": [
+      "carrot",
+      "cup",
+      "knife"
+    ],
+    "negative": "bowl"
+  },
+  {
+    "id": "000000116208.jpg",
+    "image_id": 116208,
+    "positive": "dining table",
+    "source": [
+      38,
+      39,
+      40,
+      46,
+      47,
+      50,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "ann": 1964941,
+    "present": [
+      "bottle",
+      "chair",
+      "cup",
+      "dining table",
+      "person",
+      "pizza",
+      "wine glass"
+    ],
+    "negative": "umbrella"
+  },
+  {
+    "id": "000000116362.jpg",
+    "image_id": 116362,
+    "positive": "spoon",
+    "source": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26
+    ],
+    "ann": 705804,
+    "present": [
+      "apple",
+      "bowl",
+      "carrot",
+      "dining table",
+      "spoon"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000116439.jpg",
+    "image_id": 116439,
+    "positive": "person",
+    "source": [
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      44,
+      45
+    ],
+    "ann": 187749,
+    "present": [
+      "boat",
+      "chair",
+      "handbag",
+      "person"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000117914.jpg",
+    "image_id": 117914,
+    "positive": "toilet",
+    "source": [
+      34,
+      35,
+      36,
+      42,
+      43,
+      44,
+      48,
+      49,
+      50,
+      51,
+      56,
+      57,
+      58
+    ],
+    "ann": 1095167,
+    "present": [
+      "bottle",
+      "sink",
+      "toilet"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000118921.jpg",
+    "image_id": 118921,
+    "positive": "person",
+    "source": [
+      20,
+      21,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      44,
+      45,
+      52,
+      53
+    ],
+    "ann": 436863,
+    "present": [
+      "person",
+      "skis"
+    ],
+    "negative": "cake"
+  },
+  {
+    "id": "000000119365.jpg",
+    "image_id": 119365,
+    "positive": "keyboard",
+    "source": [
+      26,
+      27,
+      34,
+      35,
+      36,
+      37,
+      44,
+      45
+    ],
+    "ann": 1115446,
+    "present": [
+      "cell phone",
+      "keyboard",
+      "laptop",
+      "person"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000119911.jpg",
+    "image_id": 119911,
+    "positive": "person",
+    "source": [
+      12,
+      19,
+      20,
+      21,
+      27,
+      28,
+      29,
+      35,
+      36,
+      43,
+      44,
+      51,
+      52
+    ],
+    "ann": 468605,
+    "present": [
+      "car",
+      "person",
+      "skateboard"
+    ],
+    "negative": "cell phone"
+  },
+  {
+    "id": "000000120420.jpg",
+    "image_id": 120420,
+    "positive": "cell phone",
+    "source": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      34,
+      35,
+      36,
+      37
+    ],
+    "ann": 325035,
+    "present": [
+      "bench",
+      "bird",
+      "cell phone",
+      "person",
+      "umbrella"
+    ],
+    "negative": "pizza"
+  },
+  {
+    "id": "000000120777.jpg",
+    "image_id": 120777,
+    "positive": "cup",
+    "source": [
+      4,
+      5,
+      12,
+      13,
+      20,
+      21,
+      28,
+      29
+    ],
+    "ann": 677591,
+    "present": [
+      "cup",
+      "sandwich"
+    ],
+    "negative": "umbrella"
+  },
+  {
+    "id": "000000120853.jpg",
+    "image_id": 120853,
+    "positive": "bowl",
+    "source": [
+      20,
+      21,
+      22,
+      23,
+      28,
+      29,
+      30,
+      31,
+      36,
+      37,
+      38,
+      39,
+      44,
+      45,
+      46,
+      47
+    ],
+    "ann": 710767,
+    "present": [
+      "bowl",
+      "carrot",
+      "cell phone",
+      "cup",
+      "dining table",
+      "sandwich"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000121417.jpg",
+    "image_id": 121417,
+    "positive": "umbrella",
+    "source": [
+      10,
+      11,
+      12,
+      13,
+      19,
+      20,
+      21,
+      22,
+      29,
+      30,
+      31,
+      39
+    ],
+    "ann": 282412,
+    "present": [
+      "bench",
+      "cell phone",
+      "handbag",
+      "person",
+      "umbrella"
+    ],
+    "negative": "fire hydrant"
+  },
+  {
+    "id": "000000122046.jpg",
+    "image_id": 122046,
+    "positive": "umbrella",
+    "source": [
+      3,
+      10,
+      11,
+      12,
+      13,
+      18,
+      19,
+      20,
+      21,
+      22,
+      27,
+      28,
+      29,
+      30
+    ],
+    "ann": 279679,
+    "present": [
+      "chair",
+      "person",
+      "umbrella"
+    ],
+    "negative": "bottle"
+  },
+  {
+    "id": "000000123633.jpg",
+    "image_id": 123633,
+    "positive": "bowl",
+    "source": [
+      54,
+      55,
+      62,
+      63
+    ],
+    "ann": 2185930,
+    "present": [
+      "book",
+      "bowl",
+      "chair",
+      "dining table",
+      "person",
+      "scissors"
+    ],
+    "negative": "couch"
+  },
+  {
+    "id": "000000124659.jpg",
+    "image_id": 124659,
+    "positive": "couch",
+    "source": [
+      18,
+      19,
+      20,
+      26,
+      27,
+      28
+    ],
+    "ann": 98013,
+    "present": [
+      "book",
+      "chair",
+      "clock",
+      "couch",
+      "laptop"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000124798.jpg",
+    "image_id": 124798,
+    "positive": "bus",
+    "source": [
+      34,
+      35,
+      36,
+      42,
+      43,
+      44,
+      45,
+      50,
+      51,
+      52,
+      53
+    ],
+    "ann": 365599,
+    "present": [
+      "bus",
+      "car",
+      "person",
+      "truck",
+      "umbrella"
+    ],
+    "negative": "couch"
+  },
+  {
+    "id": "000000125129.jpg",
+    "image_id": 125129,
+    "positive": "dining table",
+    "source": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "ann": 393336,
+    "present": [
+      "book",
+      "cell phone",
+      "chair",
+      "dining table",
+      "person"
+    ],
+    "negative": "keyboard"
+  },
+  {
+    "id": "000000125778.jpg",
+    "image_id": 125778,
+    "positive": "couch",
+    "source": [
+      24,
+      25,
+      32,
+      33,
+      34,
+      35,
+      40,
+      41,
+      42,
+      43,
+      48,
+      49,
+      50,
+      51,
+      56,
+      57,
+      58,
+      59
+    ],
+    "ann": 99829,
+    "present": [
+      "bottle",
+      "car",
+      "chair",
+      "couch",
+      "potted plant",
+      "vase"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000126107.jpg",
+    "image_id": 126107,
+    "positive": "bird",
+    "source": [
+      2,
+      3,
+      11,
+      12,
+      15,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29,
+      30,
+      31,
+      36,
+      37
+    ],
+    "ann": 36307,
+    "present": [
+      "bird",
+      "boat",
+      "person"
+    ],
+    "negative": "umbrella"
+  },
+  {
+    "id": "000000126592.jpg",
+    "image_id": 126592,
+    "positive": "stop sign",
+    "source": [
+      20,
+      27,
+      28,
+      35,
+      36,
+      43,
+      44
+    ],
+    "ann": 269374,
+    "present": [
+      "car",
+      "stop sign"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000127182.jpg",
+    "image_id": 127182,
+    "positive": "refrigerator",
+    "source": [
+      36,
+      37,
+      38,
+      39,
+      44,
+      45,
+      46,
+      47,
+      52,
+      53,
+      54,
+      55
+    ],
+    "ann": 1983627,
+    "present": [
+      "knife",
+      "microwave",
+      "oven",
+      "potted plant",
+      "refrigerator",
+      "sink",
+      "vase"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000127270.jpg",
+    "image_id": 127270,
+    "positive": "tennis racket",
+    "source": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "ann": 658800,
+    "present": [
+      "bench",
+      "chair",
+      "handbag",
+      "person",
+      "tennis racket"
+    ],
+    "negative": "stop sign"
+  },
+  {
+    "id": "000000127394.jpg",
+    "image_id": 127394,
+    "positive": "bowl",
+    "source": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      49,
+      50,
+      51,
+      52,
+      53,
+      58,
+      59,
+      60
+    ],
+    "ann": 1533493,
+    "present": [
+      "bottle",
+      "bowl",
+      "chair",
+      "cup",
+      "dining table",
+      "person",
+      "pizza",
+      "spoon"
+    ],
+    "negative": "horse"
+  },
+  {
+    "id": "000000127517.jpg",
+    "image_id": 127517,
+    "positive": "umbrella",
+    "source": [
+      4,
+      5,
+      6,
+      7,
+      13,
+      14,
+      15,
+      23
+    ],
+    "ann": 1426364,
+    "present": [
+      "surfboard",
+      "umbrella"
+    ],
+    "negative": "toilet"
+  },
+  {
+    "id": "000000127987.jpg",
+    "image_id": 127987,
+    "positive": "keyboard",
+    "source": [
+      36,
+      37,
+      38,
+      44,
+      45,
+      46,
+      47,
+      52,
+      53,
+      54,
+      55,
+      61,
+      63
+    ],
+    "ann": 1114595,
+    "present": [
+      "keyboard",
+      "tv"
+    ],
+    "negative": "sink"
+  },
+  {
+    "id": "000000130613.jpg",
+    "image_id": 130613,
+    "positive": "dining table",
+    "source": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "ann": 2131300,
+    "present": [
+      "carrot",
+      "dining table",
+      "fork",
+      "knife"
+    ],
+    "negative": "motorcycle"
+  },
+  {
+    "id": "000000131138.jpg",
+    "image_id": 131138,
+    "positive": "tv",
+    "source": [
+      17,
+      18,
+      19,
+      25,
+      26,
+      27,
+      33,
+      34,
+      35,
+      42
+    ],
+    "ann": 29943,
+    "present": [
+      "cup",
+      "keyboard",
+      "laptop",
+      "mouse",
+      "person",
+      "potted plant",
+      "spoon",
+      "tv"
+    ],
+    "negative": "bottle"
+  },
+  {
+    "id": "000000132375.jpg",
+    "image_id": 132375,
+    "positive": "vase",
+    "source": [
+      28,
+      29,
+      36,
+      37,
+      44,
+      45,
+      52,
+      53,
+      60,
+      61
+    ],
+    "ann": 1153818,
+    "present": [
+      "bicycle",
+      "dining table",
+      "person",
+      "vase"
+    ],
+    "negative": "bowl"
+  },
+  {
+    "id": "000000132544.jpg",
+    "image_id": 132544,
+    "positive": "car",
+    "source": [
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      40,
+      41
+    ],
+    "ann": 352427,
+    "present": [
+      "baseball bat",
+      "baseball glove",
+      "car",
+      "person",
+      "sports ball",
+      "umbrella"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000134096.jpg",
+    "image_id": 134096,
+    "positive": "sink",
+    "source": [
+      50,
+      51,
+      52,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "ann": 1131970,
+    "present": [
+      "cat",
+      "sink",
+      "toilet"
+    ],
+    "negative": "hot dog"
+  },
+  {
+    "id": "000000135410.jpg",
+    "image_id": 135410,
+    "positive": "parking meter",
+    "source": [
+      17,
+      18,
+      24,
+      25,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      40,
+      41,
+      42,
+      49,
+      50
+    ],
+    "ann": 418211,
+    "present": [
+      "bicycle",
+      "car",
+      "motorcycle",
+      "parking meter",
+      "person"
+    ],
+    "negative": "keyboard"
+  },
+  {
+    "id": "000000135561.jpg",
+    "image_id": 135561,
+    "positive": "refrigerator",
+    "source": [
+      35,
+      36,
+      37,
+      43,
+      44,
+      45,
+      51,
+      52,
+      53,
+      59,
+      60,
+      61
+    ],
+    "ann": 332476,
+    "present": [
+      "bottle",
+      "bowl",
+      "clock",
+      "cup",
+      "refrigerator",
+      "sink",
+      "toaster"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000135604.jpg",
+    "image_id": 135604,
+    "positive": "person",
+    "source": [
+      5,
+      6,
+      13,
+      14,
+      21,
+      22,
+      29,
+      30,
+      37,
+      38,
+      45,
+      46,
+      54
+    ],
+    "ann": 502819,
+    "present": [
+      "car",
+      "person",
+      "sports ball"
+    ],
+    "negative": "tv"
+  },
+  {
+    "id": "000000135872.jpg",
+    "image_id": 135872,
+    "positive": "chair",
+    "source": [
+      22,
+      30,
+      36,
+      37,
+      38,
+      45,
+      46,
+      52,
+      53,
+      54,
+      61
+    ],
+    "ann": 105114,
+    "present": [
+      "book",
+      "chair",
+      "cup",
+      "keyboard",
+      "laptop",
+      "mouse",
+      "tv"
+    ],
+    "negative": "sink"
+  },
+  {
+    "id": "000000136355.jpg",
+    "image_id": 136355,
+    "positive": "dining table",
+    "source": [
+      34,
+      35,
+      36,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      50,
+      51,
+      52,
+      57,
+      58,
+      59,
+      60
+    ],
+    "ann": 123110,
+    "present": [
+      "bottle",
+      "bowl",
+      "chair",
+      "dining table",
+      "orange",
+      "potted plant",
+      "refrigerator",
+      "vase"
+    ],
+    "negative": "car"
+  },
+  {
+    "id": "000000137246.jpg",
+    "image_id": 137246,
+    "positive": "potted plant",
+    "source": [
+      36,
+      37,
+      38,
+      45,
+      46,
+      52,
+      53,
+      54,
+      60,
+      61
+    ],
+    "ann": 1608386,
+    "present": [
+      "bench",
+      "dining table",
+      "hot dog",
+      "person",
+      "potted plant",
+      "umbrella"
+    ],
+    "negative": "laptop"
+  },
+  {
+    "id": "000000137294.jpg",
+    "image_id": 137294,
+    "positive": "oven",
+    "source": [
+      26,
+      27,
+      28,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      44,
+      45,
+      50,
+      51,
+      52,
+      53,
+      59,
+      60,
+      61
+    ],
+    "ann": 1125008,
+    "present": [
+      "oven",
+      "person"
+    ],
+    "negative": "laptop"
+  },
+  {
+    "id": "000000138550.jpg",
+    "image_id": 138550,
+    "positive": "fire hydrant",
+    "source": [
+      19,
+      20,
+      27,
+      28,
+      35,
+      36,
+      43,
+      44,
+      51,
+      52
+    ],
+    "ann": 417376,
+    "present": [
+      "chair",
+      "dining table",
+      "fire hydrant"
+    ],
+    "negative": "car"
+  },
+  {
+    "id": "000000139077.jpg",
+    "image_id": 139077,
+    "positive": "tv",
+    "source": [
+      4,
+      5,
+      6,
+      12,
+      13,
+      14,
+      20,
+      21,
+      22,
+      29,
+      30
+    ],
+    "ann": 34191,
+    "present": [
+      "book",
+      "laptop",
+      "person",
+      "remote",
+      "tv"
+    ],
+    "negative": "bowl"
+  },
+  {
+    "id": "000000139872.jpg",
+    "image_id": 139872,
+    "positive": "frisbee",
+    "source": [
+      45,
+      46,
+      53,
+      54,
+      61,
+      62
+    ],
+    "ann": 603124,
+    "present": [
+      "dog",
+      "frisbee",
+      "person"
+    ],
+    "negative": "potted plant"
+  },
+  {
+    "id": "000000140076.jpg",
+    "image_id": 140076,
+    "positive": "dining table",
+    "source": [
+      35,
+      36,
+      42,
+      43,
+      44,
+      45,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "ann": 1959371,
+    "present": [
+      "bottle",
+      "chair",
+      "dining table",
+      "vase",
+      "wine glass"
+    ],
+    "negative": "keyboard"
+  },
+  {
+    "id": "000000140286.jpg",
+    "image_id": 140286,
+    "positive": "horse",
+    "source": [
+      25,
+      33,
+      34,
+      35,
+      41,
+      42,
+      43,
+      49,
+      50,
+      51
+    ],
+    "ann": 57533,
+    "present": [
+      "horse",
+      "person"
+    ],
+    "negative": "frisbee"
+  },
+  {
+    "id": "000000140439.jpg",
+    "image_id": 140439,
+    "positive": "dining table",
+    "source": [
+      50,
+      51,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "ann": 320339,
+    "present": [
+      "dining table",
+      "potted plant",
+      "vase"
+    ],
+    "negative": "toilet"
+  },
+  {
+    "id": "000000140556.jpg",
+    "image_id": 140556,
+    "positive": "fire hydrant",
+    "source": [
+      36,
+      37,
+      44,
+      45,
+      46,
+      52,
+      53,
+      54,
+      60,
+      61,
+      62
+    ],
+    "ann": 417163,
+    "present": [
+      "fire hydrant",
+      "person",
+      "truck"
+    ],
+    "negative": "toilet"
+  },
+  {
+    "id": "000000140640.jpg",
+    "image_id": 140640,
+    "positive": "dining table",
+    "source": [
+      53,
+      54,
+      55,
+      61,
+      62,
+      63
+    ],
+    "ann": 123236,
+    "present": [
+      "cake",
+      "dining table",
+      "knife",
+      "person",
+      "potted plant"
+    ],
+    "negative": "keyboard"
+  },
+  {
+    "id": "000000140987.jpg",
+    "image_id": 140987,
+    "positive": "pizza",
+    "source": [
+      42,
+      43,
+      44,
+      45,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "ann": 1076241,
+    "present": [
+      "chair",
+      "cup",
+      "dining table",
+      "person",
+      "pizza",
+      "potted plant"
+    ],
+    "negative": "carrot"
+  },
+  {
+    "id": "000000141821.jpg",
+    "image_id": 141821,
+    "positive": "bottle",
+    "source": [
+      23,
+      31,
+      38,
+      39,
+      46,
+      47,
+      54,
+      55,
+      62,
+      63
+    ],
+    "ann": 81028,
+    "present": [
+      "bottle",
+      "bowl",
+      "person",
+      "pizza"
+    ],
+    "negative": "bed"
+  },
+  {
+    "id": "000000142585.jpg",
+    "image_id": 142585,
+    "positive": "bus",
+    "source": [
+      0,
+      1,
+      8,
+      9,
+      16,
+      17,
+      24,
+      25,
+      32,
+      33,
+      40,
+      41,
+      48,
+      49,
+      56,
+      57
+    ],
+    "ann": 167514,
+    "present": [
+      "bus",
+      "car",
+      "motorcycle",
+      "person",
+      "traffic light",
+      "truck"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000143998.jpg",
+    "image_id": 143998,
+    "positive": "knife",
+    "source": [
+      13,
+      20,
+      21,
+      22,
+      23,
+      29,
+      30,
+      31,
+      38,
+      39
+    ],
+    "ann": 697862,
+    "present": [
+      "carrot",
+      "dining table",
+      "knife"
+    ],
+    "negative": "vase"
+  },
+  {
+    "id": "000000144003.jpg",
+    "image_id": 144003,
+    "positive": "refrigerator",
+    "source": [
+      24,
+      32,
+      40,
+      48,
+      49,
+      56,
+      57,
+      58
+    ],
+    "ann": 330741,
+    "present": [
+      "bowl",
+      "cake",
+      "chair",
+      "dining table",
+      "knife",
+      "person",
+      "refrigerator",
+      "remote"
+    ],
+    "negative": "tennis racket"
+  },
+  {
+    "id": "000000144333.jpg",
+    "image_id": 144333,
+    "positive": "person",
+    "source": [
+      10,
+      11,
+      12,
+      18,
+      19,
+      20,
+      21,
+      26,
+      27,
+      28,
+      29,
+      34,
+      35,
+      42,
+      43
+    ],
+    "ann": 466991,
+    "present": [
+      "bicycle",
+      "car",
+      "cell phone",
+      "handbag",
+      "person"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000144798.jpg",
+    "image_id": 144798,
+    "positive": "toilet",
+    "source": [
+      44,
+      45,
+      46,
+      47,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "ann": 1097145,
+    "present": [
+      "book",
+      "bottle",
+      "cup",
+      "toilet"
+    ],
+    "negative": "bus"
+  },
+  {
+    "id": "000000145620.jpg",
+    "image_id": 145620,
+    "positive": "motorcycle",
+    "source": [
+      20,
+      27,
+      28,
+      35,
+      36,
+      37,
+      43,
+      44,
+      45
+    ],
+    "ann": 1790099,
+    "present": [
+      "motorcycle",
+      "person"
+    ],
+    "negative": "dining table"
+  },
+  {
+    "id": "000000146358.jpg",
+    "image_id": 146358,
+    "positive": "cake",
+    "source": [
+      25,
+      26,
+      27,
+      32,
+      33,
+      34,
+      35,
+      40,
+      41,
+      42,
+      43
+    ],
+    "ann": 1083856,
+    "present": [
+      "cake",
+      "chair",
+      "dining table",
+      "knife",
+      "person",
+      "tie",
+      "wine glass"
+    ],
+    "negative": "toilet"
+  },
+  {
+    "id": "000000146363.jpg",
+    "image_id": 146363,
+    "positive": "umbrella",
+    "source": [
+      13,
+      14,
+      15,
+      19,
+      20,
+      21,
+      22,
+      23,
+      27,
+      28,
+      29,
+      37
+    ],
+    "ann": 285380,
+    "present": [
+      "chair",
+      "umbrella"
+    ],
+    "negative": "refrigerator"
+  },
+  {
+    "id": "000000146489.jpg",
+    "image_id": 146489,
+    "positive": "bottle",
+    "source": [
+      2,
+      3,
+      10,
+      11,
+      18,
+      19,
+      26,
+      27,
+      34,
+      35,
+      42,
+      43
+    ],
+    "ann": 86514,
+    "present": [
+      "bottle",
+      "cell phone",
+      "dining table",
+      "pizza",
+      "wine glass"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000147338.jpg",
+    "image_id": 147338,
+    "positive": "car",
+    "source": [
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17,
+      18
+    ],
+    "ann": 2170286,
+    "present": [
+      "car",
+      "fire hydrant",
+      "truck"
+    ],
+    "negative": "refrigerator"
+  },
+  {
+    "id": "000000147415.jpg",
+    "image_id": 147415,
+    "positive": "laptop",
+    "source": [
+      25,
+      26,
+      27,
+      33,
+      34,
+      35,
+      41,
+      42,
+      43,
+      44,
+      49,
+      50,
+      51,
+      52,
+      57,
+      58
+    ],
+    "ann": 1102167,
+    "present": [
+      "book",
+      "bottle",
+      "chair",
+      "cup",
+      "keyboard",
+      "laptop",
+      "person",
+      "remote"
+    ],
+    "negative": "car"
+  },
+  {
+    "id": "000000147725.jpg",
+    "image_id": 147725,
+    "positive": "bus",
+    "source": [
+      17,
+      18,
+      19,
+      20,
+      25,
+      26,
+      27,
+      28,
+      33,
+      34,
+      35,
+      36,
+      42,
+      43,
+      44
+    ],
+    "ann": 167864,
+    "present": [
+      "bus",
+      "car",
+      "person",
+      "truck"
+    ],
+    "negative": "umbrella"
+  },
+  {
+    "id": "000000147740.jpg",
+    "image_id": 147740,
+    "positive": "car",
+    "source": [
+      32,
+      40,
+      48,
+      49,
+      50,
+      56,
+      57,
+      58
+    ],
+    "ann": 133698,
+    "present": [
+      "banana",
+      "car",
+      "handbag",
+      "motorcycle",
+      "person"
+    ],
+    "negative": "bus"
+  },
+  {
+    "id": "000000148620.jpg",
+    "image_id": 148620,
+    "positive": "tv",
+    "source": [
+      11,
+      12,
+      13,
+      14,
+      19,
+      20,
+      21,
+      22,
+      27,
+      28,
+      29,
+      30,
+      36,
+      37,
+      38
+    ],
+    "ann": 32471,
+    "present": [
+      "keyboard",
+      "laptop",
+      "mouse",
+      "tv"
+    ],
+    "negative": "person"
+  },
+  {
+    "id": "000000148662.jpg",
+    "image_id": 148662,
+    "positive": "hot dog",
+    "source": [
+      40,
+      41,
+      42,
+      49,
+      50,
+      57,
+      58
+    ],
+    "ann": 1067339,
+    "present": [
+      "hot dog",
+      "person"
+    ],
+    "negative": "bird"
+  },
+  {
+    "id": "000000149222.jpg",
+    "image_id": 149222,
+    "positive": "keyboard",
+    "source": [
+      50,
+      51,
+      52,
+      53,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "ann": 1115094,
+    "present": [
+      "carrot",
+      "cat",
+      "keyboard",
+      "mouse",
+      "person",
+      "tv"
+    ],
+    "negative": "oven"
+  },
+  {
+    "id": "000000149568.jpg",
+    "image_id": 149568,
+    "positive": "person",
+    "source": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      26,
+      27,
+      35,
+      43
+    ],
+    "ann": 185833,
+    "present": [
+      "dog",
+      "frisbee",
+      "person"
+    ],
+    "negative": "bed"
+  },
+  {
+    "id": "000000150224.jpg",
+    "image_id": 150224,
+    "positive": "umbrella",
+    "source": [
+      10,
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "ann": 279963,
+    "present": [
+      "backpack",
+      "chair",
+      "handbag",
+      "person",
+      "umbrella"
+    ],
+    "negative": "horse"
+  },
+  {
+    "id": "000000150417.jpg",
+    "image_id": 150417,
+    "positive": "refrigerator",
+    "source": [
+      3,
+      4,
+      5,
+      6,
+      11,
+      12,
+      13,
+      14,
+      19,
+      20,
+      21,
+      22,
+      27,
+      28,
+      29,
+      30,
+      36
+    ],
+    "ann": 330873,
+    "present": [
+      "bowl",
+      "cake",
+      "chair",
+      "cup",
+      "dining table",
+      "person",
+      "refrigerator"
+    ],
+    "negative": "spoon"
+  },
+  {
+    "id": "000000151820.jpg",
+    "image_id": 151820,
+    "positive": "dining table",
+    "source": [
+      34,
+      35,
+      36,
+      37,
+      42,
+      43,
+      44
+    ],
+    "ann": 415580,
+    "present": [
+      "bottle",
+      "chair",
+      "cup",
+      "dining table",
+      "handbag",
+      "person",
+      "spoon",
+      "wine glass"
+    ],
+    "negative": "umbrella"
+  },
+  {
+    "id": "000000151938.jpg",
+    "image_id": 151938,
+    "positive": "dining table",
+    "source": [
+      18,
+      19,
+      20,
+      26,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      43,
+      44,
+      45
+    ],
+    "ann": 390196,
+    "present": [
+      "bottle",
+      "cup",
+      "dining table",
+      "person",
+      "umbrella",
+      "wine glass"
+    ],
+    "negative": "toilet"
+  }
+]
