@@ -1,0 +1,26 @@
+{
+  "code": "02488eee5d0fa1b93e1f4bc77a8692f03739911b6d3e52d9b3493de7e5c90467",
+  "parent": "e1f506be78dbd7ab57cf0378f9c8480e5f1dd455dbf6ed243b6be7c6c1dd9519",
+  "manifest": "c9d2e3e47c5f0b5b818f2624cca819884e51f3c899ff3586c1800343ffdaccc4",
+  "model": "74dea5904032e5ae99a2e0eef5179e6ac0f1dedc3ab0c7c2a5d4d387c843203e",
+  "methods": [
+    "qc",
+    "gradient",
+    "qc_grad",
+    "directional",
+    "shuffled",
+    "random"
+  ],
+  "dependencies": {
+    "experimental/route33b.py": "1363ec455625535e6bada5da8ffedae2ac57863c958c4ac4edb79f018fdee4da",
+    "experimental/spatial29.py": "7abf483b7eee58e083f2affe2660d01191166ec2e687e2874b5afb5c47419b52",
+    "routegap/model.py": "e3cd431d94f3468f66324ecb35173c2ae0bef77508a4f083ae56850da1ee7a37"
+  },
+  "seed": 173,
+  "threads": 4,
+  "budgets": [
+    8,
+    16
+  ],
+  "hybrid_weight": 0.5
+}
