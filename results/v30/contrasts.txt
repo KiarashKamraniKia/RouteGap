@@ -1,0 +1,9 @@
+train plain grid_even_minus_odd_columns 0.3390625 0.3109375 0.365625
+train plain vertical_minus_horizontal -0.05390625 -0.07421875 -0.03359375
+train texture grid_even_minus_odd_columns 0.3328125 0.303125 0.3609375
+train texture vertical_minus_horizontal -0.05546875 -0.075 -0.03671875
+dev plain grid_even_minus_odd_columns 0.29375 0.246875 0.340625
+dev plain vertical_minus_horizontal -0.046875 -0.07503906249999996 -0.0171875
+dev texture grid_even_minus_odd_columns 0.3125 0.271875 0.353125
+dev texture vertical_minus_horizontal -0.0421875 -0.071875 -0.0109375
+max_error 0.0

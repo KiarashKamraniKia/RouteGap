@@ -1,0 +1,6 @@
+# v30 — Matched position sensitivity
+Run python -m experimental.position30 then python -m experimental.report30 from the prepared project with the v29 final raw CSV. The first command resumes signed rows. Use the same Python, Torch and assets as v29. No retraining or threshold fitting.
+
+160 systematic Train and 80 reused Dev pairs, each on plain and texture backgrounds. Original prompt and position IDs. gRC selects zero-based row parity R and column parity C. vK selects columns K and K+4, hK selects corresponding rows. Every pruned mask keeps 16 positions including four central ones. Full keeps 64. Summary cat and dog are correct counts, BA is balanced accuracy. Contrasts give paired BA differences and unadjusted 95% percentile intervals (10,000 pair resamples, seed 173).
+
+Dev even minus odd column grids averaged across row phases: +29.38 points plain and +31.25 texture (27.19 to 35.31). Texture g00 versus g01: 79 versus 23 correct cats of 80, both 80 correct dogs. All archived overlaps matched exactly. Exploratory after inspecting v29. Token contents and positional IDs change together. This does not isolate positional encoding, establish superiority over Full, or test four-cell interaction.
