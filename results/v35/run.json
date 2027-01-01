@@ -1,0 +1,46 @@
+{
+  "scope": "fixed 100-image development pilot",
+  "code_sha256": "a4d72c0c998a900d93b20d6377c2a11e44271a4facfc4a1b54ac0fbb5169c6bc",
+  "parent_sha256": {
+    "runs/v33b/manifest.json": "c9d2e3e47c5f0b5b818f2624cca819884e51f3c899ff3586c1800343ffdaccc4",
+    "runs/v33b/raw.csv": "e1f506be78dbd7ab57cf0378f9c8480e5f1dd455dbf6ed243b6be7c6c1dd9519",
+    "runs/v33b/run.json": "c4dbfaccbdb90adbd4c25bfcc33aef81c2b14785e49a1bee18799f14ca0259fe",
+    "runs/v34/raw.csv": "871d8d88edd83b5bbab1f26d5e6c3742a59421e0706b714d96771a4391543843",
+    "runs/v34/run.json": "9ac5f7dd9d7ad9d5af9f9df9f5a1c59921df034a107649723e81919dcd404263"
+  },
+  "dependencies_sha256": {
+    "experimental/route33b.py": "1363ec455625535e6bada5da8ffedae2ac57863c958c4ac4edb79f018fdee4da",
+    "experimental/v34.py": "9ccf081dcfe843a14147853f9e992304940bd420e047c0b26f13dc01208706fa",
+    "routegap/model.py": "e3cd431d94f3468f66324ecb35173c2ae0bef77508a4f083ae56850da1ee7a37",
+    "experimental/spatial29.py": "7abf483b7eee58e083f2affe2660d01191166ec2e687e2874b5afb5c47419b52"
+  },
+  "model_sha256": "74dea5904032e5ae99a2e0eef5179e6ac0f1dedc3ab0c7c2a5d4d387c843203e",
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.50.3",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  },
+  "threads": 4,
+  "seed": 173,
+  "shuffles": [
+    0,
+    100003,
+    200003
+  ],
+  "methods": [
+    "qc",
+    "excess",
+    "shuffle_excess",
+    "value_raw",
+    "value_matched",
+    "shuffle_value_0",
+    "shuffle_value_1",
+    "shuffle_value_2"
+  ],
+  "budgets": [
+    8,
+    16
+  ],
+  "lambda_route": 0.35
+}
